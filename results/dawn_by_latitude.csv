@@ -1,0 +1,26 @@
+lat,dawn_year,status,last_pisces_star,single_transition,arc_of_visibility_2000_deg,dawn_year_V_le_4,last_star_V_le_4,mc_defined_fraction,mc_p05,mc_median,mc_p95
+-60,-63,ok,Fumalsamakah,True,29.55,-67,Gam Psc,0.8,-442,-97,171
+-55,196,ok,Fumalsamakah,True,27.57,165,Gam Psc,0.92,-280,128,401
+-50,399,ok,Fumalsamakah,True,26.11,344,Gam Psc,0.99,-287,305,584
+-45,560,ok,Fumalsamakah,True,25.02,487,Gam Psc,1.0,-98,454,737
+-40,692,ok,Fumalsamakah,True,24.2,602,Gam Psc,1.0,63,590,861
+-35,800,ok,Fumalsamakah,True,23.63,696,Gam Psc,1.0,191,702,964
+-30,889,ok,Fumalsamakah,True,23.26,770,Gam Psc,1.0,293,792,1049
+-25,961,ok,Fumalsamakah,True,23.07,830,Gam Psc,1.0,373,866,1119
+-20,1018,ok,Fumalsamakah,True,23.07,874,Gam Psc,1.0,432,923,1175
+-15,1060,ok,Fumalsamakah,True,23.23,907,Gam Psc,1.0,474,965,1219
+-10,1090,ok,Fumalsamakah,True,23.58,925,Gam Psc,1.0,496,994,1249
+-5,1105,ok,Fumalsamakah,True,24.11,930,Gam Psc,1.0,499,1007,1268
+0,1107,ok,Fumalsamakah,True,24.87,922,Gam Psc,1.0,482,1006,1275
+5,1093,ok,Fumalsamakah,True,25.86,898,Gam Psc,1.0,444,988,1267
+10,1061,ok,Fumalsamakah,True,27.15,857,Gam Psc,1.0,382,951,1245
+15,1009,ok,Fumalsamakah,True,28.79,795,Gam Psc,1.0,289,892,1204
+20,932,ok,Fumalsamakah,True,30.87,706,Gam Psc,1.0,160,807,1140
+25,823,ok,Fumalsamakah,True,33.53,587,Gam Psc,1.0,-16,687,1048
+30,671,ok,Fumalsamakah,True,36.97,422,Gam Psc,0.98,-231,558,921
+35,460,ok,Fumalsamakah,True,41.46,198,Gam Psc,0.91,-204,370,746
+40,164,ok,Fumalsamakah,True,47.44,-112,Gam Psc,0.79,-399,113,502
+45,-258,ok,Fumalsamakah,True,55.62,,,0.5,-392,-212,164
+50,,pisces_not_visible_at_window_start,,,,,,0.07,-464,-384,-312
+55,,pisces_not_visible_at_window_start,,,,,,0.0,,,
+60,,pisces_not_visible_at_window_start,,,,,,0.0,,,

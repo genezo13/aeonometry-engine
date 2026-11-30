@@ -1,0 +1,43 @@
+{
+  "march_equinox": {
+    "2000": {
+      "computed_utc": "2000-03-20 07:34",
+      "almanac_utc": "2000-03-20 07:35"
+    },
+    "2024": {
+      "computed_utc": "2024-03-20 03:05",
+      "almanac_utc": "2024-03-20 03:06"
+    },
+    "2026": {
+      "computed_utc": "2026-03-20 14:46",
+      "almanac_utc": "2026-03-20 14:46"
+    }
+  },
+  "sun_vs_meeus_max_abs_deg_-500_to_3000": 0.008,
+  "boundary_random_points_not_unique_of_5000": 0,
+  "hyg_membership_V_le_5": {
+    "stars": 1637,
+    "mismatches": [
+      "Rho Aql -> Del"
+    ],
+    "note": "rho Aql crossed into Delphinus in 1992 by proper motion"
+  },
+  "arrival_year": 2597.38,
+  "sirius_heliacal_rising": {
+    "Alexandria 150 CE": {
+      "date_proleptic_gregorian": "150-07-21",
+      "sun_depression_at_star_rising_deg": 11.69,
+      "reference": "Ptolemy's arcus visionis for Sirius: about 11 deg"
+    },
+    "Babylon 300 BCE": {
+      "date_proleptic_gregorian": "-299-07-19",
+      "sun_depression_at_star_rising_deg": 11.85,
+      "reference": "Babylonian records imply 8.6-11.0 deg (de Jong 2006)"
+    },
+    "Cairo 2000": {
+      "date_proleptic_gregorian": "2000-08-06",
+      "sun_depression_at_star_rising_deg": 12.63,
+      "reference": "modern heliacal rising: early August"
+    }
+  }
+}

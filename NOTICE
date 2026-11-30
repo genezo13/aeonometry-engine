@@ -1,0 +1,72 @@
+Aeonometry engine (aeonheliacal)
+
+The code is released under the MIT licence (LICENSE). The data files below are
+derived from third-party works and carry their own terms.
+
+1. HYG star database v4.1, by David Nash (astronexus), CC BY-SA 4.0
+   https://github.com/astronexus/HYG-Database
+   Derived files, released under CC BY-SA 4.0 with attribution:
+     aeonheliacal/data/zodiac_stars_hyg41.csv
+     aeonheliacal/data/validation_stars_hyg41.csv
+     aeonheliacal/data/dial_stars_hyg41.csv
+     aeonheliacal/data/bright_stars_hyg41.csv
+     aeonheliacal/data/stars_v6_hyg41.csv
+     aeonheliacal/data/sky_facts.json
+   Changes: subsets by magnitude and constellation; constellation membership
+   recomputed from the IAU boundaries; per-constellation counts and brightest
+   stars computed from the subsets.
+
+2. d3-celestial constellation boundaries, by Olaf Frohn, BSD 3-Clause licence
+   https://github.com/ofrohn/d3-celestial
+   Derived files:
+     aeonheliacal/data/iau_boundaries_b1875.json (vertices snapped to the
+       Delporte 1930 B1875 grid)
+     aeonheliacal/data/sky_grid_b1875.npz (constellation of each grid point,
+       computed from the file above)
+
+   Copyright (c) 2015, Olaf Frohn
+   All rights reserved.
+
+   Redistribution and use in source and binary forms, with or without
+   modification, are permitted provided that the following conditions are met:
+
+   1. Redistributions of source code must retain the above copyright notice,
+      this list of conditions and the following disclaimer.
+   2. Redistributions in binary form must reproduce the above copyright notice,
+      this list of conditions and the following disclaimer in the documentation
+      and/or other materials provided with the distribution.
+   3. Neither the name of the copyright holder nor the names of its
+      contributors may be used to endorse or promote products derived from
+      this software without specific prior written permission.
+
+   THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+   AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+   IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+   ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE
+   LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+   CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+   SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+   INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+   CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+   ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+   POSSIBILITY OF SUCH DAMAGE.
+
+3. ERFA (pyerfa), BSD 3-Clause, used as a library dependency. The site's in-browser
+   engine (site/public/engine/) redistributes the unmodified pyerfa 2.0.1.5 wheel built
+   for Pyodide.
+
+4. Pyodide 314.0.8, Mozilla Public License 2.0, https://github.com/pyodide/pyodide
+   site/public/engine/ redistributes the unmodified Pyodide runtime (pyodide.mjs,
+   pyodide.asm.mjs, pyodide.asm.wasm, python_stdlib.zip, pyodide-lock.json). Its source is
+   available at https://github.com/pyodide/pyodide/tree/314.0.8. The Python standard
+   library inside python_stdlib.zip is under the PSF License.
+
+5. NumPy 2.4.6, BSD 3-Clause, https://numpy.org. site/public/engine/ redistributes the
+   unmodified Pyodide wheel.
+
+6. GeoNames cities15000, by GeoNames (https://www.geonames.org), CC BY 4.0.
+   site/public/engine/cities.json is derived from it: name, ASCII name, country code,
+   first-level region code, latitude, longitude, time zone and population of every
+   place with 15,000 or more people, sorted by population.
+
+The example profile "Lucía" in examples/ is fictional.

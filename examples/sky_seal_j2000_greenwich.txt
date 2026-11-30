@@ -1,0 +1,33 @@
+Sky Seal 13423e4c168614dd
+2000-01-01T12:00:00.000 UTC   lat 51.4779   lon 0.0
+
+Crown     Dra  Myths
+Root      Car  Myths
+Heart     Per  Tau  Ari  Psc  Cet  Aqr  PsA  Mic  Sgr  CrA  Sco  Lup  Lib  Hya  Vir  Leo  LMi  Cnc  Lyn  Aur
+
+Field     Psc  Gates       ecliptic   24.266
+Frequency Sgr  Gates       ecliptic  279.611
+Flame     Vir  Gates       ecliptic  204.266
+Form      Gem  Gates       ecliptic   99.611
+
+Sun       Sgr  Gates       sector 10
+Moon      Lib  Gates       sector  7
+Mercury   Sgr  Gates       sector  9
+Venus     Lib  Gates       sector  7
+Mars      Aqr  Gates       sector 12
+Jupiter   Psc  Gates       sector  1
+Saturn    Ari  Gates       sector  1
+Uranus    Cap  Gates       sector 12
+Neptune   Cap  Gates       sector 11
+
+Aeon Degree 8.3500   9 Harmonic Shifts to Arrival   (71.67 yr each, 597.4 yr to 2597.38)
+Dawn at 51 deg: undefined: already no Pisces star visible on the March-equinox morning at 500 BCE, the start of the computed window
+Orion Return     2000-08-01 (first star Betelgeuse), birth 212.8 d before
+Pleiades Rising  2000-07-10 (first star Alcyone), birth 190.8 d before
+Sirius Zenith    latitude -16.718, birth +68.196 deg from it
+Pleiades         in Tau, alt -5.1, sector 1
+
+Constant   5 constellations
+Cyclic    61 constellations
+Hidden    22 constellations
+Above     36 constellations more than half above the horizon

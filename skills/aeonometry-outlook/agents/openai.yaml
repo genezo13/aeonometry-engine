@@ -1,0 +1,3 @@
+interface:
+  display_name: "Aeonometry Outlook"
+  short_description: "Write Aeonometry outlooks for any period, checked against an evidence ledger"

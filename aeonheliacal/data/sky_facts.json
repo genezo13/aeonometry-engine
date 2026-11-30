@@ -1,0 +1,970 @@
+{
+ "And": {
+  "area_deg2": 719.9,
+  "area_rank": 19,
+  "brightest": {
+   "light_years": 97,
+   "name": "Alpheratz",
+   "parallax_reliable": true,
+   "vmag": 2.07
+  },
+  "naked_eye_stars": 81
+ },
+ "Ant": {
+  "area_deg2": 239.3,
+  "area_rank": 62,
+  "brightest": {
+   "light_years": 366,
+   "name": "Alp Ant",
+   "parallax_reliable": true,
+   "vmag": 4.28
+  },
+  "naked_eye_stars": 23
+ },
+ "Aps": {
+  "area_deg2": 205.2,
+  "area_rank": 67,
+  "brightest": {
+   "light_years": 447,
+   "name": "Alp Aps",
+   "parallax_reliable": true,
+   "vmag": 3.83
+  },
+  "naked_eye_stars": 21
+ },
+ "Aql": {
+  "area_deg2": 651.8,
+  "area_rank": 22,
+  "brightest": {
+   "light_years": 17,
+   "name": "Altair",
+   "parallax_reliable": true,
+   "vmag": 0.76
+  },
+  "naked_eye_stars": 71
+ },
+ "Aqr": {
+  "area_deg2": 979.8,
+  "area_rank": 10,
+  "brightest": {
+   "light_years": 537,
+   "name": "Sadalsuud",
+   "parallax_reliable": true,
+   "vmag": 2.9
+  },
+  "naked_eye_stars": 99
+ },
+ "Ara": {
+  "area_deg2": 238.2,
+  "area_rank": 63,
+  "brightest": {
+   "light_years": 646,
+   "name": "Bet Ara",
+   "parallax_reliable": true,
+   "vmag": 2.84
+  },
+  "naked_eye_stars": 43
+ },
+ "Ari": {
+  "area_deg2": 440.4,
+  "area_rank": 39,
+  "brightest": {
+   "light_years": 66,
+   "name": "Hamal",
+   "parallax_reliable": true,
+   "vmag": 2.01
+  },
+  "naked_eye_stars": 57
+ },
+ "Aur": {
+  "area_deg2": 655.9,
+  "area_rank": 21,
+  "brightest": {
+   "light_years": 43,
+   "name": "Capella",
+   "parallax_reliable": true,
+   "vmag": 0.08
+  },
+  "naked_eye_stars": 76
+ },
+ "Boo": {
+  "area_deg2": 906.5,
+  "area_rank": 13,
+  "brightest": {
+   "light_years": 37,
+   "name": "Arcturus",
+   "parallax_reliable": true,
+   "vmag": -0.05
+  },
+  "naked_eye_stars": 88
+ },
+ "CMa": {
+  "area_deg2": 380.6,
+  "area_rank": 43,
+  "brightest": {
+   "light_years": 9,
+   "name": "Sirius",
+   "parallax_reliable": true,
+   "vmag": -1.44
+  },
+  "naked_eye_stars": 90
+ },
+ "CMi": {
+  "area_deg2": 183.6,
+  "area_rank": 71,
+  "brightest": {
+   "light_years": 11,
+   "name": "Procyon",
+   "parallax_reliable": true,
+   "vmag": 0.4
+  },
+  "naked_eye_stars": 25
+ },
+ "CVn": {
+  "area_deg2": 468.2,
+  "area_rank": 38,
+  "brightest": {
+   "light_years": 115,
+   "name": "Cor Caroli",
+   "parallax_reliable": true,
+   "vmag": 2.89
+  },
+  "naked_eye_stars": 33
+ },
+ "Cae": {
+  "area_deg2": 124.8,
+  "area_rank": 81,
+  "brightest": {
+   "light_years": 66,
+   "name": "Alp Cae",
+   "parallax_reliable": true,
+   "vmag": 4.44
+  },
+  "naked_eye_stars": 7
+ },
+ "Cam": {
+  "area_deg2": 759.1,
+  "area_rank": 18,
+  "brightest": {
+   "light_years": 872,
+   "name": "Bet Cam",
+   "parallax_reliable": false,
+   "vmag": 4.03
+  },
+  "naked_eye_stars": 75
+ },
+ "Cap": {
+  "area_deg2": 415.6,
+  "area_rank": 40,
+  "brightest": {
+   "light_years": 39,
+   "name": "Deneb Algedi",
+   "parallax_reliable": true,
+   "vmag": 2.85
+  },
+  "naked_eye_stars": 48
+ },
+ "Car": {
+  "area_deg2": 495.0,
+  "area_rank": 33,
+  "brightest": {
+   "light_years": 309,
+   "name": "Canopus",
+   "parallax_reliable": true,
+   "vmag": -0.62
+  },
+  "naked_eye_stars": 124
+ },
+ "Cas": {
+  "area_deg2": 601.3,
+  "area_rank": 25,
+  "brightest": {
+   "light_years": 549,
+   "name": "Cih",
+   "parallax_reliable": true,
+   "vmag": 2.15
+  },
+  "naked_eye_stars": 93
+ },
+ "Cen": {
+  "area_deg2": 1059.2,
+  "area_rank": 9,
+  "brightest": {
+   "light_years": 4,
+   "name": "Rigil Kentaurus",
+   "parallax_reliable": true,
+   "vmag": -0.01
+  },
+  "naked_eye_stars": 174
+ },
+ "Cep": {
+  "area_deg2": 583.7,
+  "area_rank": 27,
+  "brightest": {
+   "light_years": 49,
+   "name": "Alderamin",
+   "parallax_reliable": true,
+   "vmag": 2.45
+  },
+  "naked_eye_stars": 95
+ },
+ "Cet": {
+  "area_deg2": 1230.4,
+  "area_rank": 4,
+  "brightest": {
+   "light_years": 96,
+   "name": "Diphda",
+   "parallax_reliable": true,
+   "vmag": 2.04
+  },
+  "naked_eye_stars": 111
+ },
+ "Cha": {
+  "area_deg2": 131.0,
+  "area_rank": 79,
+  "brightest": {
+   "light_years": 64,
+   "name": "Alp Cha",
+   "parallax_reliable": true,
+   "vmag": 4.05
+  },
+  "naked_eye_stars": 19
+ },
+ "Cir": {
+  "area_deg2": 95.9,
+  "area_rank": 85,
+  "brightest": {
+   "light_years": 54,
+   "name": "Alp Cir",
+   "parallax_reliable": true,
+   "vmag": 3.18
+  },
+  "naked_eye_stars": 21
+ },
+ "Cnc": {
+  "area_deg2": 504.3,
+  "area_rank": 31,
+  "brightest": {
+   "light_years": 303,
+   "name": "Tarf",
+   "parallax_reliable": true,
+   "vmag": 3.53
+  },
+  "naked_eye_stars": 49
+ },
+ "Col": {
+  "area_deg2": 269.2,
+  "area_rank": 55,
+  "brightest": {
+   "light_years": 261,
+   "name": "Phact",
+   "parallax_reliable": true,
+   "vmag": 2.65
+  },
+  "naked_eye_stars": 45
+ },
+ "Com": {
+  "area_deg2": 384.7,
+  "area_rank": 42,
+  "brightest": {
+   "light_years": 30,
+   "name": "Bet Com",
+   "parallax_reliable": true,
+   "vmag": 4.23
+  },
+  "naked_eye_stars": 39
+ },
+ "CrA": {
+  "area_deg2": 126.9,
+  "area_rank": 80,
+  "brightest": {
+   "light_years": 474,
+   "name": "Bet CrA",
+   "parallax_reliable": true,
+   "vmag": 4.1
+  },
+  "naked_eye_stars": 29
+ },
+ "CrB": {
+  "area_deg2": 178.4,
+  "area_rank": 73,
+  "brightest": {
+   "light_years": 75,
+   "name": "Alphecca",
+   "parallax_reliable": true,
+   "vmag": 2.22
+  },
+  "naked_eye_stars": 26
+ },
+ "Crt": {
+  "area_deg2": 281.6,
+  "area_rank": 53,
+  "brightest": {
+   "light_years": 186,
+   "name": "Del Crt",
+   "parallax_reliable": true,
+   "vmag": 3.56
+  },
+  "naked_eye_stars": 17
+ },
+ "Cru": {
+  "area_deg2": 68.1,
+  "area_rank": 88,
+  "brightest": {
+   "light_years": 322,
+   "name": "Acrux",
+   "parallax_reliable": true,
+   "vmag": 0.77
+  },
+  "naked_eye_stars": 32
+ },
+ "Crv": {
+  "area_deg2": 183.6,
+  "area_rank": 70,
+  "brightest": {
+   "light_years": 154,
+   "name": "Gienah",
+   "parallax_reliable": true,
+   "vmag": 2.58
+  },
+  "naked_eye_stars": 18
+ },
+ "Cyg": {
+  "area_deg2": 806.5,
+  "area_rank": 16,
+  "brightest": {
+   "light_years": 1412,
+   "name": "Deneb",
+   "parallax_reliable": false,
+   "vmag": 1.25
+  },
+  "naked_eye_stars": 137
+ },
+ "Del": {
+  "area_deg2": 188.7,
+  "area_rank": 69,
+  "brightest": {
+   "light_years": 101,
+   "name": "Rotanev",
+   "parallax_reliable": true,
+   "vmag": 3.64
+  },
+  "naked_eye_stars": 19
+ },
+ "Dor": {
+  "area_deg2": 180.5,
+  "area_rank": 72,
+  "brightest": {
+   "light_years": 169,
+   "name": "Alp Dor",
+   "parallax_reliable": true,
+   "vmag": 3.3
+  },
+  "naked_eye_stars": 18
+ },
+ "Dra": {
+  "area_deg2": 1082.9,
+  "area_rank": 8,
+  "brightest": {
+   "light_years": 154,
+   "name": "Eltanin",
+   "parallax_reliable": true,
+   "vmag": 2.24
+  },
+  "naked_eye_stars": 122
+ },
+ "Equ": {
+  "area_deg2": 72.2,
+  "area_rank": 87,
+  "brightest": {
+   "light_years": 190,
+   "name": "Kitalpha",
+   "parallax_reliable": true,
+   "vmag": 3.92
+  },
+  "naked_eye_stars": 12
+ },
+ "Eri": {
+  "area_deg2": 1137.6,
+  "area_rank": 6,
+  "brightest": {
+   "light_years": 139,
+   "name": "Achernar",
+   "parallax_reliable": true,
+   "vmag": 0.45
+  },
+  "naked_eye_stars": 129
+ },
+ "For": {
+  "area_deg2": 397.1,
+  "area_rank": 41,
+  "brightest": {
+   "light_years": 46,
+   "name": "Dalim",
+   "parallax_reliable": true,
+   "vmag": 3.8
+  },
+  "naked_eye_stars": 26
+ },
+ "Gem": {
+  "area_deg2": 512.6,
+  "area_rank": 30,
+  "brightest": {
+   "light_years": 34,
+   "name": "Pollux",
+   "parallax_reliable": true,
+   "vmag": 1.16
+  },
+  "naked_eye_stars": 74
+ },
+ "Gru": {
+  "area_deg2": 365.1,
+  "area_rank": 45,
+  "brightest": {
+   "light_years": 101,
+   "name": "Alnair",
+   "parallax_reliable": true,
+   "vmag": 1.73
+  },
+  "naked_eye_stars": 39
+ },
+ "Her": {
+  "area_deg2": 1222.1,
+  "area_rank": 5,
+  "brightest": {
+   "light_years": 139,
+   "name": "Kornephoros",
+   "parallax_reliable": true,
+   "vmag": 2.78
+  },
+  "naked_eye_stars": 136
+ },
+ "Hor": {
+  "area_deg2": 247.5,
+  "area_rank": 58,
+  "brightest": {
+   "light_years": 115,
+   "name": "Alp Hor",
+   "parallax_reliable": true,
+   "vmag": 3.85
+  },
+  "naked_eye_stars": 18
+ },
+ "Hya": {
+  "area_deg2": 1304.6,
+  "area_rank": 1,
+  "brightest": {
+   "light_years": 180,
+   "name": "Alphard",
+   "parallax_reliable": true,
+   "vmag": 1.99
+  },
+  "naked_eye_stars": 121
+ },
+ "Hyi": {
+  "area_deg2": 243.4,
+  "area_rank": 61,
+  "brightest": {
+   "light_years": 24,
+   "name": "Bet Hyi",
+   "parallax_reliable": true,
+   "vmag": 2.82
+  },
+  "naked_eye_stars": 20
+ },
+ "Ind": {
+  "area_deg2": 292.9,
+  "area_rank": 50,
+  "brightest": {
+   "light_years": 98,
+   "name": "Alp Ind",
+   "parallax_reliable": true,
+   "vmag": 3.11
+  },
+  "naked_eye_stars": 19
+ },
+ "LMi": {
+  "area_deg2": 230.0,
+  "area_rank": 64,
+  "brightest": {
+   "light_years": 95,
+   "name": "Praecipua",
+   "parallax_reliable": true,
+   "vmag": 3.79
+  },
+  "naked_eye_stars": 22
+ },
+ "Lac": {
+  "area_deg2": 200.1,
+  "area_rank": 68,
+  "brightest": {
+   "light_years": 103,
+   "name": "Alp Lac",
+   "parallax_reliable": true,
+   "vmag": 3.76
+  },
+  "naked_eye_stars": 36
+ },
+ "Leo": {
+  "area_deg2": 948.8,
+  "area_rank": 11,
+  "brightest": {
+   "light_years": 79,
+   "name": "Regulus",
+   "parallax_reliable": true,
+   "vmag": 1.36
+  },
+  "naked_eye_stars": 80
+ },
+ "Lep": {
+  "area_deg2": 291.9,
+  "area_rank": 51,
+  "brightest": {
+   "light_years": 2219,
+   "name": "Arneb",
+   "parallax_reliable": false,
+   "vmag": 2.58
+  },
+  "naked_eye_stars": 45
+ },
+ "Lib": {
+  "area_deg2": 537.3,
+  "area_rank": 29,
+  "brightest": {
+   "light_years": 185,
+   "name": "Zubeneschamali",
+   "parallax_reliable": true,
+   "vmag": 2.61
+  },
+  "naked_eye_stars": 49
+ },
+ "Lup": {
+  "area_deg2": 336.2,
+  "area_rank": 46,
+  "brightest": {
+   "light_years": 465,
+   "name": "Alp Lup",
+   "parallax_reliable": true,
+   "vmag": 2.3
+  },
+  "naked_eye_stars": 74
+ },
+ "Lyn": {
+  "area_deg2": 544.5,
+  "area_rank": 28,
+  "brightest": {
+   "light_years": 203,
+   "name": "Alp Lyn",
+   "parallax_reliable": true,
+   "vmag": 3.14
+  },
+  "naked_eye_stars": 60
+ },
+ "Lyr": {
+  "area_deg2": 286.7,
+  "area_rank": 52,
+  "brightest": {
+   "light_years": 25,
+   "name": "Vega",
+   "parallax_reliable": true,
+   "vmag": 0.03
+  },
+  "naked_eye_stars": 37
+ },
+ "Men": {
+  "area_deg2": 153.7,
+  "area_rank": 75,
+  "brightest": {
+   "light_years": 33,
+   "name": "Alp Men",
+   "parallax_reliable": true,
+   "vmag": 5.08
+  },
+  "naked_eye_stars": 15
+ },
+ "Mic": {
+  "area_deg2": 209.4,
+  "area_rank": 66,
+  "brightest": {
+   "light_years": 229,
+   "name": "Gam Mic",
+   "parallax_reliable": true,
+   "vmag": 4.67
+  },
+  "naked_eye_stars": 23
+ },
+ "Mon": {
+  "area_deg2": 481.6,
+  "area_rank": 35,
+  "brightest": {
+   "light_years": 677,
+   "name": "Bet Mon",
+   "parallax_reliable": true,
+   "vmag": 3.76
+  },
+  "naked_eye_stars": 71
+ },
+ "Mus": {
+  "area_deg2": 138.2,
+  "area_rank": 77,
+  "brightest": {
+   "light_years": 315,
+   "name": "Alp Mus",
+   "parallax_reliable": true,
+   "vmag": 2.69
+  },
+  "naked_eye_stars": 31
+ },
+ "Nor": {
+  "area_deg2": 164.0,
+  "area_rank": 74,
+  "brightest": {
+   "light_years": 129,
+   "name": "Gam-2 Nor",
+   "parallax_reliable": true,
+   "vmag": 4.01
+  },
+  "naked_eye_stars": 26
+ },
+ "Oct": {
+  "area_deg2": 292.9,
+  "area_rank": 49,
+  "brightest": {
+   "light_years": 69,
+   "name": "Nu Oct",
+   "parallax_reliable": true,
+   "vmag": 3.73
+  },
+  "naked_eye_stars": 35
+ },
+ "Oph": {
+  "area_deg2": 946.8,
+  "area_rank": 12,
+  "brightest": {
+   "light_years": 49,
+   "name": "Rasalhague",
+   "parallax_reliable": true,
+   "vmag": 2.08
+  },
+  "naked_eye_stars": 88
+ },
+ "Ori": {
+  "area_deg2": 596.1,
+  "area_rank": 26,
+  "brightest": {
+   "light_years": 863,
+   "name": "Rigel",
+   "parallax_reliable": false,
+   "vmag": 0.18
+  },
+  "naked_eye_stars": 128
+ },
+ "Pav": {
+  "area_deg2": 377.5,
+  "area_rank": 44,
+  "brightest": {
+   "light_years": 179,
+   "name": "Peacock",
+   "parallax_reliable": true,
+   "vmag": 1.94
+  },
+  "naked_eye_stars": 44
+ },
+ "Peg": {
+  "area_deg2": 1120.0,
+  "area_rank": 7,
+  "brightest": {
+   "light_years": 690,
+   "name": "Enif",
+   "parallax_reliable": true,
+   "vmag": 2.38
+  },
+  "naked_eye_stars": 98
+ },
+ "Per": {
+  "area_deg2": 613.6,
+  "area_rank": 24,
+  "brightest": {
+   "light_years": 506,
+   "name": "Mirfak",
+   "parallax_reliable": true,
+   "vmag": 1.79
+  },
+  "naked_eye_stars": 99
+ },
+ "Phe": {
+  "area_deg2": 469.3,
+  "area_rank": 37,
+  "brightest": {
+   "light_years": 85,
+   "name": "Ankaa",
+   "parallax_reliable": true,
+   "vmag": 2.4
+  },
+  "naked_eye_stars": 39
+ },
+ "Pic": {
+  "area_deg2": 245.5,
+  "area_rank": 59,
+  "brightest": {
+   "light_years": 97,
+   "name": "Alp Pic",
+   "parallax_reliable": true,
+   "vmag": 3.24
+  },
+  "naked_eye_stars": 23
+ },
+ "PsA": {
+  "area_deg2": 245.5,
+  "area_rank": 60,
+  "brightest": {
+   "light_years": 25,
+   "name": "Fomalhaut",
+   "parallax_reliable": true,
+   "vmag": 1.17
+  },
+  "naked_eye_stars": 26
+ },
+ "Psc": {
+  "area_deg2": 888.0,
+  "area_rank": 14,
+  "brightest": {
+   "light_years": 350,
+   "name": "Alpherg",
+   "parallax_reliable": true,
+   "vmag": 3.62
+  },
+  "naked_eye_stars": 79
+ },
+ "Pup": {
+  "area_deg2": 672.4,
+  "area_rank": 20,
+  "brightest": {
+   "light_years": 1084,
+   "name": "Naos",
+   "parallax_reliable": false,
+   "vmag": 2.21
+  },
+  "naked_eye_stars": 145
+ },
+ "Pyx": {
+  "area_deg2": 220.7,
+  "area_rank": 65,
+  "brightest": {
+   "light_years": 879,
+   "name": "Alp Pyx",
+   "parallax_reliable": false,
+   "vmag": 3.68
+  },
+  "naked_eye_stars": 18
+ },
+ "Ret": {
+  "area_deg2": 114.5,
+  "area_rank": 82,
+  "brightest": {
+   "light_years": 162,
+   "name": "Alp Ret",
+   "parallax_reliable": true,
+   "vmag": 3.33
+  },
+  "naked_eye_stars": 16
+ },
+ "Scl": {
+  "area_deg2": 475.4,
+  "area_rank": 36,
+  "brightest": {
+   "light_years": 777,
+   "name": "Alp Scl",
+   "parallax_reliable": true,
+   "vmag": 4.3
+  },
+  "naked_eye_stars": 33
+ },
+ "Sco": {
+  "area_deg2": 495.0,
+  "area_rank": 34,
+  "brightest": {
+   "light_years": 554,
+   "name": "Antares",
+   "parallax_reliable": true,
+   "vmag": 1.06
+  },
+  "naked_eye_stars": 104
+ },
+ "Sct": {
+  "area_deg2": 109.3,
+  "area_rank": 84,
+  "brightest": {
+   "light_years": 199,
+   "name": "Alp Sct",
+   "parallax_reliable": true,
+   "vmag": 3.85
+  },
+  "naked_eye_stars": 18
+ },
+ "Ser": {
+  "area_deg2": 640.5,
+  "area_rank": 23,
+  "brightest": {
+   "light_years": 74,
+   "name": "Unukalhai",
+   "parallax_reliable": true,
+   "vmag": 2.63
+  },
+  "naked_eye_stars": 65
+ },
+ "Sex": {
+  "area_deg2": 314.6,
+  "area_rank": 47,
+  "brightest": {
+   "light_years": 283,
+   "name": "Alp Sex",
+   "parallax_reliable": true,
+   "vmag": 4.48
+  },
+  "naked_eye_stars": 17
+ },
+ "Sge": {
+  "area_deg2": 79.4,
+  "area_rank": 86,
+  "brightest": {
+   "light_years": 258,
+   "name": "Gam Sge",
+   "parallax_reliable": true,
+   "vmag": 3.51
+  },
+  "naked_eye_stars": 14
+ },
+ "Sgr": {
+  "area_deg2": 869.4,
+  "area_rank": 15,
+  "brightest": {
+   "light_years": 143,
+   "name": "Kaus Australis",
+   "parallax_reliable": true,
+   "vmag": 1.79
+  },
+  "naked_eye_stars": 117
+ },
+ "Tau": {
+  "area_deg2": 799.3,
+  "area_rank": 17,
+  "brightest": {
+   "light_years": 67,
+   "name": "Aldebaran",
+   "parallax_reliable": true,
+   "vmag": 0.87
+  },
+  "naked_eye_stars": 144
+ },
+ "Tel": {
+  "area_deg2": 250.6,
+  "area_rank": 57,
+  "brightest": {
+   "light_years": 278,
+   "name": "Alp Tel",
+   "parallax_reliable": true,
+   "vmag": 3.49
+  },
+  "naked_eye_stars": 27
+ },
+ "TrA": {
+  "area_deg2": 109.3,
+  "area_rank": 83,
+  "brightest": {
+   "light_years": 391,
+   "name": "Atria",
+   "parallax_reliable": true,
+   "vmag": 1.91
+  },
+  "naked_eye_stars": 21
+ },
+ "Tri": {
+  "area_deg2": 133.0,
+  "area_rank": 78,
+  "brightest": {
+   "light_years": 127,
+   "name": "Bet Tri",
+   "parallax_reliable": true,
+   "vmag": 3.0
+  },
+  "naked_eye_stars": 18
+ },
+ "Tuc": {
+  "area_deg2": 293.9,
+  "area_rank": 48,
+  "brightest": {
+   "light_years": 200,
+   "name": "Alp Tuc",
+   "parallax_reliable": true,
+   "vmag": 2.87
+  },
+  "naked_eye_stars": 28
+ },
+ "UMa": {
+  "area_deg2": 1279.9,
+  "area_rank": 3,
+  "brightest": {
+   "light_years": 83,
+   "name": "Alioth",
+   "parallax_reliable": true,
+   "vmag": 1.76
+  },
+  "naked_eye_stars": 124
+ },
+ "UMi": {
+  "area_deg2": 256.8,
+  "area_rank": 56,
+  "brightest": {
+   "light_years": 433,
+   "name": "Polaris",
+   "parallax_reliable": true,
+   "vmag": 1.97
+  },
+  "naked_eye_stars": 25
+ },
+ "Vel": {
+  "area_deg2": 498.1,
+  "area_rank": 32,
+  "brightest": {
+   "light_years": 1117,
+   "name": "Gam-2 Vel",
+   "parallax_reliable": false,
+   "vmag": 1.75
+  },
+  "naked_eye_stars": 127
+ },
+ "Vir": {
+  "area_deg2": 1295.3,
+  "area_rank": 2,
+  "brightest": {
+   "light_years": 250,
+   "name": "Spica",
+   "parallax_reliable": true,
+   "vmag": 0.98
+  },
+  "naked_eye_stars": 99
+ },
+ "Vol": {
+  "area_deg2": 141.3,
+  "area_rank": 76,
+  "brightest": {
+   "light_years": 108,
+   "name": "Bet Vol",
+   "parallax_reliable": true,
+   "vmag": 3.77
+  },
+  "naked_eye_stars": 19
+ },
+ "Vul": {
+  "area_deg2": 271.2,
+  "area_rank": 54,
+  "brightest": {
+   "light_years": 297,
+   "name": "Anser",
+   "parallax_reliable": true,
+   "vmag": 4.44
+  },
+  "naked_eye_stars": 44
+ }
+}

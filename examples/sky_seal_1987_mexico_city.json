@@ -1,0 +1,2063 @@
+{
+ "lattice_version": "0.2.1",
+ "engine_version": "0.1.0",
+ "precession": "iau2006",
+ "birth": {
+  "utc": "1987-07-14T03:25:00.000",
+  "lat": 19.4326,
+  "lon": -99.1332,
+  "uncertainty_min": 20.0
+ },
+ "tt_jd": 2446990.64299981,
+ "local_sidereal_time_h": 16.23911,
+ "obliquity_deg": 23.443324,
+ "horizon": {
+  "Crown": {
+   "constellation": "Her",
+   "order": "Myths"
+  },
+  "Root": {
+   "constellation": "Eri",
+   "order": "Myths"
+  },
+  "Heart": [
+   {
+    "constellation": "Cas",
+    "order": "Myths",
+    "az_from": 3.3,
+    "az_to": 37.6,
+    "arc_deg": 34.3
+   },
+   {
+    "constellation": "And",
+    "order": "Myths",
+    "az_from": 37.0,
+    "az_to": 52.0,
+    "arc_deg": 15.0
+   },
+   {
+    "constellation": "Peg",
+    "order": "Myths",
+    "az_from": 52.2,
+    "az_to": 87.0,
+    "arc_deg": 34.8
+   },
+   {
+    "constellation": "Aqr",
+    "order": "Gates",
+    "az_from": 87.4,
+    "az_to": 103.0,
+    "arc_deg": 15.6
+   },
+   {
+    "constellation": "Cap",
+    "order": "Gates",
+    "az_from": 99.8,
+    "az_to": 116.7,
+    "arc_deg": 16.9
+   },
+   {
+    "constellation": "PsA",
+    "order": "Myths",
+    "az_from": 116.4,
+    "az_to": 124.9,
+    "arc_deg": 8.6
+   },
+   {
+    "constellation": "Mic",
+    "order": "Instruments",
+    "az_from": 120.1,
+    "az_to": 138.5,
+    "arc_deg": 18.4
+   },
+   {
+    "constellation": "Ind",
+    "order": "Voyagers",
+    "az_from": 138.2,
+    "az_to": 147.5,
+    "arc_deg": 9.3
+   },
+   {
+    "constellation": "Tel",
+    "order": "Instruments",
+    "az_from": 144.6,
+    "az_to": 152.8,
+    "arc_deg": 8.3
+   },
+   {
+    "constellation": "Pav",
+    "order": "Voyagers",
+    "az_from": 152.3,
+    "az_to": 169.9,
+    "arc_deg": 17.5
+   },
+   {
+    "constellation": "Aps",
+    "order": "Voyagers",
+    "az_from": 169.5,
+    "az_to": 186.1,
+    "arc_deg": 16.5
+   },
+   {
+    "constellation": "TrA",
+    "order": "Voyagers",
+    "az_from": 175.6,
+    "az_to": 186.9,
+    "arc_deg": 11.3
+   },
+   {
+    "constellation": "Cir",
+    "order": "Instruments",
+    "az_from": 186.9,
+    "az_to": 195.1,
+    "arc_deg": 8.2
+   },
+   {
+    "constellation": "Mus",
+    "order": "Voyagers",
+    "az_from": 194.0,
+    "az_to": 196.9,
+    "arc_deg": 2.9
+   },
+   {
+    "constellation": "Cen",
+    "order": "Myths",
+    "az_from": 196.1,
+    "az_to": 231.9,
+    "arc_deg": 35.7
+   },
+   {
+    "constellation": "Cru",
+    "order": "Voyagers",
+    "az_from": 200.8,
+    "az_to": 208.6,
+    "arc_deg": 7.8
+   },
+   {
+    "constellation": "Hya",
+    "order": "Myths",
+    "az_from": 231.9,
+    "az_to": 257.7,
+    "arc_deg": 25.8
+   },
+   {
+    "constellation": "Crt",
+    "order": "Myths",
+    "az_from": 243.4,
+    "az_to": 243.4,
+    "arc_deg": 0.0
+   },
+   {
+    "constellation": "Sex",
+    "order": "Watchers",
+    "az_from": 257.7,
+    "az_to": 276.8,
+    "arc_deg": 19.1
+   },
+   {
+    "constellation": "Leo",
+    "order": "Gates",
+    "az_from": 276.8,
+    "az_to": 305.1,
+    "arc_deg": 28.3
+   },
+   {
+    "constellation": "Cnc",
+    "order": "Gates",
+    "az_from": 302.1,
+    "az_to": 305.0,
+    "arc_deg": 2.9
+   },
+   {
+    "constellation": "LMi",
+    "order": "Watchers",
+    "az_from": 305.2,
+    "az_to": 306.1,
+    "arc_deg": 1.0
+   },
+   {
+    "constellation": "Lyn",
+    "order": "Watchers",
+    "az_from": 306.0,
+    "az_to": 336.6,
+    "arc_deg": 30.6
+   },
+   {
+    "constellation": "UMa",
+    "order": "Myths",
+    "az_from": 320.6,
+    "az_to": 325.1,
+    "arc_deg": 4.5
+   },
+   {
+    "constellation": "Cam",
+    "order": "Voyagers",
+    "az_from": 336.1,
+    "az_to": 2.8,
+    "arc_deg": 26.7
+   }
+  ],
+  "angles": {
+   "Field": {
+    "ecliptic_lon": 326.859,
+    "constellation": "Cap",
+    "order": "Gates"
+   },
+   "Flame": {
+    "ecliptic_lon": 146.859,
+    "constellation": "Leo",
+    "order": "Gates"
+   },
+   "Frequency": {
+    "ecliptic_lon": 245.5015,
+    "constellation": "Sco",
+    "order": "Gates"
+   },
+   "Form": {
+    "ecliptic_lon": 65.5015,
+    "constellation": "Tau",
+    "order": "Gates"
+   }
+  }
+ },
+ "bodies": {
+  "Sun": {
+   "constellation": "Gem",
+   "order": "Gates",
+   "wanderer": false,
+   "ecliptic_lon": 111.1863,
+   "ecliptic_lat": -0.0001,
+   "alt": -26.58,
+   "az": 308.05,
+   "sector": 5,
+   "distance_au": 1.016531
+  },
+  "Moon": {
+   "constellation": "Aqr",
+   "order": "Gates",
+   "wanderer": false,
+   "ecliptic_lon": 334.3323,
+   "ecliptic_lat": -3.2933,
+   "alt": -7.84,
+   "az": 101.07,
+   "sector": 1,
+   "distance_au": 0.002438
+  },
+  "Mercury": {
+   "constellation": "Gem",
+   "order": "Gates",
+   "wanderer": false,
+   "ecliptic_lon": 97.4637,
+   "ecliptic_lat": -4.4927,
+   "alt": -39.12,
+   "az": 316.58,
+   "sector": 5,
+   "distance_au": 0.65018
+  },
+  "Venus": {
+   "constellation": "Gem",
+   "order": "Gates",
+   "wanderer": false,
+   "ecliptic_lon": 100.1768,
+   "ecliptic_lat": 0.2006,
+   "alt": -33.78,
+   "az": 317.71,
+   "sector": 5,
+   "distance_au": 1.691115
+  },
+  "Mars": {
+   "constellation": "Cnc",
+   "order": "Gates",
+   "wanderer": false,
+   "ecliptic_lon": 124.7481,
+   "ecliptic_lat": 1.158,
+   "alt": -16.01,
+   "az": 298.83,
+   "sector": 6,
+   "distance_au": 2.623333
+  },
+  "Jupiter": {
+   "constellation": "Psc",
+   "order": "Gates",
+   "wanderer": false,
+   "ecliptic_lon": 27.6049,
+   "ecliptic_lat": -1.2954,
+   "alt": -43.14,
+   "az": 55.37,
+   "sector": 2,
+   "distance_au": 4.961607
+  },
+  "Saturn": {
+   "constellation": "Oph",
+   "order": "Gates",
+   "wanderer": false,
+   "ecliptic_lon": 255.5381,
+   "ecliptic_lat": 1.5454,
+   "alt": 48.07,
+   "az": 164.71,
+   "sector": 10,
+   "distance_au": 9.187613
+  },
+  "Uranus": {
+   "constellation": "Oph",
+   "order": "Gates",
+   "wanderer": false,
+   "ecliptic_lon": 263.6743,
+   "ecliptic_lat": -0.1566,
+   "alt": 43.08,
+   "az": 155.19,
+   "sector": 10,
+   "distance_au": 18.309131
+  },
+  "Neptune": {
+   "constellation": "Sgr",
+   "order": "Gates",
+   "wanderer": false,
+   "ecliptic_lon": 276.2145,
+   "ecliptic_lat": 1.0487,
+   "alt": 37.23,
+   "az": 140.56,
+   "sector": 11,
+   "distance_au": 29.251004
+  }
+ },
+ "great_year": {
+  "boundary_lon": 351.47603,
+  "aeon_degree": 8.524,
+  "harmonic_shifts_to_arrival": 9,
+  "years_per_aeon_degree": 71.68,
+  "arrival_year": 2597.38,
+  "years_to_arrival": 609.8,
+  "dawn": {
+   "latitude": 19,
+   "year": 950,
+   "status": "ok",
+   "last_pisces_star": "Fumalsamakah",
+   "years_since_dawn": 1037.5
+  }
+ },
+ "stars": {
+  "And": {
+   "name": "Andromeda",
+   "order": "Myths",
+   "above_horizon": 0.143,
+   "centroid_alt": -12.13,
+   "centroid_az": 38.82,
+   "sector": 1,
+   "sectors": [
+    1,
+    2,
+    12
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Ant": {
+   "name": "Antlia",
+   "order": "Instruments",
+   "above_horizon": 0.0,
+   "centroid_alt": -12.02,
+   "centroid_az": 237.91,
+   "sector": 6,
+   "sectors": [
+    6
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Aps": {
+   "name": "Apus",
+   "order": "Voyagers",
+   "above_horizon": 0.05,
+   "centroid_alt": -5.43,
+   "centroid_az": 179.99,
+   "sector": 3,
+   "sectors": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    12
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 0.101,
+    "Hidden": 0.899
+   }
+  },
+  "Aql": {
+   "name": "Aquila",
+   "order": "Myths",
+   "above_horizon": 1.0,
+   "centroid_alt": 37.26,
+   "centroid_az": 102.74,
+   "sector": 11,
+   "sectors": [
+    11,
+    12
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Aqr": {
+   "name": "Aquarius",
+   "order": "Gates",
+   "above_horizon": 0.332,
+   "centroid_alt": -5.59,
+   "centroid_az": 99.2,
+   "sector": 1,
+   "sectors": [
+    1,
+    2,
+    12
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Ara": {
+   "name": "Ara",
+   "order": "Myths",
+   "above_horizon": 1.0,
+   "centroid_alt": 15.06,
+   "centroid_az": 170.25,
+   "sector": 11,
+   "sectors": [
+    10,
+    11,
+    12
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Ari": {
+   "name": "Aries",
+   "order": "Gates",
+   "above_horizon": 0.0,
+   "centroid_alt": -44.12,
+   "centroid_az": 31.97,
+   "sector": 3,
+   "sectors": [
+    2,
+    3
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Aur": {
+   "name": "Auriga",
+   "order": "Myths",
+   "above_horizon": 0.0,
+   "centroid_alt": -25.09,
+   "centroid_az": 339.16,
+   "sector": 5,
+   "sectors": [
+    4,
+    5,
+    6
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Boo": {
+   "name": "Bootes",
+   "order": "Myths",
+   "above_horizon": 1.0,
+   "centroid_alt": 65.41,
+   "centroid_az": 298.64,
+   "sector": 9,
+   "sectors": [
+    8,
+    9
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "CMa": {
+   "name": "Canis Major",
+   "order": "Myths",
+   "above_horizon": 0.0,
+   "centroid_alt": -53.76,
+   "centroid_az": 259.11,
+   "sector": 5,
+   "sectors": [
+    4,
+    5
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "CMi": {
+   "name": "Canis Minor",
+   "order": "Myths",
+   "above_horizon": 0.0,
+   "centroid_alt": -34.02,
+   "centroid_az": 291.75,
+   "sector": 5,
+   "sectors": [
+    5,
+    6
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "CVn": {
+   "name": "Canes Venatici",
+   "order": "Watchers",
+   "above_horizon": 1.0,
+   "centroid_alt": 45.38,
+   "centroid_az": 308.35,
+   "sector": 8,
+   "sectors": [
+    8,
+    9
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Cae": {
+   "name": "Caelum",
+   "order": "Instruments",
+   "above_horizon": 0.0,
+   "centroid_alt": -70.22,
+   "centroid_az": 197.9,
+   "sector": 4,
+   "sectors": [
+    4
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Cam": {
+   "name": "Camelopardalis",
+   "order": "Voyagers",
+   "above_horizon": 0.523,
+   "centroid_alt": 1.45,
+   "centroid_az": 353.11,
+   "sector": 7,
+   "sectors": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.405,
+    "Cyclic": 0.595,
+    "Hidden": 0.0
+   }
+  },
+  "Cap": {
+   "name": "Capricornus",
+   "order": "Gates",
+   "above_horizon": 0.921,
+   "centroid_alt": 10.0,
+   "centroid_az": 114.19,
+   "sector": 12,
+   "sectors": [
+    1,
+    12
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Car": {
+   "name": "Carina",
+   "order": "Myths",
+   "above_horizon": 0.0,
+   "centroid_alt": -27.23,
+   "centroid_az": 208.25,
+   "sector": 5,
+   "sectors": [
+    4,
+    5,
+    6
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 0.902,
+    "Hidden": 0.098
+   }
+  },
+  "Cas": {
+   "name": "Cassiopeia",
+   "order": "Myths",
+   "above_horizon": 0.53,
+   "centroid_alt": 0.38,
+   "centroid_az": 20.27,
+   "sector": 12,
+   "sectors": [
+    1,
+    2,
+    10,
+    11,
+    12
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.151,
+    "Cyclic": 0.849,
+    "Hidden": 0.0
+   }
+  },
+  "Cen": {
+   "name": "Centaurus",
+   "order": "Myths",
+   "above_horizon": 0.842,
+   "centroid_alt": 11.78,
+   "centroid_az": 211.41,
+   "sector": 7,
+   "sectors": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Cep": {
+   "name": "Cepheus",
+   "order": "Myths",
+   "above_horizon": 1.0,
+   "centroid_alt": 18.11,
+   "centroid_az": 19.0,
+   "sector": 11,
+   "sectors": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.484,
+    "Cyclic": 0.516,
+    "Hidden": 0.0
+   }
+  },
+  "Cet": {
+   "name": "Cetus",
+   "order": "Myths",
+   "above_horizon": 0.0,
+   "centroid_alt": -50.6,
+   "centroid_az": 80.4,
+   "sector": 2,
+   "sectors": [
+    1,
+    2,
+    3
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Cha": {
+   "name": "Chamaeleon",
+   "order": "Voyagers",
+   "above_horizon": 0.0,
+   "centroid_alt": -17.99,
+   "centroid_az": 190.4,
+   "sector": 4,
+   "sectors": [
+    4,
+    5
+   ],
+   "visibility": "Hidden",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 0.0,
+    "Hidden": 1.0
+   }
+  },
+  "Cir": {
+   "name": "Circinus",
+   "order": "Instruments",
+   "above_horizon": 0.849,
+   "centroid_alt": 5.58,
+   "centroid_az": 189.64,
+   "sector": 8,
+   "sectors": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Cnc": {
+   "name": "Cancer",
+   "order": "Gates",
+   "above_horizon": 0.0,
+   "centroid_alt": -14.16,
+   "centroid_az": 296.87,
+   "sector": 6,
+   "sectors": [
+    6
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Col": {
+   "name": "Columba",
+   "order": "Voyagers",
+   "above_horizon": 0.0,
+   "centroid_alt": -64.0,
+   "centroid_az": 226.71,
+   "sector": 4,
+   "sectors": [
+    4,
+    5
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Com": {
+   "name": "Coma Berenices",
+   "order": "Myths",
+   "above_horizon": 1.0,
+   "centroid_alt": 41.18,
+   "centroid_az": 283.21,
+   "sector": 8,
+   "sectors": [
+    7,
+    8
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "CrA": {
+   "name": "Corona Australis",
+   "order": "Myths",
+   "above_horizon": 1.0,
+   "centroid_alt": 20.85,
+   "centroid_az": 151.78,
+   "sector": 11,
+   "sectors": [
+    11,
+    12
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "CrB": {
+   "name": "Corona Borealis",
+   "order": "Myths",
+   "above_horizon": 1.0,
+   "centroid_alt": 76.29,
+   "centroid_az": 340.34,
+   "sector": 9,
+   "sectors": [
+    9,
+    10
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Crt": {
+   "name": "Crater",
+   "order": "Myths",
+   "above_horizon": 1.0,
+   "centroid_alt": 10.47,
+   "centroid_az": 249.18,
+   "sector": 7,
+   "sectors": [
+    7
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Cru": {
+   "name": "Crux",
+   "order": "Voyagers",
+   "above_horizon": 0.227,
+   "centroid_alt": -1.86,
+   "centroid_az": 204.78,
+   "sector": 6,
+   "sectors": [
+    6,
+    7
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Crv": {
+   "name": "Corvus",
+   "order": "Myths",
+   "above_horizon": 1.0,
+   "centroid_alt": 22.38,
+   "centroid_az": 239.98,
+   "sector": 7,
+   "sectors": [
+    7,
+    8
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Cyg": {
+   "name": "Cygnus",
+   "order": "Myths",
+   "above_horizon": 1.0,
+   "centroid_alt": 30.84,
+   "centroid_az": 50.72,
+   "sector": 11,
+   "sectors": [
+    11,
+    12
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Del": {
+   "name": "Delphinus",
+   "order": "Myths",
+   "above_horizon": 1.0,
+   "centroid_alt": 26.0,
+   "centroid_az": 85.73,
+   "sector": 12,
+   "sectors": [
+    11,
+    12
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Dor": {
+   "name": "Dorado",
+   "order": "Voyagers",
+   "above_horizon": 0.0,
+   "centroid_alt": -47.21,
+   "centroid_az": 188.37,
+   "sector": 4,
+   "sectors": [
+    3,
+    4
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Dra": {
+   "name": "Draco",
+   "order": "Myths",
+   "above_horizon": 1.0,
+   "centroid_alt": 40.79,
+   "centroid_az": 5.21,
+   "sector": 10,
+   "sectors": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.237,
+    "Cyclic": 0.763,
+    "Hidden": 0.0
+   }
+  },
+  "Equ": {
+   "name": "Equuleus",
+   "order": "Myths",
+   "above_horizon": 1.0,
+   "centroid_alt": 17.2,
+   "centroid_az": 88.05,
+   "sector": 12,
+   "sectors": [
+    12
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Eri": {
+   "name": "Eridanus",
+   "order": "Myths",
+   "above_horizon": 0.0,
+   "centroid_alt": -83.46,
+   "centroid_az": 105.77,
+   "sector": 3,
+   "sectors": [
+    2,
+    3,
+    4
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "For": {
+   "name": "Fornax",
+   "order": "Instruments",
+   "above_horizon": 0.0,
+   "centroid_alt": -66.61,
+   "centroid_az": 125.67,
+   "sector": 3,
+   "sectors": [
+    2,
+    3
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Gem": {
+   "name": "Gemini",
+   "order": "Gates",
+   "above_horizon": 0.0,
+   "centroid_alt": -29.66,
+   "centroid_az": 313.32,
+   "sector": 5,
+   "sectors": [
+    5,
+    6
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Gru": {
+   "name": "Grus",
+   "order": "Voyagers",
+   "above_horizon": 0.0,
+   "centroid_alt": -16.48,
+   "centroid_az": 133.02,
+   "sector": 1,
+   "sectors": [
+    1,
+    2
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Her": {
+   "name": "Hercules",
+   "order": "Myths",
+   "above_horizon": 1.0,
+   "centroid_alt": 72.96,
+   "centroid_az": 54.41,
+   "sector": 10,
+   "sectors": [
+    9,
+    10,
+    11
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Hor": {
+   "name": "Horologium",
+   "order": "Instruments",
+   "above_horizon": 0.0,
+   "centroid_alt": -54.39,
+   "centroid_az": 165.56,
+   "sector": 3,
+   "sectors": [
+    3,
+    4
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Hya": {
+   "name": "Hydra",
+   "order": "Myths",
+   "above_horizon": 0.358,
+   "centroid_alt": -3.72,
+   "centroid_az": 251.27,
+   "sector": 6,
+   "sectors": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Hyi": {
+   "name": "Hydrus",
+   "order": "Voyagers",
+   "above_horizon": 0.0,
+   "centroid_alt": -35.31,
+   "centroid_az": 169.55,
+   "sector": 3,
+   "sectors": [
+    3,
+    4
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 0.458,
+    "Hidden": 0.542
+   }
+  },
+  "Ind": {
+   "name": "Indus",
+   "order": "Voyagers",
+   "above_horizon": 0.046,
+   "centroid_alt": -10.66,
+   "centroid_az": 148.68,
+   "sector": 1,
+   "sectors": [
+    1,
+    2,
+    12
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 0.887,
+    "Hidden": 0.113
+   }
+  },
+  "LMi": {
+   "name": "Leo Minor",
+   "order": "Watchers",
+   "above_horizon": 1.0,
+   "centroid_alt": 11.86,
+   "centroid_az": 301.76,
+   "sector": 7,
+   "sectors": [
+    7
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Lac": {
+   "name": "Lacerta",
+   "order": "Watchers",
+   "above_horizon": 1.0,
+   "centroid_alt": 11.09,
+   "centroid_az": 45.97,
+   "sector": 12,
+   "sectors": [
+    12
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Leo": {
+   "name": "Leo",
+   "order": "Gates",
+   "above_horizon": 0.845,
+   "centroid_alt": 11.2,
+   "centroid_az": 282.3,
+   "sector": 7,
+   "sectors": [
+    6,
+    7,
+    8
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Lep": {
+   "name": "Lepus",
+   "order": "Myths",
+   "above_horizon": 0.0,
+   "centroid_alt": -71.23,
+   "centroid_az": 267.68,
+   "sector": 4,
+   "sectors": [
+    4
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Lib": {
+   "name": "Libra",
+   "order": "Gates",
+   "above_horizon": 1.0,
+   "centroid_alt": 52.15,
+   "centroid_az": 204.69,
+   "sector": 9,
+   "sectors": [
+    8,
+    9
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Lup": {
+   "name": "Lupus",
+   "order": "Myths",
+   "above_horizon": 1.0,
+   "centroid_alt": 26.86,
+   "centroid_az": 191.61,
+   "sector": 9,
+   "sectors": [
+    8,
+    9
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Lyn": {
+   "name": "Lynx",
+   "order": "Watchers",
+   "above_horizon": 0.127,
+   "centroid_alt": -6.01,
+   "centroid_az": 324.58,
+   "sector": 6,
+   "sectors": [
+    5,
+    6,
+    7
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Lyr": {
+   "name": "Lyra",
+   "order": "Myths",
+   "above_horizon": 1.0,
+   "centroid_alt": 51.92,
+   "centroid_az": 54.92,
+   "sector": 11,
+   "sectors": [
+    10,
+    11
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Men": {
+   "name": "Mensa",
+   "order": "Instruments",
+   "above_horizon": 0.0,
+   "centroid_alt": -31.17,
+   "centroid_az": 184.7,
+   "sector": 4,
+   "sectors": [
+    3,
+    4
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 0.04,
+    "Hidden": 0.96
+   }
+  },
+  "Mic": {
+   "name": "Microscopium",
+   "order": "Instruments",
+   "above_horizon": 0.773,
+   "centroid_alt": 3.2,
+   "centroid_az": 130.2,
+   "sector": 12,
+   "sectors": [
+    1,
+    12
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Mon": {
+   "name": "Monoceros",
+   "order": "Voyagers",
+   "above_horizon": 0.0,
+   "centroid_alt": -46.13,
+   "centroid_az": 287.17,
+   "sector": 5,
+   "sectors": [
+    4,
+    5,
+    6
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Mus": {
+   "name": "Musca",
+   "order": "Voyagers",
+   "above_horizon": 0.0,
+   "centroid_alt": -7.44,
+   "centroid_az": 196.45,
+   "sector": 6,
+   "sectors": [
+    5,
+    6
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 0.59,
+    "Hidden": 0.41
+   }
+  },
+  "Nor": {
+   "name": "Norma",
+   "order": "Instruments",
+   "above_horizon": 1.0,
+   "centroid_alt": 18.88,
+   "centroid_az": 181.69,
+   "sector": 9,
+   "sectors": [
+    9,
+    10
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Oct": {
+   "name": "Octans",
+   "order": "Instruments",
+   "above_horizon": 0.0,
+   "centroid_alt": -17.9,
+   "centroid_az": 174.51,
+   "sector": 3,
+   "sectors": [
+    2,
+    3,
+    4
+   ],
+   "visibility": "Hidden",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 0.0,
+    "Hidden": 1.0
+   }
+  },
+  "Oph": {
+   "name": "Ophiuchus",
+   "order": "Gates",
+   "above_horizon": 1.0,
+   "centroid_alt": 60.88,
+   "centroid_az": 146.19,
+   "sector": 10,
+   "sectors": [
+    9,
+    10,
+    11
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Ori": {
+   "name": "Orion",
+   "order": "Myths",
+   "above_horizon": 0.0,
+   "centroid_alt": -58.38,
+   "centroid_az": 319.12,
+   "sector": 4,
+   "sectors": [
+    4,
+    5
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Pav": {
+   "name": "Pavo",
+   "order": "Voyagers",
+   "above_horizon": 0.342,
+   "centroid_alt": -2.93,
+   "centroid_az": 161.62,
+   "sector": 1,
+   "sectors": [
+    1,
+    2,
+    11,
+    12
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 0.842,
+    "Hidden": 0.158
+   }
+  },
+  "Peg": {
+   "name": "Pegasus",
+   "order": "Myths",
+   "above_horizon": 0.523,
+   "centroid_alt": 0.37,
+   "centroid_az": 69.48,
+   "sector": 12,
+   "sectors": [
+    1,
+    12
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Per": {
+   "name": "Perseus",
+   "order": "Myths",
+   "above_horizon": 0.0,
+   "centroid_alt": -25.43,
+   "centroid_az": 8.43,
+   "sector": 3,
+   "sectors": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Phe": {
+   "name": "Phoenix",
+   "order": "Voyagers",
+   "above_horizon": 0.0,
+   "centroid_alt": -39.5,
+   "centroid_az": 136.81,
+   "sector": 2,
+   "sectors": [
+    2,
+    3
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Pic": {
+   "name": "Pictor",
+   "order": "Instruments",
+   "above_horizon": 0.0,
+   "centroid_alt": -53.54,
+   "centroid_az": 200.39,
+   "sector": 4,
+   "sectors": [
+    4
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "PsA": {
+   "name": "Piscis Austrinus",
+   "order": "Myths",
+   "above_horizon": 0.025,
+   "centroid_alt": -10.24,
+   "centroid_az": 119.21,
+   "sector": 1,
+   "sectors": [
+    1,
+    12
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Psc": {
+   "name": "Pisces",
+   "order": "Gates",
+   "above_horizon": 0.0,
+   "centroid_alt": -28.62,
+   "centroid_az": 65.09,
+   "sector": 2,
+   "sectors": [
+    1,
+    2
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Pup": {
+   "name": "Puppis",
+   "order": "Myths",
+   "above_horizon": 0.0,
+   "centroid_alt": -42.57,
+   "centroid_az": 242.25,
+   "sector": 5,
+   "sectors": [
+    4,
+    5,
+    6
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Pyx": {
+   "name": "Pyxis",
+   "order": "Instruments",
+   "above_horizon": 0.0,
+   "centroid_alt": -26.29,
+   "centroid_az": 247.15,
+   "sector": 6,
+   "sectors": [
+    5,
+    6
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Ret": {
+   "name": "Reticulum",
+   "order": "Instruments",
+   "above_horizon": 0.0,
+   "centroid_alt": -48.45,
+   "centroid_az": 176.12,
+   "sector": 3,
+   "sectors": [
+    3,
+    4
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Scl": {
+   "name": "Sculptor",
+   "order": "Instruments",
+   "above_horizon": 0.0,
+   "centroid_alt": -37.9,
+   "centroid_az": 116.33,
+   "sector": 2,
+   "sectors": [
+    1,
+    2
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Sco": {
+   "name": "Scorpius",
+   "order": "Gates",
+   "above_horizon": 1.0,
+   "centroid_alt": 37.93,
+   "centroid_az": 171.89,
+   "sector": 10,
+   "sectors": [
+    9,
+    10,
+    11
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Sct": {
+   "name": "Scutum",
+   "order": "Watchers",
+   "above_horizon": 1.0,
+   "centroid_alt": 43.75,
+   "centroid_az": 126.12,
+   "sector": 11,
+   "sectors": [
+    11
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Ser": {
+   "name": "Serpens",
+   "order": "Myths",
+   "above_horizon": 1.0,
+   "centroid_alt": 74.92,
+   "centroid_az": 165.59,
+   "sector": 10,
+   "sectors": [
+    9,
+    10,
+    11
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Sex": {
+   "name": "Sextans",
+   "order": "Watchers",
+   "above_horizon": 0.466,
+   "centroid_alt": -0.54,
+   "centroid_az": 267.52,
+   "sector": 6,
+   "sectors": [
+    6,
+    7
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Sge": {
+   "name": "Sagitta",
+   "order": "Myths",
+   "above_horizon": 1.0,
+   "centroid_alt": 41.09,
+   "centroid_az": 81.78,
+   "sector": 11,
+   "sectors": [
+    11
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Sgr": {
+   "name": "Sagittarius",
+   "order": "Gates",
+   "above_horizon": 1.0,
+   "centroid_alt": 26.77,
+   "centroid_az": 136.64,
+   "sector": 11,
+   "sectors": [
+    10,
+    11,
+    12
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Tau": {
+   "name": "Taurus",
+   "order": "Gates",
+   "above_horizon": 0.0,
+   "centroid_alt": -53.39,
+   "centroid_az": 356.15,
+   "sector": 4,
+   "sectors": [
+    3,
+    4,
+    5
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Tel": {
+   "name": "Telescopium",
+   "order": "Instruments",
+   "above_horizon": 0.971,
+   "centroid_alt": 8.64,
+   "centroid_az": 152.82,
+   "sector": 12,
+   "sectors": [
+    1,
+    11,
+    12
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "TrA": {
+   "name": "Triangulum Australe",
+   "order": "Voyagers",
+   "above_horizon": 0.981,
+   "centroid_alt": 4.73,
+   "centroid_az": 181.08,
+   "sector": 9,
+   "sectors": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Tri": {
+   "name": "Triangulum",
+   "order": "Myths",
+   "above_horizon": 0.0,
+   "centroid_alt": -30.16,
+   "centroid_az": 31.17,
+   "sector": 2,
+   "sectors": [
+    2,
+    3
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Tuc": {
+   "name": "Tucana",
+   "order": "Voyagers",
+   "above_horizon": 0.0,
+   "centroid_alt": -27.66,
+   "centroid_az": 153.76,
+   "sector": 2,
+   "sectors": [
+    1,
+    2,
+    3
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 0.881,
+    "Hidden": 0.119
+   }
+  },
+  "UMa": {
+   "name": "Ursa Major",
+   "order": "Myths",
+   "above_horizon": 0.997,
+   "centroid_alt": 22.51,
+   "centroid_az": 321.94,
+   "sector": 8,
+   "sectors": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.028,
+    "Cyclic": 0.972,
+    "Hidden": 0.0
+   }
+  },
+  "UMi": {
+   "name": "Ursa Minor",
+   "order": "Myths",
+   "above_horizon": 1.0,
+   "centroid_alt": 31.84,
+   "centroid_az": 355.29,
+   "sector": 9,
+   "sectors": [
+    9,
+    10
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.783,
+    "Cyclic": 0.217,
+    "Hidden": 0.0
+   }
+  },
+  "Vel": {
+   "name": "Vela",
+   "order": "Myths",
+   "above_horizon": 0.0,
+   "centroid_alt": -20.61,
+   "centroid_az": 224.83,
+   "sector": 6,
+   "sectors": [
+    5,
+    6
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Vir": {
+   "name": "Virgo",
+   "order": "Gates",
+   "above_horizon": 1.0,
+   "centroid_alt": 41.12,
+   "centroid_az": 248.15,
+   "sector": 8,
+   "sectors": [
+    7,
+    8,
+    9
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  },
+  "Vol": {
+   "name": "Volans",
+   "order": "Voyagers",
+   "above_horizon": 0.0,
+   "centroid_alt": -30.43,
+   "centroid_az": 199.01,
+   "sector": 4,
+   "sectors": [
+    4,
+    5
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 0.635,
+    "Hidden": 0.365
+   }
+  },
+  "Vul": {
+   "name": "Vulpecula",
+   "order": "Watchers",
+   "above_horizon": 1.0,
+   "centroid_alt": 34.01,
+   "centroid_az": 72.62,
+   "sector": 11,
+   "sectors": [
+    11,
+    12
+   ],
+   "visibility": "Cyclic",
+   "visibility_shares": {
+    "Constant": 0.0,
+    "Cyclic": 1.0,
+    "Hidden": 0.0
+   }
+  }
+ },
+ "stellar_dial": {
+  "orion_return": {
+   "name": "Orion Return",
+   "year": 1987,
+   "lat": 19.4326,
+   "status": "ok",
+   "date": "1987-07-07",
+   "jd_ut": 2446984.0254,
+   "conjunction": "1987-06-15",
+   "first_star": "Tabit",
+   "margin_mag": 0.2305,
+   "days_from_event_to_birth": 6.62
+  },
+  "pleiades_rising": {
+   "name": "Pleiades Rising",
+   "year": 1987,
+   "lat": 19.4326,
+   "status": "ok",
+   "date": "1987-06-16",
+   "jd_ut": 2446963.0254,
+   "conjunction": "1987-05-21",
+   "first_star": "Alcyone",
+   "margin_mag": 0.3417,
+   "days_from_event_to_birth": 27.62
+  },
+  "sirius_zenith": {
+   "latitude": -16.695,
+   "birth_offset_deg": 36.1276
+  }
+ },
+ "asterisms": {
+  "Pleiades": {
+   "region": "Tau",
+   "alt": -45.84,
+   "az": 9.36,
+   "sector": 3,
+   "on_heart": false,
+   "at_crown": false,
+   "at_root": false
+  }
+ },
+ "time_uncertainty": {
+  "samples": 200,
+  "seed": 20260320,
+  "shares": {
+   "Crown": {
+    "Her": 0.855,
+    "Ser": 0.145
+   },
+   "Root": {
+    "Eri": 1.0
+   },
+   "Field": {
+    "Cap": 0.56,
+    "Aqr": 0.44
+   },
+   "Flame": {
+    "Leo": 1.0
+   },
+   "Frequency": {
+    "Sco": 0.71,
+    "Oph": 0.28,
+    "Lib": 0.01
+   },
+   "Form": {
+    "Tau": 1.0
+   },
+   "Moon": {
+    "Aqr": 1.0
+   }
+  }
+ },
+ "provenance": {
+  "seal_format": 2,
+  "data_sha256": {
+   "dial_stars_hyg41.csv": "04a66f16a776fc3cd2c8387406ed74fa2c6137dbdec02b58e0421d1c5ebcce87",
+   "iau_boundaries_b1875.json": "f82a7eb296b6d596a9b256c5fd8657cdc993f6968d1df3ddb7179572c4411137",
+   "sky_grid_b1875.npz": "0e1f3f2338bd9818a0d98bf56669f9eba1369c5a79aa891f74b0c9f706979ccc",
+   "zodiac_stars_hyg41.csv": "9789ab53ab2ff1cabbc8c973b3e58e9f72ae36b7e44e5ac19c1e1dbec6c04dba"
+  },
+  "libraries": {
+   "python": "3.13.18",
+   "pyerfa": "2.0.1.5",
+   "numpy": "2.5.3"
+  }
+ },
+ "seal": "4bb69a4f0d411489d974d419287b1f40a719b4512087198ce4677ee75de24f5b"
+}

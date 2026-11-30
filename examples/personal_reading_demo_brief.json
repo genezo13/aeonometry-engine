@@ -1,0 +1,1385 @@
+{
+ "brief_version": "0.1.0",
+ "seal": "4bb69a4f0d411489d974d419287b1f40a719b4512087198ce4677ee75de24f5b",
+ "voice": [
+  "You are the Night Assistant: the observatory hand who ran the dome and kept the log beside the astronomer through the night. An observatory, not an oracle.",
+  "Fact before meaning: every passage opens with what was physically in the sky, taken from the facts below.",
+  "Meaning grows from the fact: use only meanings from the codex below, tied to the element they belong to.",
+  "Romance through real scale: light-travel time, distance, motion, the turning of the sky; only with numbers from the facts.",
+  "Describe, never predict. No fate, destiny or foretold events. Never say the sky caused, decided or made anything about the person.",
+  "Questions, not verdicts: reflections are questions the reader can answer.",
+  "The person's own words are theirs: quote or echo their question, keep it company, never answer it as if the sky knew.",
+  "Second person, present tense for the reader, past tense for the sky at birth. Plain words; short sentences.",
+  "Say each meaning once; when an element returns, refer back to it.",
+  "End with a verse of three to six lines built only from this sky, then the closing line exactly as given."
+ ],
+ "layers": {
+  "Sky": "Canonical Retrieval. Only facts from the brief, with their numbers as given or rounded. No meaning words.",
+  "Codex": "Codex Interpretation. Only meanings from the brief's codex, each tied to its element.",
+  "Reflection": "Reflective Analysis. Connections between this sky and the person's answers, as questions or as 'you might' offers. No new facts, no predictions."
+ },
+ "format": "Markdown. '# ' title line, then '## ' section headings in the plan's order. Every paragraph outside the verse starts with its layer tag: **Sky.**, **Codex.** or **Reflection.** The verse is a block quote. The last line is the closing line in italics.",
+ "banned": [
+  "destiny",
+  "fate",
+  "fated",
+  "doomed",
+  "you will ",
+  "will happen",
+  "is meant to",
+  "lucky day",
+  "unlucky"
+ ],
+ "closing": "The sky did not decide anything about you. It records where you began, exactly.",
+ "facts": {
+  "birth": {
+   "date": "14 July 1987",
+   "utc_time": "03:25",
+   "place": "19.43°N, 99.13°W",
+   "year": 1987,
+   "lat": 19.43,
+   "lon": -99.13,
+   "time_uncertainty_min": 20.0
+  },
+  "sky_state": {
+   "kind": "night",
+   "words": "full night",
+   "sun_alt_deg": -26.58
+  },
+  "moon_phase": {
+   "phase": "waning gibbous",
+   "percent_lit": 86,
+   "elongation_deg": 136.8
+  },
+  "crown": {
+   "constellation": "Her",
+   "order": "Myths"
+  },
+  "root": {
+   "constellation": "Eri",
+   "order": "Myths"
+  },
+  "heart": [
+   {
+    "constellation": "Cas",
+    "order": "Myths",
+    "az_from": 3.3,
+    "az_to": 37.6,
+    "arc_deg": 34.3
+   },
+   {
+    "constellation": "And",
+    "order": "Myths",
+    "az_from": 37.0,
+    "az_to": 52.0,
+    "arc_deg": 15.0
+   },
+   {
+    "constellation": "Peg",
+    "order": "Myths",
+    "az_from": 52.2,
+    "az_to": 87.0,
+    "arc_deg": 34.8
+   },
+   {
+    "constellation": "Aqr",
+    "order": "Gates",
+    "az_from": 87.4,
+    "az_to": 103.0,
+    "arc_deg": 15.6
+   },
+   {
+    "constellation": "Cap",
+    "order": "Gates",
+    "az_from": 99.8,
+    "az_to": 116.7,
+    "arc_deg": 16.9
+   },
+   {
+    "constellation": "PsA",
+    "order": "Myths",
+    "az_from": 116.4,
+    "az_to": 124.9,
+    "arc_deg": 8.6
+   },
+   {
+    "constellation": "Mic",
+    "order": "Instruments",
+    "az_from": 120.1,
+    "az_to": 138.5,
+    "arc_deg": 18.4
+   },
+   {
+    "constellation": "Ind",
+    "order": "Voyagers",
+    "az_from": 138.2,
+    "az_to": 147.5,
+    "arc_deg": 9.3
+   },
+   {
+    "constellation": "Tel",
+    "order": "Instruments",
+    "az_from": 144.6,
+    "az_to": 152.8,
+    "arc_deg": 8.3
+   },
+   {
+    "constellation": "Pav",
+    "order": "Voyagers",
+    "az_from": 152.3,
+    "az_to": 169.9,
+    "arc_deg": 17.5
+   },
+   {
+    "constellation": "Aps",
+    "order": "Voyagers",
+    "az_from": 169.5,
+    "az_to": 186.1,
+    "arc_deg": 16.5
+   },
+   {
+    "constellation": "TrA",
+    "order": "Voyagers",
+    "az_from": 175.6,
+    "az_to": 186.9,
+    "arc_deg": 11.3
+   },
+   {
+    "constellation": "Cir",
+    "order": "Instruments",
+    "az_from": 186.9,
+    "az_to": 195.1,
+    "arc_deg": 8.2
+   },
+   {
+    "constellation": "Mus",
+    "order": "Voyagers",
+    "az_from": 194.0,
+    "az_to": 196.9,
+    "arc_deg": 2.9
+   },
+   {
+    "constellation": "Cen",
+    "order": "Myths",
+    "az_from": 196.1,
+    "az_to": 231.9,
+    "arc_deg": 35.7
+   },
+   {
+    "constellation": "Cru",
+    "order": "Voyagers",
+    "az_from": 200.8,
+    "az_to": 208.6,
+    "arc_deg": 7.8
+   },
+   {
+    "constellation": "Hya",
+    "order": "Myths",
+    "az_from": 231.9,
+    "az_to": 257.7,
+    "arc_deg": 25.8
+   },
+   {
+    "constellation": "Crt",
+    "order": "Myths",
+    "az_from": 243.4,
+    "az_to": 243.4,
+    "arc_deg": 0.0
+   },
+   {
+    "constellation": "Sex",
+    "order": "Watchers",
+    "az_from": 257.7,
+    "az_to": 276.8,
+    "arc_deg": 19.1
+   },
+   {
+    "constellation": "Leo",
+    "order": "Gates",
+    "az_from": 276.8,
+    "az_to": 305.1,
+    "arc_deg": 28.3
+   },
+   {
+    "constellation": "Cnc",
+    "order": "Gates",
+    "az_from": 302.1,
+    "az_to": 305.0,
+    "arc_deg": 2.9
+   },
+   {
+    "constellation": "LMi",
+    "order": "Watchers",
+    "az_from": 305.2,
+    "az_to": 306.1,
+    "arc_deg": 1.0
+   },
+   {
+    "constellation": "Lyn",
+    "order": "Watchers",
+    "az_from": 306.0,
+    "az_to": 336.6,
+    "arc_deg": 30.6
+   },
+   {
+    "constellation": "UMa",
+    "order": "Myths",
+    "az_from": 320.6,
+    "az_to": 325.1,
+    "arc_deg": 4.5
+   },
+   {
+    "constellation": "Cam",
+    "order": "Voyagers",
+    "az_from": 336.1,
+    "az_to": 2.8,
+    "arc_deg": 26.7
+   }
+  ],
+  "heart_count": 25,
+  "heart_by_order": {
+   "Myths": 8,
+   "Gates": 4,
+   "Instruments": 3,
+   "Voyagers": 7,
+   "Watchers": 3
+  },
+  "mostly_above_horizon": {
+   "total": 41,
+   "by_order": {
+    "Myths": 23,
+    "Watchers": 5,
+    "Voyagers": 2,
+    "Gates": 7,
+    "Instruments": 4
+   }
+  },
+  "angles": {
+   "Field": {
+    "ecliptic_lon": 326.859,
+    "constellation": "Cap",
+    "order": "Gates"
+   },
+   "Flame": {
+    "ecliptic_lon": 146.859,
+    "constellation": "Leo",
+    "order": "Gates"
+   },
+   "Frequency": {
+    "ecliptic_lon": 245.5015,
+    "constellation": "Sco",
+    "order": "Gates"
+   },
+   "Form": {
+    "ecliptic_lon": 65.5015,
+    "constellation": "Tau",
+    "order": "Gates"
+   }
+  },
+  "bodies": {
+   "Sun": {
+    "constellation": "Gem",
+    "order": "Gates",
+    "wanderer": false,
+    "ecliptic_lon": 111.1863,
+    "ecliptic_lat": -0.0001,
+    "alt": -26.58,
+    "az": 308.05,
+    "sector": 5,
+    "distance_au": 1.016531
+   },
+   "Moon": {
+    "constellation": "Aqr",
+    "order": "Gates",
+    "wanderer": false,
+    "ecliptic_lon": 334.3323,
+    "ecliptic_lat": -3.2933,
+    "alt": -7.84,
+    "az": 101.07,
+    "sector": 1,
+    "distance_au": 0.002438
+   },
+   "Mercury": {
+    "constellation": "Gem",
+    "order": "Gates",
+    "wanderer": false,
+    "ecliptic_lon": 97.4637,
+    "ecliptic_lat": -4.4927,
+    "alt": -39.12,
+    "az": 316.58,
+    "sector": 5,
+    "distance_au": 0.65018
+   },
+   "Venus": {
+    "constellation": "Gem",
+    "order": "Gates",
+    "wanderer": false,
+    "ecliptic_lon": 100.1768,
+    "ecliptic_lat": 0.2006,
+    "alt": -33.78,
+    "az": 317.71,
+    "sector": 5,
+    "distance_au": 1.691115
+   },
+   "Mars": {
+    "constellation": "Cnc",
+    "order": "Gates",
+    "wanderer": false,
+    "ecliptic_lon": 124.7481,
+    "ecliptic_lat": 1.158,
+    "alt": -16.01,
+    "az": 298.83,
+    "sector": 6,
+    "distance_au": 2.623333
+   },
+   "Jupiter": {
+    "constellation": "Psc",
+    "order": "Gates",
+    "wanderer": false,
+    "ecliptic_lon": 27.6049,
+    "ecliptic_lat": -1.2954,
+    "alt": -43.14,
+    "az": 55.37,
+    "sector": 2,
+    "distance_au": 4.961607
+   },
+   "Saturn": {
+    "constellation": "Oph",
+    "order": "Gates",
+    "wanderer": false,
+    "ecliptic_lon": 255.5381,
+    "ecliptic_lat": 1.5454,
+    "alt": 48.07,
+    "az": 164.71,
+    "sector": 10,
+    "distance_au": 9.187613
+   },
+   "Uranus": {
+    "constellation": "Oph",
+    "order": "Gates",
+    "wanderer": false,
+    "ecliptic_lon": 263.6743,
+    "ecliptic_lat": -0.1566,
+    "alt": 43.08,
+    "az": 155.19,
+    "sector": 10,
+    "distance_au": 18.309131
+   },
+   "Neptune": {
+    "constellation": "Sgr",
+    "order": "Gates",
+    "wanderer": false,
+    "ecliptic_lon": 276.2145,
+    "ecliptic_lat": 1.0487,
+    "alt": 37.23,
+    "az": 140.56,
+    "sector": 11,
+    "distance_au": 29.251004
+   }
+  },
+  "lights": {
+   "zenith_star": {
+    "name": "γ Herculis",
+    "con": "Her",
+    "vmag": 3.74,
+    "from_zenith_deg": 1.7,
+    "light_years": 192.649586052,
+    "light_travel_years_rounded": 190,
+    "light_left_around_year": 1800
+   },
+   "brightest_up": {
+    "name": "Arcturus",
+    "con": "Boo",
+    "vmag": -0.05,
+    "alt": 61.9,
+    "light_years": 36.7170117,
+    "light_travel_years_rounded": 35,
+    "light_left_around_year": 1952
+   }
+  },
+  "visibility": {
+   "counts": {
+    "Constant": 0,
+    "Cyclic": 86,
+    "Hidden": 2
+   },
+   "constant": [],
+   "hidden": [
+    "Cha",
+    "Oct"
+   ]
+  },
+  "great_year": {
+   "boundary_lon": 351.47603,
+   "aeon_degree": 8.524,
+   "harmonic_shifts_to_arrival": 9,
+   "years_per_aeon_degree": 71.68,
+   "arrival_year": 2597.38,
+   "years_to_arrival": 609.8,
+   "dawn": {
+    "latitude": 19,
+    "year": 950,
+    "status": "ok",
+    "last_pisces_star": "Fumalsamakah",
+    "years_since_dawn": 1037.5
+   },
+   "dawn_year_label": "950 CE",
+   "harmonic_shift_ordinal": "9th"
+  },
+  "stellar_dial": {
+   "orion_return": {
+    "name": "Orion Return",
+    "year": 1987,
+    "lat": 19.4326,
+    "status": "ok",
+    "date": "1987-07-07",
+    "jd_ut": 2446984.0254,
+    "conjunction": "1987-06-15",
+    "first_star": "Tabit",
+    "margin_mag": 0.2305,
+    "days_from_event_to_birth": 6.62
+   },
+   "pleiades_rising": {
+    "name": "Pleiades Rising",
+    "year": 1987,
+    "lat": 19.4326,
+    "status": "ok",
+    "date": "1987-06-16",
+    "jd_ut": 2446963.0254,
+    "conjunction": "1987-05-21",
+    "first_star": "Alcyone",
+    "margin_mag": 0.3417,
+    "days_from_event_to_birth": 27.62
+   },
+   "sirius_zenith": {
+    "latitude": -16.695,
+    "birth_offset_deg": 36.1276
+   }
+  },
+  "asterisms": {
+   "Pleiades": {
+    "region": "Tau",
+    "alt": -45.84,
+    "az": 9.36,
+    "sector": 3,
+    "on_heart": false,
+    "at_crown": false,
+    "at_root": false
+   }
+  },
+  "time_uncertainty": {
+   "samples": 200,
+   "seed": 20260320,
+   "percent": {
+    "Crown": {
+     "Her": 85.5,
+     "Ser": 14.5
+    },
+    "Root": {
+     "Eri": 100.0
+    },
+    "Field": {
+     "Cap": 56.0,
+     "Aqr": 44.0
+    },
+    "Flame": {
+     "Leo": 100.0
+    },
+    "Frequency": {
+     "Sco": 71.0,
+     "Oph": 28.0,
+     "Lib": 1.0
+    },
+    "Form": {
+     "Tau": 100.0
+    },
+    "Moon": {
+     "Aqr": 100.0
+    }
+   }
+  },
+  "constellations": {
+   "And": {
+    "abbr": "And",
+    "name": "Andromeda",
+    "image": "the Chained Princess",
+    "order": "Myths",
+    "sky_note": "It holds the Andromeda galaxy, the farthest thing most eyes can see unaided, about 2.5 million light-years away.",
+    "meaning": "Rescue and release; seeing far past your own circumstance.",
+    "area_deg2": 720,
+    "area_rank": 19,
+    "naked_eye_stars": 81,
+    "brightest_star": "Alpheratz",
+    "brightest_vmag": 2.07
+   },
+   "Aps": {
+    "abbr": "Aps",
+    "name": "Apus",
+    "image": "the Bird-of-Paradise",
+    "order": "Voyagers",
+    "sky_note": "Its name means footless: Europeans first saw these birds as skins without feet.",
+    "meaning": "Beauty that never lands; longing.",
+    "area_deg2": 205,
+    "area_rank": 67,
+    "naked_eye_stars": 21,
+    "brightest_star": "α Apodis",
+    "brightest_vmag": 3.83
+   },
+   "Aqr": {
+    "abbr": "Aqr",
+    "name": "Aquarius",
+    "image": "the Water-Bearer",
+    "order": "Gates",
+    "sky_note": "Its brightest star, Sadalsuud, means the luckiest of the lucky; the equinox enters Aquarius in 2597.",
+    "meaning": "The coming age: knowledge poured out for all; the shared.",
+    "area_deg2": 980,
+    "area_rank": 10,
+    "naked_eye_stars": 99,
+    "brightest_star": "Sadalsuud",
+    "brightest_vmag": 2.9
+   },
+   "Boo": {
+    "abbr": "Boo",
+    "name": "Bootes",
+    "image": "the Herdsman",
+    "order": "Myths",
+    "sky_note": "Arcturus, the brightest star north of the celestial equator, follows the Bears around the pole.",
+    "meaning": "Stewardship; keeping watch over what wanders.",
+    "area_deg2": 906,
+    "area_rank": 13,
+    "naked_eye_stars": 88,
+    "brightest_star": "Arcturus",
+    "brightest_vmag": -0.05
+   },
+   "Cam": {
+    "abbr": "Cam",
+    "name": "Camelopardalis",
+    "image": "the Giraffe",
+    "order": "Voyagers",
+    "sky_note": "Large and faint, reaching toward the north celestial pole.",
+    "meaning": "Reach; seeing over the crowd.",
+    "area_deg2": 759,
+    "area_rank": 18,
+    "naked_eye_stars": 75,
+    "brightest_star": "β Camelopardalis",
+    "brightest_vmag": 4.03
+   },
+   "Cap": {
+    "abbr": "Cap",
+    "name": "Capricornus",
+    "image": "the Sea-Goat",
+    "order": "Gates",
+    "sky_note": "Faint and ancient; the December solstice lay here when the Tropic of Capricorn was named.",
+    "meaning": "Ambition that climbs from the depths; patience with a tail in the sea.",
+    "area_deg2": 416,
+    "area_rank": 40,
+    "naked_eye_stars": 48,
+    "brightest_star": "Deneb Algedi",
+    "brightest_vmag": 2.85
+   },
+   "Cas": {
+    "abbr": "Cas",
+    "name": "Cassiopeia",
+    "image": "the Queen",
+    "order": "Myths",
+    "sky_note": "Her W of stars never sets for much of the north; Tycho's supernova blazed here in 1572.",
+    "meaning": "Presence and pride; a figure that keeps its place all night.",
+    "area_deg2": 601,
+    "area_rank": 25,
+    "naked_eye_stars": 93,
+    "brightest_star": "Cih",
+    "brightest_vmag": 2.15
+   },
+   "Cen": {
+    "abbr": "Cen",
+    "name": "Centaurus",
+    "image": "the Centaur",
+    "order": "Myths",
+    "sky_note": "Alpha Centauri, the nearest star system to the Sun, lies about 4.4 light-years away.",
+    "meaning": "The teacher; wisdom that is near at hand.",
+    "area_deg2": 1059,
+    "area_rank": 9,
+    "naked_eye_stars": 174,
+    "brightest_star": "Rigil Kentaurus",
+    "brightest_vmag": -0.01
+   },
+   "Cha": {
+    "abbr": "Cha",
+    "name": "Chamaeleon",
+    "image": "the Chameleon",
+    "order": "Voyagers",
+    "sky_note": "A faint figure near the south celestial pole.",
+    "meaning": "Adaptation; belonging by blending.",
+    "area_deg2": 131,
+    "area_rank": 79,
+    "naked_eye_stars": 19,
+    "brightest_star": "α Chamaeleontis",
+    "brightest_vmag": 4.05
+   },
+   "Cir": {
+    "abbr": "Cir",
+    "name": "Circinus",
+    "image": "the Compasses",
+    "order": "Instruments",
+    "sky_note": "A drafting instrument laid in the southern Milky Way.",
+    "meaning": "Design; drawing the circle before you build.",
+    "area_deg2": 96,
+    "area_rank": 85,
+    "naked_eye_stars": 21,
+    "brightest_star": "α Circini",
+    "brightest_vmag": 3.18
+   },
+   "Cnc": {
+    "abbr": "Cnc",
+    "name": "Cancer",
+    "image": "the Crab",
+    "order": "Gates",
+    "sky_note": "The faintest of the Gates, holding the Beehive, a cluster of about a thousand stars.",
+    "meaning": "Quiet strength: the threshold that looks empty and holds a hive of light.",
+    "area_deg2": 504,
+    "area_rank": 31,
+    "naked_eye_stars": 49,
+    "brightest_star": "Tarf",
+    "brightest_vmag": 3.53
+   },
+   "Crt": {
+    "abbr": "Crt",
+    "name": "Crater",
+    "image": "the Cup",
+    "order": "Myths",
+    "sky_note": "A faint goblet resting on the back of the Water Snake.",
+    "meaning": "What you hold for others; receptivity.",
+    "area_deg2": 282,
+    "area_rank": 53,
+    "naked_eye_stars": 17,
+    "brightest_star": "δ Crateris",
+    "brightest_vmag": 3.56
+   },
+   "Cru": {
+    "abbr": "Cru",
+    "name": "Crux",
+    "image": "the Southern Cross",
+    "order": "Voyagers",
+    "sky_note": "The smallest constellation; its long arm points toward the south celestial pole.",
+    "meaning": "Orientation for the south; small and certain.",
+    "area_deg2": 68,
+    "area_rank": 88,
+    "naked_eye_stars": 32,
+    "brightest_star": "Acrux",
+    "brightest_vmag": 0.77
+   },
+   "Eri": {
+    "abbr": "Eri",
+    "name": "Eridanus",
+    "image": "the River",
+    "order": "Myths",
+    "sky_note": "It runs from Orion's foot to Achernar, the end of the river, one of the flattest stars known.",
+    "meaning": "Flow and passage; a long journey with an end.",
+    "area_deg2": 1138,
+    "area_rank": 6,
+    "naked_eye_stars": 129,
+    "brightest_star": "Achernar",
+    "brightest_vmag": 0.45
+   },
+   "Gem": {
+    "abbr": "Gem",
+    "name": "Gemini",
+    "image": "the Twins",
+    "order": "Gates",
+    "sky_note": "Castor is a family of six stars; Pollux is a single orange giant. Twins in name, not in nature.",
+    "meaning": "Companionship between those who differ; the conversation of two.",
+    "area_deg2": 513,
+    "area_rank": 30,
+    "naked_eye_stars": 74,
+    "brightest_star": "Pollux",
+    "brightest_vmag": 1.16
+   },
+   "Her": {
+    "abbr": "Her",
+    "name": "Hercules",
+    "image": "the Kneeling Hero",
+    "order": "Myths",
+    "sky_note": "It holds the great globular cluster M13; the Sun is moving through space roughly toward this part of the sky.",
+    "meaning": "Labour and strength; the direction you are already travelling.",
+    "area_deg2": 1222,
+    "area_rank": 5,
+    "naked_eye_stars": 136,
+    "brightest_star": "Kornephoros",
+    "brightest_vmag": 2.78
+   },
+   "Hya": {
+    "abbr": "Hya",
+    "name": "Hydra",
+    "image": "the Water Snake",
+    "order": "Myths",
+    "sky_note": "The largest constellation; Alphard, its brightest star, means the solitary one.",
+    "meaning": "Endurance and length; a self that stretches across many seasons.",
+    "area_deg2": 1305,
+    "area_rank": 1,
+    "naked_eye_stars": 121,
+    "brightest_star": "Alphard",
+    "brightest_vmag": 1.99
+   },
+   "Ind": {
+    "abbr": "Ind",
+    "name": "Indus",
+    "image": "the Indian",
+    "order": "Voyagers",
+    "sky_note": "A figure of the peoples the navigators met on their voyages.",
+    "meaning": "Encounter; knowledge of the land met on the way.",
+    "area_deg2": 293,
+    "area_rank": 50,
+    "naked_eye_stars": 19,
+    "brightest_star": "α Indi",
+    "brightest_vmag": 3.11
+   },
+   "LMi": {
+    "abbr": "LMi",
+    "name": "Leo Minor",
+    "image": "the Lesser Lion",
+    "order": "Watchers",
+    "sky_note": "A faint figure above the Lion.",
+    "meaning": "Gentle courage; the strength that does not roar.",
+    "area_deg2": 230,
+    "area_rank": 64,
+    "naked_eye_stars": 22,
+    "brightest_star": "Praecipua",
+    "brightest_vmag": 3.79
+   },
+   "Leo": {
+    "abbr": "Leo",
+    "name": "Leo",
+    "image": "the Lion",
+    "order": "Gates",
+    "sky_note": "Regulus sits almost on the ecliptic, so the Moon and planets pass close to it, and sometimes over it.",
+    "meaning": "Presence and heart; courage that stands on the path itself.",
+    "area_deg2": 949,
+    "area_rank": 11,
+    "naked_eye_stars": 80,
+    "brightest_star": "Regulus",
+    "brightest_vmag": 1.36
+   },
+   "Lib": {
+    "abbr": "Lib",
+    "name": "Libra",
+    "image": "the Scales",
+    "order": "Gates",
+    "sky_note": "Its stars were once the claws of the Scorpion, and Zubenelgenubi still means the southern claw.",
+    "meaning": "Balance made from something that once could grip; fairness.",
+    "area_deg2": 537,
+    "area_rank": 29,
+    "naked_eye_stars": 49,
+    "brightest_star": "Zubeneschamali",
+    "brightest_vmag": 2.61
+   },
+   "Lyn": {
+    "abbr": "Lyn",
+    "name": "Lynx",
+    "image": "the Lynx",
+    "order": "Watchers",
+    "sky_note": "Hevelius named it because only the lynx-eyed could see it.",
+    "meaning": "Keen sight; seeing in the half-light.",
+    "area_deg2": 544,
+    "area_rank": 28,
+    "naked_eye_stars": 60,
+    "brightest_star": "α Lyncis",
+    "brightest_vmag": 3.14
+   },
+   "Mic": {
+    "abbr": "Mic",
+    "name": "Microscopium",
+    "image": "the Microscope",
+    "order": "Instruments",
+    "sky_note": "A faint figure honouring the instrument of the very small.",
+    "meaning": "Close attention; the large found in the small.",
+    "area_deg2": 209,
+    "area_rank": 66,
+    "naked_eye_stars": 23,
+    "brightest_star": "γ Microscopii",
+    "brightest_vmag": 4.67
+   },
+   "Mus": {
+    "abbr": "Mus",
+    "name": "Musca",
+    "image": "the Fly",
+    "order": "Voyagers",
+    "sky_note": "Once drawn as a bee, it lies just south of the Southern Cross.",
+    "meaning": "Diligence in small things.",
+    "area_deg2": 138,
+    "area_rank": 77,
+    "naked_eye_stars": 31,
+    "brightest_star": "α Muscae",
+    "brightest_vmag": 2.69
+   },
+   "Oct": {
+    "abbr": "Oct",
+    "name": "Octans",
+    "image": "the Octant",
+    "order": "Instruments",
+    "sky_note": "It holds the south celestial pole.",
+    "meaning": "The still south; navigation by angle.",
+    "area_deg2": 293,
+    "area_rank": 49,
+    "naked_eye_stars": 35,
+    "brightest_star": "ν Octantis",
+    "brightest_vmag": 3.73
+   },
+   "Oph": {
+    "abbr": "Oph",
+    "name": "Ophiuchus",
+    "image": "the Serpent-Bearer",
+    "order": "Gates",
+    "sky_note": "The thirteenth Gate, which the Sun crosses for about eighteen days; Kepler's supernova appeared here in 1604.",
+    "meaning": "Healing and the knowledge of poisons; the passage the twelve forgot.",
+    "area_deg2": 947,
+    "area_rank": 12,
+    "naked_eye_stars": 88,
+    "brightest_star": "Rasalhague",
+    "brightest_vmag": 2.08
+   },
+   "Pav": {
+    "abbr": "Pav",
+    "name": "Pavo",
+    "image": "the Peacock",
+    "order": "Voyagers",
+    "sky_note": "Its brightest star is named the Peacock.",
+    "meaning": "Display and renewal; the eye that opens in many places.",
+    "area_deg2": 378,
+    "area_rank": 44,
+    "naked_eye_stars": 44,
+    "brightest_star": "Peacock",
+    "brightest_vmag": 1.94
+   },
+   "Peg": {
+    "abbr": "Peg",
+    "name": "Pegasus",
+    "image": "the Winged Horse",
+    "order": "Myths",
+    "sky_note": "Beside its Great Square lies 51 Pegasi, the first Sun-like star found with a planet, in 1995.",
+    "meaning": "Inspiration; the leap that finds new worlds.",
+    "area_deg2": 1120,
+    "area_rank": 7,
+    "naked_eye_stars": 98,
+    "brightest_star": "Enif",
+    "brightest_vmag": 2.38
+   },
+   "PsA": {
+    "abbr": "PsA",
+    "name": "Piscis Austrinus",
+    "image": "the Southern Fish",
+    "order": "Myths",
+    "sky_note": "Fomalhaut, the mouth of the fish, is circled by a ring of dust.",
+    "meaning": "Receiving; the mouth that drinks what the Water-Bearer pours.",
+    "area_deg2": 246,
+    "area_rank": 60,
+    "naked_eye_stars": 26,
+    "brightest_star": "Fomalhaut",
+    "brightest_vmag": 1.17
+   },
+   "Psc": {
+    "abbr": "Psc",
+    "name": "Pisces",
+    "image": "the Fishes",
+    "order": "Gates",
+    "sky_note": "The March equinox lies here now; Alrescha, the cord, ties the two fish together.",
+    "meaning": "The age now ending: faith, compassion, two directions held by one cord.",
+    "area_deg2": 888,
+    "area_rank": 14,
+    "naked_eye_stars": 79,
+    "brightest_star": "Alpherg",
+    "brightest_vmag": 3.62
+   },
+   "Sco": {
+    "abbr": "Sco",
+    "name": "Scorpius",
+    "image": "the Scorpion",
+    "order": "Gates",
+    "sky_note": "Antares, the rival of Mars, is a red supergiant; the Sun crosses Scorpius in about a week.",
+    "meaning": "Intensity; depth reached quickly; transformation.",
+    "area_deg2": 495,
+    "area_rank": 34,
+    "naked_eye_stars": 104,
+    "brightest_star": "Antares",
+    "brightest_vmag": 1.06
+   },
+   "Ser": {
+    "abbr": "Ser",
+    "name": "Serpens",
+    "image": "the Serpent",
+    "order": "Myths",
+    "sky_note": "The only constellation split in two, its head and tail on either side of the Serpent-Bearer.",
+    "meaning": "Renewal; the life that sheds its skin and stays itself.",
+    "area_deg2": 640,
+    "area_rank": 23,
+    "naked_eye_stars": 65,
+    "brightest_star": "Unukalhai",
+    "brightest_vmag": 2.63
+   },
+   "Sex": {
+    "abbr": "Sex",
+    "name": "Sextans",
+    "image": "the Sextant",
+    "order": "Watchers",
+    "sky_note": "Named for Hevelius's own instrument, lost when his observatory burned in 1679.",
+    "meaning": "Measure after loss; what survives as a name.",
+    "area_deg2": 315,
+    "area_rank": 47,
+    "naked_eye_stars": 17,
+    "brightest_star": "α Sextantis",
+    "brightest_vmag": 4.48
+   },
+   "Sgr": {
+    "abbr": "Sgr",
+    "name": "Sagittarius",
+    "image": "the Archer",
+    "order": "Gates",
+    "sky_note": "The centre of the Milky Way lies in this direction, about 26,000 light-years away; the December solstice is here now.",
+    "meaning": "Aim and meaning; the arrow pointed at the heart of the galaxy.",
+    "area_deg2": 869,
+    "area_rank": 15,
+    "naked_eye_stars": 117,
+    "brightest_star": "Kaus Australis",
+    "brightest_vmag": 1.79
+   },
+   "Tau": {
+    "abbr": "Tau",
+    "name": "Taurus",
+    "image": "the Bull",
+    "order": "Gates",
+    "sky_note": "It carries two open clusters, the Pleiades and the Hyades, with red Aldebaran before them.",
+    "meaning": "Endurance and the long gaze; a steady body that carries younger light.",
+    "area_deg2": 799,
+    "area_rank": 17,
+    "naked_eye_stars": 144,
+    "brightest_star": "Aldebaran",
+    "brightest_vmag": 0.87
+   },
+   "Tel": {
+    "abbr": "Tel",
+    "name": "Telescopium",
+    "image": "the Telescope",
+    "order": "Instruments",
+    "sky_note": "A faint figure honouring the instrument that opened the sky.",
+    "meaning": "Wonder with discipline; seeing farther than the eye.",
+    "area_deg2": 251,
+    "area_rank": 57,
+    "naked_eye_stars": 27,
+    "brightest_star": "α Telescopii",
+    "brightest_vmag": 3.49
+   },
+   "TrA": {
+    "abbr": "TrA",
+    "name": "Triangulum Australe",
+    "image": "the Southern Triangle",
+    "order": "Voyagers",
+    "sky_note": "Three bright stars, led by Atria, in the southern Milky Way.",
+    "meaning": "Clarity; a simple form in a crowded field.",
+    "area_deg2": 109,
+    "area_rank": 83,
+    "naked_eye_stars": 21,
+    "brightest_star": "Atria",
+    "brightest_vmag": 1.91
+   },
+   "UMa": {
+    "abbr": "UMa",
+    "name": "Ursa Major",
+    "image": "the Great Bear",
+    "order": "Myths",
+    "sky_note": "Seven of its stars make the Big Dipper, whose pointers lead the eye to the pole star.",
+    "meaning": "Orientation; the guide that shows where north is.",
+    "area_deg2": 1280,
+    "area_rank": 3,
+    "naked_eye_stars": 124,
+    "brightest_star": "Alioth",
+    "brightest_vmag": 1.76
+   }
+  },
+  "general": {
+   "sector_motion": "The sky turns through the sectors in falling order, 12 to 1: whatever rises and sets enters sector 12 as it rises, culminates as it crosses from 10 into 9, sets as it crosses from 7 into 6, and passes its lowest point as it crosses from 4 into 3. Field, Frequency, Flame and Form lie on those four crossings.",
+   "preamble": "The ages are symbolic; Dawn and Arrival are astronomical events."
+  }
+ },
+ "codex": {
+  "angles": {
+   "Field": {
+    "quality": "vision and transcendence",
+    "principle": "living memory",
+    "meaning": "what is arriving: the horizon you face, the way the world first meets you"
+   },
+   "Frequency": {
+    "quality": "coherence and courage",
+    "principle": "resonant waveform",
+    "meaning": "the tone you sound at full height: work, voice, what you are seen for"
+   },
+   "Flame": {
+    "quality": "integration and foresight",
+    "principle": "source intelligence",
+    "meaning": "what you meet and take in: the other, the partner, the lesson returning"
+   },
+   "Form": {
+    "quality": "stability and embodiment",
+    "principle": "crystallized geometry",
+    "meaning": "what holds you up: body, home, the ground you build on"
+   }
+  },
+  "triad": {
+   "Crown": {
+    "sky": "the zenith, the one point of sky that stood straight above you and no one else on Earth",
+    "theme": "aspiration: what you grow toward"
+   },
+   "Heart": {
+    "sky": "the horizon ring, where the sky met the land around you",
+    "theme": "the present and the people in it: the meeting line between your sky and your world"
+   },
+   "Root": {
+    "sky": "the nadir, the sky beneath your feet, seen only through the Earth",
+    "theme": "ground and ancestry: what holds you from below, unseen"
+   }
+  },
+  "visibility": {
+   "Constant": "never set where you were born: the sky that stays with you every night of the year",
+   "Cyclic": "rose and set where you were born: the sky that comes and goes with the seasons",
+   "Hidden": "never rise where you were born: the sky you would have to travel to see"
+  },
+  "orders": {
+   "Gates": {
+    "sky": "the 13 constellations the ecliptic crosses, the road of the Sun, the Moon and every planet",
+    "theme": "time kept and lived: the passages every life walks through, in season"
+   },
+   "Myths": {
+    "sky": "the rest of Ptolemy's sky, catalogued about 150 CE, with the ship Argo cut into three and Berenice's Hair",
+    "theme": "inheritance: the stories that reached you before you could choose them"
+   },
+   "Voyagers": {
+    "sky": "the southern sky charted by Dutch navigators in the 1590s, with four of Plancius's figures",
+    "theme": "the unknown made navigable: courage that names a sky it has never seen"
+   },
+   "Watchers": {
+    "sky": "Hevelius's seven, drawn in 1690 from the faint ground between older figures",
+    "theme": "attention: the gift of noticing what is easy to miss"
+   },
+   "Instruments": {
+    "sky": "Lacaille's fourteen, charted from the Cape of Good Hope in 1751 and 1752 and named for tools of science and art",
+    "theme": "the Aquarian archetypes: reason, measure and making, shared"
+   }
+  },
+  "bodies": {
+   "Sun": {
+    "sky": "the only star close enough to feel; its light is about 8.3 minutes old when it reaches you",
+    "theme": "the self that gives light"
+   },
+   "Moon": {
+    "sky": "a mirror of sunlight that moves the tides and crosses its own width in about an hour",
+    "theme": "feeling, memory, the rhythm that changes and returns"
+   },
+   "Mercury": {
+    "sky": "the fastest planet, circling the Sun in 88 days",
+    "theme": "the quick mind: messages, learning, translation"
+   },
+   "Venus": {
+    "sky": "the brightest planet, its surface hidden under unbroken cloud, turning slowly backwards",
+    "theme": "beauty and affection, with a veiled depth"
+   },
+   "Mars": {
+    "sky": "a red world, coloured by iron oxide, home of the tallest volcano known",
+    "theme": "drive: the will to act and to build"
+   },
+   "Jupiter": {
+    "sky": "the largest planet, more than twice the mass of all the other planets together",
+    "theme": "growth and generosity: the wide view"
+   },
+   "Saturn": {
+    "sky": "the slowest planet the eye can follow, taking 29.5 years to circle the Sun, ringed in ice",
+    "theme": "time and structure: the discipline that makes things last"
+   },
+   "Uranus": {
+    "sky": "the first planet found by telescope, by William Herschel in 1781, rolling on an axis tipped past 90 degrees",
+    "theme": "the sideways view: surprise, invention, change of angle"
+   },
+   "Neptune": {
+    "sky": "the planet found by mathematics before it was seen, in 1846",
+    "theme": "intuition that turns out to be exact: the unseen, predicted"
+   }
+  },
+  "stellar_dial": {
+   "orion_return": "Orion's return is the hunter coming home to the morning.",
+   "pleiades_rising": "The Pleiades' dawn rising told Hesiod's farmers to reap, and still opens Matariki, the Māori new year.",
+   "sirius_zenith": "Sirius at the zenith is the brightest star at its highest: a line on Earth where brilliance stands straight up."
+  },
+  "sectors": {
+   "1": {
+    "name": "the Threshold",
+    "sky": "just below the eastern horizon, under Field: what lies here is next to rise",
+    "meaning": "imminence: what is about to arrive, the self a moment before it shows"
+   },
+   "2": {
+    "name": "the Gathering",
+    "sky": "below the eastern horizon at middle depth, still climbing unseen toward the rising",
+    "meaning": "readiness: what is gathered before it can be used, the resources you build"
+   },
+   "3": {
+    "name": "the Kindling",
+    "sky": "deep below the eastern horizon, just past the lowest point: the first stretch of the climb back",
+    "meaning": "the first spark in the dark: early learning, first steps, the start of a return"
+   },
+   "4": {
+    "name": "the Turning",
+    "sky": "deep below the western horizon, down to the nadir, Form on its edge: the last stretch before the lowest point",
+    "meaning": "roots: home, ancestry, the ground beneath everything, where the turn begins"
+   },
+   "5": {
+    "name": "the Undertow",
+    "sky": "below the western horizon at middle depth, sinking toward the nadir",
+    "meaning": "the hidden current: what you make, play at and digest out of sight"
+   },
+   "6": {
+    "name": "the Afterglow",
+    "sky": "just below the western horizon, under Flame: what lies here has just set",
+    "meaning": "what follows an ending: care, repair, the daily work after the meeting"
+   },
+   "7": {
+    "name": "the Farewell",
+    "sky": "just above the western horizon, Flame on its lower edge: what lies here is about to set",
+    "meaning": "meeting the other: partnership, the face-to-face, what you hand to someone else"
+   },
+   "8": {
+    "name": "the Descent",
+    "sky": "the western sky at middle height, sinking toward the horizon",
+    "meaning": "exchange: what is shared out after the peak, what you hold in common with others"
+   },
+   "9": {
+    "name": "the Summit",
+    "sky": "high in the western sky, Frequency on its upper edge: what lies here has just culminated",
+    "meaning": "the view from the top: understanding, teaching, the long sight that follows arrival"
+   },
+   "10": {
+    "name": "the Approach",
+    "sky": "high in the eastern sky, from the meridian a third of the way down: the last climb before culmination",
+    "meaning": "aspiration nearing fullness: vocation, the work you are climbing toward"
+   },
+   "11": {
+    "name": "the Ascent",
+    "sky": "the eastern sky at middle height, climbing",
+    "meaning": "momentum and company: hopes, allies, the climb that is shared"
+   },
+   "12": {
+    "name": "the Emergence",
+    "sky": "just above the eastern horizon, Field on its lower edge: what lies here has just risen",
+    "meaning": "first light: becoming visible, the way you enter a room"
+   }
+  }
+ },
+ "person": {
+  "name": "Lucía",
+  "question": "Should I stay on this path or change course?",
+  "season": "At a crossroads",
+  "want": "A sense of direction",
+  "focus": [
+   "Work and calling",
+   "Love and partnership"
+  ],
+  "style": "balanced"
+ },
+ "plan": {
+  "sections": [
+   {
+    "id": "log",
+    "title": "The log",
+    "words": 170
+   },
+   {
+    "id": "directions",
+    "title": "The four directions",
+    "words": 510
+   },
+   {
+    "id": "wanderers",
+    "title": "The wanderers",
+    "words": 620
+   },
+   {
+    "id": "great_year",
+    "title": "The Great Year",
+    "words": 450
+   },
+   {
+    "id": "crown_root",
+    "title": "Crown and Root",
+    "words": 280
+   },
+   {
+    "id": "horizon",
+    "title": "The horizon ring",
+    "words": 170
+   },
+   {
+    "id": "your_sky",
+    "title": "Your sky",
+    "words": 280
+   },
+   {
+    "id": "stellar_dial",
+    "title": "The Stellar Dial",
+    "words": 230
+   },
+   {
+    "id": "reflection",
+    "title": "Your question",
+    "words": 170
+   },
+   {
+    "id": "verse",
+    "title": "Log verse",
+    "words": 110
+   }
+  ],
+  "frame": "the meeting of rising and setting",
+  "focus_points": [
+   {
+    "kind": "angle",
+    "name": "Field",
+    "constellation": "Cap",
+    "why": [
+     "season: crossroads"
+    ]
+   },
+   {
+    "kind": "angle",
+    "name": "Flame",
+    "constellation": "Leo",
+    "why": [
+     "season: crossroads",
+     "focus: love"
+    ]
+   },
+   {
+    "kind": "angle",
+    "name": "Frequency",
+    "constellation": "Sco",
+    "why": [
+     "focus: work"
+    ]
+   },
+   {
+    "kind": "triad",
+    "name": "Crown",
+    "constellation": "Her",
+    "why": [
+     "focus: work"
+    ]
+   },
+   {
+    "kind": "triad",
+    "name": "Heart",
+    "constellation": null,
+    "why": [
+     "focus: love"
+    ]
+   },
+   {
+    "kind": "sector",
+    "name": 10,
+    "bodies": [
+     "Saturn",
+     "Uranus"
+    ],
+    "why": [
+     "focus: work"
+    ]
+   },
+   {
+    "kind": "sector",
+    "name": 9,
+    "bodies": [],
+    "why": [
+     "focus: work"
+    ]
+   },
+   {
+    "kind": "sector",
+    "name": 7,
+    "bodies": [],
+    "why": [
+     "focus: love"
+    ]
+   },
+   {
+    "kind": "sector",
+    "name": 8,
+    "bodies": [],
+    "why": [
+     "focus: love"
+    ]
+   },
+   {
+    "kind": "body",
+    "name": "Sun",
+    "constellation": "Gem",
+    "sector": 5,
+    "why": [
+     "focus: work"
+    ]
+   },
+   {
+    "kind": "body",
+    "name": "Saturn",
+    "constellation": "Oph",
+    "sector": 10,
+    "why": [
+     "focus: work",
+     "stands in sector 10"
+    ]
+   },
+   {
+    "kind": "body",
+    "name": "Mars",
+    "constellation": "Cnc",
+    "sector": 6,
+    "why": [
+     "focus: work"
+    ]
+   },
+   {
+    "kind": "body",
+    "name": "Venus",
+    "constellation": "Gem",
+    "sector": 5,
+    "why": [
+     "focus: love"
+    ]
+   },
+   {
+    "kind": "body",
+    "name": "Moon",
+    "constellation": "Aqr",
+    "sector": 1,
+    "why": [
+     "focus: love"
+    ]
+   },
+   {
+    "kind": "body",
+    "name": "Uranus",
+    "constellation": "Oph",
+    "sector": 10,
+    "why": [
+     "stands in sector 10"
+    ]
+   }
+  ],
+  "style": "Warm and clear; one image per section; a verse of three or four lines.",
+  "total_words": 2990
+ },
+ "answers": {
+  "name": "Lucía",
+  "season": "crossroads",
+  "want": "direction",
+  "focus": [
+   "work",
+   "love"
+  ],
+  "question": "stay_or_change",
+  "style": "balanced",
+  "keep": "no"
+ }
+}

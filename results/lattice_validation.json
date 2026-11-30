@@ -1,0 +1,340 @@
+{
+ "angles_max_abs_diff_deg": {
+  "Field": 1.1368683772161603e-13,
+  "Frequency": 1.1368683772161603e-13,
+  "Flame": 1.1368683772161603e-13,
+  "Form": 1.1368683772161603e-13
+ },
+ "lst_j2000_h": 18.6971382,
+ "moon_geocentric_j2000": {
+  "lon": 223.321,
+  "lat": 5.171,
+  "distance_km": 402447.0
+ },
+ "campanus_cardinals": {
+  "east": 1,
+  "nadir": 4,
+  "west": 7,
+  "zenith": 10
+ },
+ "stars_axis_checks": [
+  {
+   "lat": -60.0,
+   "area_above_deg2": 20623.1,
+   "classes": {
+    "Constant": 27,
+    "Cyclic": 53,
+    "Hidden": 8
+   },
+   "angles_found": true
+  },
+  {
+   "lat": -33.9,
+   "area_above_deg2": 20622.8,
+   "classes": {
+    "Constant": 10,
+    "Cyclic": 77,
+    "Hidden": 1
+   },
+   "angles_found": true
+  },
+  {
+   "lat": 0.0,
+   "area_above_deg2": 20623.7,
+   "classes": {
+    "Constant": 0,
+    "Cyclic": 88,
+    "Hidden": 0
+   },
+   "angles_found": true
+  },
+  {
+   "lat": 19.4,
+   "area_above_deg2": 20617.3,
+   "classes": {
+    "Constant": 0,
+    "Cyclic": 86,
+    "Hidden": 2
+   },
+   "angles_found": true
+  },
+  {
+   "lat": 51.4779,
+   "area_above_deg2": 20623.9,
+   "classes": {
+    "Constant": 5,
+    "Cyclic": 61,
+    "Hidden": 22
+   },
+   "angles_found": true
+  },
+  {
+   "lat": 70.0,
+   "area_above_deg2": 20642.7,
+   "classes": {
+    "Constant": 17,
+    "Cyclic": 37,
+    "Hidden": 34
+   },
+   "angles_found": true
+  }
+ ],
+ "order_counts": {
+  "Gates": 13,
+  "Myths": 38,
+  "Voyagers": 16,
+  "Watchers": 7,
+  "Instruments": 14
+ },
+ "seal_reproducible": true,
+ "dial_consistency": {
+  "sirius_cairo_2000": {
+   "group_search": "2000-08-06",
+   "single_star_engine": "2000-06-01 + 66 d"
+  },
+  "pleiades_40N_2026": {
+   "group_search": "2026-06-25",
+   "single_star_engine_alcyone": "2026-05-01 + 55 d"
+  }
+ },
+ "dial_star_counts": {
+  "Orion": 128,
+  "Pleiades": 11,
+  "Sirius": 1
+ },
+ "dial_2026_lon0": [
+  {
+   "lat": -60,
+   "orion_return": "2026-05-20",
+   "orion_first_star": "Rigel",
+   "pleiades_rising": "2026-07-25"
+  },
+  {
+   "lat": -33.9,
+   "orion_return": "2026-06-07",
+   "orion_first_star": "Rigel",
+   "pleiades_rising": "2026-06-17"
+  },
+  {
+   "lat": 0,
+   "orion_return": "2026-06-26",
+   "orion_first_star": "Rigel",
+   "pleiades_rising": "2026-06-14"
+  },
+  {
+   "lat": 30,
+   "orion_return": "2026-07-13",
+   "orion_first_star": "Tabit",
+   "pleiades_rising": "2026-06-19"
+  },
+  {
+   "lat": 40,
+   "orion_return": "2026-07-21",
+   "orion_first_star": "Tabit",
+   "pleiades_rising": "2026-06-25"
+  },
+  {
+   "lat": 51.48,
+   "orion_return": "2026-08-02",
+   "orion_first_star": "Betelgeuse",
+   "pleiades_rising": "2026-07-10"
+  },
+  {
+   "lat": 60,
+   "orion_return": "2026-08-11",
+   "orion_first_star": "Betelgeuse",
+   "pleiades_rising": "2026-07-30"
+  },
+  {
+   "lat": 70,
+   "orion_return": "2026-08-26",
+   "orion_first_star": "Betelgeuse",
+   "pleiades_rising": "2026-08-23"
+  }
+ ],
+ "sirius_zenith_latitude": {
+  "2000": -16.718,
+  "2026": -16.752,
+  "2100": -16.862,
+  "2597": -17.752
+ },
+ "pleiades_zenith_test": {
+  "utc_minute": 1392,
+  "region": "Tau",
+  "alt": 89.79,
+  "az": 62.88,
+  "sector": 10,
+  "on_heart": false,
+  "at_crown": true,
+  "at_root": false
+ },
+ "reading_checks": {
+  "births": 10,
+  "deterministic": true,
+  "words_min_max": [
+   1496,
+   1578
+  ],
+  "banned_phrases_found": [],
+  "codex_entries": 88,
+  "sky_facts_entries": 88
+ },
+ "sirius_sector_crossings_2026_01_15": {
+  "40.0": [
+   {
+    "from": 9,
+    "to": 8,
+    "alt": 30.7,
+    "hour_angle": 18.4
+   },
+   {
+    "from": 8,
+    "to": 7,
+    "alt": 21.4,
+    "hour_angle": 41.5
+   },
+   {
+    "from": 7,
+    "to": 6,
+    "alt": -0.1,
+    "hour_angle": 75.6
+   },
+   {
+    "from": 6,
+    "to": 5,
+    "alt": -30.2,
+    "hour_angle": 115.7
+   },
+   {
+    "from": 5,
+    "to": 4,
+    "alt": -55.6,
+    "hour_angle": 150.8
+   },
+   {
+    "from": 4,
+    "to": 3,
+    "alt": -66.8,
+    "hour_angle": -179.7
+   },
+   {
+    "from": 3,
+    "to": 2,
+    "alt": -55.2,
+    "hour_angle": -150.1
+   },
+   {
+    "from": 2,
+    "to": 1,
+    "alt": -29.7,
+    "hour_angle": -115.0
+   },
+   {
+    "from": 1,
+    "to": 12,
+    "alt": 0.3,
+    "hour_angle": -74.9
+   },
+   {
+    "from": 12,
+    "to": 11,
+    "alt": 21.5,
+    "hour_angle": -41.3
+   },
+   {
+    "from": 11,
+    "to": 10,
+    "alt": 30.9,
+    "hour_angle": -17.7
+   },
+   {
+    "from": 10,
+    "to": 9,
+    "alt": 33.2,
+    "hour_angle": 0.3
+   }
+  ],
+  "-33.9": [
+   {
+    "from": 9,
+    "to": 8,
+    "alt": 57.4,
+    "hour_angle": 30.9
+   },
+   {
+    "from": 8,
+    "to": 7,
+    "alt": 29.8,
+    "hour_angle": 65.0
+   },
+   {
+    "from": 7,
+    "to": 6,
+    "alt": -0.4,
+    "hour_angle": 102.1
+   },
+   {
+    "from": 6,
+    "to": 5,
+    "alt": -23.5,
+    "hour_angle": 134.7
+   },
+   {
+    "from": 5,
+    "to": 4,
+    "alt": -35.8,
+    "hour_angle": 159.8
+   },
+   {
+    "from": 4,
+    "to": 3,
+    "alt": -39.3,
+    "hour_angle": -179.7
+   },
+   {
+    "from": 3,
+    "to": 2,
+    "alt": -35.6,
+    "hour_angle": -159.1
+   },
+   {
+    "from": 2,
+    "to": 1,
+    "alt": -23.1,
+    "hour_angle": -134.0
+   },
+   {
+    "from": 1,
+    "to": 12,
+    "alt": 0.2,
+    "hour_angle": -101.4
+   },
+   {
+    "from": 12,
+    "to": 11,
+    "alt": 30.3,
+    "hour_angle": -64.3
+   },
+   {
+    "from": 11,
+    "to": 10,
+    "alt": 57.9,
+    "hour_angle": -30.3
+   },
+   {
+    "from": 10,
+    "to": 9,
+    "alt": 72.9,
+    "hour_angle": 0.3
+   }
+  ]
+ },
+ "personal_reading_checks": {
+  "demo": true,
+  "demo_words": 2489,
+  "template_mexico": true,
+  "tampered_errors_found": 8,
+  "tampered_ok": false
+ },
+ "reference_seal": "13423e4c168614ddb76a5403da6d8502aeb525a166793950c3ae5b5762c92545"
+}

@@ -1,0 +1,123 @@
+{
+  "engine": "aeonheliacal",
+  "engine_version": "0.1.0",
+  "config": {
+    "atmosphere": {
+      "pressure_hpa": 1013.25,
+      "temperature_c": 15.0,
+      "relative_humidity": 40.0,
+      "elevation_m": 0.0,
+      "aerosol_scale": 1.0
+    },
+    "observer": {
+      "age": 30.0,
+      "snellen": 1.0
+    },
+    "model": {
+      "precession": "iau2006",
+      "scale_heights_m": [
+        8200.0,
+        1500.0,
+        20000.0,
+        8200.0
+      ],
+      "night_sky_b0": 1e-13,
+      "solar_cycle": "mean",
+      "moon": "none",
+      "use_star_color": true,
+      "zodiac": [
+        "Ari",
+        "Tau",
+        "Gem",
+        "Cnc",
+        "Leo",
+        "Vir",
+        "Lib",
+        "Sco",
+        "Oph",
+        "Sgr",
+        "Cap",
+        "Aqr",
+        "Psc"
+      ],
+      "star_mag_limit": 6.0,
+      "sun_alt_min_deg": -20.0,
+      "sun_alt_max_deg": 0.0,
+      "sun_alt_step_deg": 0.25,
+      "star_horizon_deg": -0.5667,
+      "sun_horizon_deg": -0.8333,
+      "deltat": "morrison_stephenson_2004"
+    }
+  },
+  "run": {
+    "events": {
+      "arrival_year_iau2006": 2597.38,
+      "arrival_year_vondrak2011": 2597.38
+    },
+    "dawn_definition": "first year in which no Pisces star (IAU, V<=6.0) is visible to the standard observer on the March-equinox morning",
+    "reference_star_for_arc": {
+      "V": 2.95,
+      "B-V": 0.9
+    },
+    "window_years": [
+      -500,
+      2600
+    ],
+    "latitudes": [
+      -60,
+      -55,
+      -50,
+      -45,
+      -40,
+      -35,
+      -30,
+      -25,
+      -20,
+      -15,
+      -10,
+      -5,
+      0,
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60
+    ],
+    "monte_carlo": {
+      "samples": 100,
+      "seed": 20260320,
+      "priors": {
+        "relative_humidity": "uniform 20-80 %",
+        "temperature_c": "uniform 0-30 C",
+        "aerosol_scale": "lognormal, median 1, sigma(ln) 0.35",
+        "observer_age": "uniform 20-50 yr",
+        "snellen": "lognormal, median 1, sigma(ln) 0.15, clipped 0.6-2.0"
+      }
+    },
+    "provenance": {
+      "manifest_version": 2,
+      "data_sha256": {
+        "iau_boundaries_b1875.json": "f82a7eb296b6d596a9b256c5fd8657cdc993f6968d1df3ddb7179572c4411137",
+        "zodiac_stars_hyg41.csv": "9789ab53ab2ff1cabbc8c973b3e58e9f72ae36b7e44e5ac19c1e1dbec6c04dba"
+      },
+      "code_sha256": "532d046232f50fe05f50b23403202ad8244c823e54d8a2ba1ced5e34a663b73a",
+      "libraries": {
+        "python": "3.13.18",
+        "pyerfa": "2.0.1.5",
+        "numpy": "2.5.3"
+      },
+      "outputs_sha256": {
+        "dawn_by_latitude.csv": "8fa297ee44532cbd8a88c7c9b8ab6512e27562fc436d702df339acb3281781f3"
+      }
+    }
+  },
+  "sha256": "77d74bff15e257b746744b6144cc3f9c3ca2c379993bd170fdb1f0250dac8f7d",
+  "runtime_s": 32.5
+}

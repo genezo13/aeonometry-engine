@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aeonheliacal"
+version = "0.9.0"
+description = "Aeonometry engine: heliacal visibility, the Great Year Standard, the Aeonic Lattice and the Night Assistant's readings"
+requires-python = ">=3.11"
+license = {text = "MIT (code); see NOTICE for data licences"}
+dependencies = ["pyerfa>=2.0", "numpy>=1.24"]
+
+[project.urls]
+Homepage = "https://aeonometry.com/"
+Repository = "https://github.com/genezo13/aeonometry-engine"
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.7"]
+dev = ["pytest", "ruff"]
+
+[tool.setuptools]
+packages = ["aeonheliacal"]
+
+[tool.setuptools.package-data]
+aeonheliacal = ["data/*"]
+
+[tool.ruff]
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["F"]
+
+[tool.ruff.lint.per-file-ignores]
+# Public package re-exports and the legacy drawing routine in the shipped engine.
+"aeonheliacal/__init__.py" = ["F401"]
+"aeonheliacal/skypicture.py" = ["F841"]

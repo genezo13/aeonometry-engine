@@ -1,5 +1,7 @@
 # Aeonometry engine (v0.9.1: heliacal engine 0.1.0, Aeonic Lattice 0.2.1, interpretation layer 0.2.1, personal readings 0.2.1, sky picture 0.2.1)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24725999.svg)](https://doi.org/10.5281/zenodo.24725999)
+
 Naked-eye heliacal visibility computed on the real sky, and the two events of the **Great Year Standard v0.1**.
 
 
@@ -344,3 +346,7 @@ are reproducible only on the same versions.
 `aeonheliacal.almanac` computes dated events for any period, in UTC to the minute: equinoxes and solstices (`seasons`), the four principal lunar phases (`lunar_phases`), and the moments the Sun, Moon and planets cross IAU constellation boundaries (`ingresses`). 2026 checks: March equinox 20 March 14:46, June solstice 21 June 08:24, December solstice 21 December 20:51, full Moon 24 December 01:28 UTC.
 
 `aeonheliacal.outlook` holds editorial outlooks to the same boundary as readings: an evidence ledger, a copy tagged sentence by sentence with `[[sky]]`, `[[codex]]` and `[[reflection]]`, a check of that copy against the ledger, and a publication copy made from exactly the text that passed. See `outlooks/README.md`.
+
+## Cite
+
+Farinez, A. *Aeonometry engine*. Zenodo. https://doi.org/10.5281/zenodo.24725999 (all versions; this DOI always resolves to the latest). Version 0.9.1: https://doi.org/10.5281/zenodo.24726000. GitHub's "Cite this repository" button gives the same in APA and BibTeX.

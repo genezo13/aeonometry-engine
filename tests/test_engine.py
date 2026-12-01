@@ -177,6 +177,7 @@ def test_almanac_matches_published_times():
 
 def test_outlook_check():
     from datetime import datetime
+    from aeonheliacal import __version__
     from aeonheliacal import outlook as O
     led = O.draft_ledger(datetime(2026, 12, 1), datetime(2027, 1, 1), "December 2026")
     good = ("Aeonometry outlook reading for **December 2026**\n\n"
@@ -185,7 +186,7 @@ def test_outlook_check():
             "Sagittarius. [[codex]] The Serpent-Bearer holds healing and the knowledge of poisons; the Archer aims. "
             "[[reflection]] What would you carry from one into the other?\n\n"
             "[[sky]] The full Moon comes on 24 December at 01:28 UTC.\n\n"
-            "Computed with aeonheliacal 0.9.0 · 1 December 2026")
+            f"Computed with aeonheliacal {__version__} · 1 December 2026")
     r = O.check_outlook(good, led)
     assert r["ok"], r["errors"]
     assert "[[" not in O.untag(good)

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Aeonometry engine"
+type: software
+authors:
+  - family-names: Farinez
+    given-names: Alberto
+version: 0.9.1
+date-released: 2026-12-01
+license: MIT
+repository-code: "https://github.com/genezo13/aeonometry-engine"
+url: "https://aeonometry.com"
+abstract: >-
+  The engine behind aeonometry.com: naked-eye star visibility on the real sky,
+  the Great Year Standard (Dawn by latitude and the March equinox's crossing of
+  the IAU Pisces–Aquarius boundary in 2597.38), the Aeonic Lattice and the Sky
+  Seal across all 88 IAU constellations, with tests and reference results.
+  Code under the MIT licence; HYG star data under CC BY-SA 4.0.
+keywords:
+  - astronomy
+  - precession
+  - constellations
+  - heliacal rising
+  - Great Year
+  - Age of Aquarius
+  - sidereal astrology

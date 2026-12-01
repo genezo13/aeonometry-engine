@@ -1,4 +1,4 @@
-# Aeonometry engine (v0.9.0: heliacal engine 0.1.0, Aeonic Lattice 0.2.1, interpretation layer 0.2.1, personal readings 0.2.0, sky picture 0.2.1)
+# Aeonometry engine (v0.9.1: heliacal engine 0.1.0, Aeonic Lattice 0.2.1, interpretation layer 0.2.1, personal readings 0.2.1, sky picture 0.2.1)
 
 Naked-eye heliacal visibility computed on the real sky, and the two events of the **Great Year Standard v0.1**.
 

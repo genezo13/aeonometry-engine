@@ -15,5 +15,5 @@ from .standard import arrival_year, dawn_year
 from .stellar_dial import heliacal_return, sirius_zenith
 from .lattice import LATTICE_VERSION, Birth, Sky, sky_seal, summary, verify_seal
 
-__version__ = "0.9.0"
+__version__ = "0.9.1"
 from .reading import reading, to_markdown

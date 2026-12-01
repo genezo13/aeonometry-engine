@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "aeonheliacal"
-version = "0.9.0"
+version = "0.9.1"
 description = "Aeonometry engine: heliacal visibility, the Great Year Standard, the Aeonic Lattice and the Night Assistant's readings"
 requires-python = ">=3.11"
 license = {text = "MIT (code); see NOTICE for data licences"}

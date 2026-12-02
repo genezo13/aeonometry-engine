@@ -1,4 +1,4 @@
-# Aeonometry engine (v0.9.1: heliacal engine 0.1.0, Aeonic Lattice 0.2.1, interpretation layer 0.2.1, personal readings 0.2.1, sky picture 0.2.1)
+# Aeonometry engine (v0.10.0: heliacal engine 0.1.0, Aeonic Lattice 0.2.1, interpretation layer 0.2.1, personal readings 0.2.1, sky picture 0.2.1, Zenith Cartography 0.1.0)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24725999.svg)](https://doi.org/10.5281/zenodo.24725999)
 
@@ -275,6 +275,39 @@ python scripts/sky_seal.py 1987-07-14T03:25:00 19.4326 -99.1332 --picture sky.sv
 
 Examples: `examples/sky_picture_1987_mexico_city.svg`, `examples/sky_picture_j2000_greenwich.svg`.
 
+## Zenith Cartography (`zenith.py`, `zenithpicture.py`)
+
+The birth sky laid on the Earth. At one instant every place on Earth has one
+direction of the sky straight overhead; the place under a direction is its
+zenith point: latitude = declination of date, longitude = right ascension of
+date minus Greenwich apparent sidereal time. Frames and time are the Lattice's
+own (`Sky`), so the constellation over the birthplace is the Seal's Crown and
+the one over the antipode is its Root (checked in `tests/test_zenith.py` on
+the reference Seals and 25 random births).
+
+- `zenith_map(seal)`: the record: Greenwich apparent sidereal time, the
+  birthplace and antipode with the constellation overhead, the zenith points
+  of the Sun, Moon and planets (apparent, geocentric), the Sirius Zenith
+  latitude from the Stellar Dial.
+- `overhead(seal, lat, lon)`: the IAU constellation overhead at any place at the
+  birth instant.
+- `zenith_picture(seal, share=False)`: SVG world map, Equal Earth projection
+  centred on the birth longitude: the 88 IAU regions, stars to magnitude 4.6,
+  the ecliptic, the zenith points, the line between day and night, the
+  birthplace (Crown), the antipode (Root) and the Sirius Zenith latitude.
+  `share=True` leaves out the birthplace, the antipode, the date and the place.
+
+Zenith only, by design: no rising, setting or culmination lines. The Moon is
+geocentric here and topocentric in the Seal (up to about 1° apart on the sky,
+so up to about 110 km in its zenith point). Polar motion is ignored. Land:
+Natural Earth 1:50m, simplified to 0.06° (`data/land_ne50m.json`, built by
+`scripts/build_land.py`).
+
+```
+python -c "import json; from aeonheliacal.zenithpicture import zenith_picture; \
+  open('zenith.svg','w').write(zenith_picture(json.load(open('examples/sky_seal_1987_mexico_city.json'))))"
+```
+
 ## Personal readings (`profile.py`, `brief.py`, `checker.py`)
 
 Birth data decides what the sky was; the person's own answers decide what the
@@ -312,7 +345,7 @@ alone, passes the checker; a tampered copy fails with 8 errors).
 
 ```
 pip install -r requirements-dev.txt
-python -m pytest -q        # 31 checks, about 8 s
+python -m pytest -q        # 36 checks, about 8 s
 ```
 
 The suite pins the reference Sky Seal, the Dawn values at 0°, 30°N and 40°N,
@@ -329,6 +362,7 @@ are reproducible only on the same versions.
 | `sky_facts.json`, `bright_stars_hyg41.csv`, `dial_stars_hyg41.csv` | Derived from HYG v4.1, CC BY-SA 4.0 |
 | `sky_grid_b1875.npz` | Derived from `iau_boundaries_b1875.json` |
 | `iau_boundaries_b1875.json` | Derived from d3-celestial (BSD, O. Frohn), snapped to the IAU (Delporte 1930) boundary definitions |
+| `land_ne50m.json` | Natural Earth 1:50m land (public domain), via world-atlas (ISC), simplified |
 
 ## References
 

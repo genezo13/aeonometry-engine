@@ -70,3 +70,9 @@ derived from third-party works and carry their own terms.
    place with 15,000 or more people, sorted by population.
 
 The example profile "Lucía" in examples/ is fictional.
+
+7. Natural Earth 1:50m land, public domain (https://www.naturalearthdata.com),
+   as packaged in world-atlas 2.0.2 by Mike Bostock (ISC licence,
+   https://github.com/topojson/world-atlas).
+   Derived file: aeonheliacal/data/land_ne50m.json (rings simplified to
+   0.06 degrees, small islands dropped).

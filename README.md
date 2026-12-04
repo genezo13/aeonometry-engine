@@ -1,4 +1,4 @@
-# Aeonometry engine (v0.10.0: heliacal engine 0.1.0, Aeonic Lattice 0.2.1, interpretation layer 0.2.1, personal readings 0.2.1, sky picture 0.2.1, Zenith Cartography 0.1.0)
+# Aeonometry engine (v0.10.1: heliacal engine 0.1.0, Aeonic Lattice 0.2.1, interpretation layer 0.2.1, personal readings 0.2.1, sky picture 0.2.1, Zenith Cartography 0.1.0)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24725999.svg)](https://doi.org/10.5281/zenodo.24725999)
 

@@ -13,6 +13,7 @@ from . import __version__
 from .lattice import Birth, Sky, _grid_horizon, bodies, great_year_axis, horizon_axis, stars_axis
 from .reading import moon_phase
 from .skypicture import PICTURE_VERSION, live_picture
+from .zenith import ZENITH_VERSION
 
 LIVE_VERSION = "0.1.0"
 
@@ -52,7 +53,7 @@ def now(lat, lon, utc: str):
     return {"frame": frame(rec), "svg": live_picture(rec), "overhead": rec["horizon"]["Crown"]["constellation"],
             "below": rec["horizon"]["Root"]["constellation"], "moon": [phase, round(lit * 100)],
             "visibility": vis, "aeon_degree": gy["aeon_degree"], "dawn": gy["dawn"],
-            "versions": {"engine": __version__, "picture": PICTURE_VERSION, "live": LIVE_VERSION}}
+            "versions": {"engine": __version__, "picture": PICTURE_VERSION, "live": LIVE_VERSION, "zenith": ZENITH_VERSION}}
 
 
 def night(lat, lon, start_utc: str, hours=16, step_min=30):

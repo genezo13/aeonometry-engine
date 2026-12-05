@@ -1,4 +1,4 @@
-# Aeonometry engine (v0.10.1: heliacal engine 0.1.0, Aeonic Lattice 0.2.1, interpretation layer 0.2.1, personal readings 0.2.1, sky picture 0.2.1, Zenith Cartography 0.1.0)
+# Aeonometry engine (v0.11.0: heliacal engine 0.1.0, Aeonic Lattice 0.2.1, interpretation layer 0.2.1, personal readings 0.2.1, sky picture 0.2.1, Zenith Cartography 0.1.0, Lunar Chronology 0.1.0)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24725999.svg)](https://doi.org/10.5281/zenodo.24725999)
 
@@ -306,6 +306,40 @@ Natural Earth 1:50m, simplified to 0.06° (`data/land_ne50m.json`, built by
 ```
 python -c "import json; from aeonheliacal.zenithpicture import zenith_picture; \
   open('zenith.svg','w').write(zenith_picture(json.load(open('examples/sky_seal_1987_mexico_city.json'))))"
+```
+
+## Lunar Chronology (`lunar.py`)
+
+Every new and full Moon of a life, on the 88 constellations. A lunation is
+named by where the Moon stood (geocentric, apparent, IAU boundaries); the Sun
+is recorded too, since at about one new Moon in ten they stand in different
+constellations.
+
+- `lunations(start, end)`: every new and full Moon, with its time, the Moon's
+  and the Sun's constellations, and whether the Moon stood off the road of the
+  Gates (a Wanderer Moon: Cetus, Orion, Sextans or Auriga).
+- `birth_lunation(t)`: the phase at birth and the new or full Moon before it.
+- `moon_returns(t)`: Moon Returns. Every 235 lunations (the Metonic cycle,
+  19 years) the Moon stands again at the birth phase, within about 1.5° of
+  where it stood at birth.
+- `chronology(birth, now, seal)`: the lunations lived, counted by
+  constellation, the birth lunation, Moon Returns, Wanderer Moons and the next
+  lunations, each marked with the Seal parts its constellation holds (Crown,
+  Root, Field, Flame, Frequency, Form, birth Sun, birth Moon; the Heart is left
+  out because the horizon ring holds most constellations).
+- `blocks(chronology)`: the same as tagged Sky, Codex and Reflection blocks,
+  drawn only from the engine's facts and the Codex's constellation entries.
+
+Years 1900 to 2100, the Seal's range. Civil time is UTC from 1960 and UT
+before, with TT = UT + Delta T from the Morrison & Stephenson (2004) parabola,
+as for a Seal. Times agree with Fred Espenak's Six Millennium Catalog of Phases
+of the Moon (NASA/GSFC) within a minute for 1901, 1925, 1955 and 2025
+(`tests/test_lunar.py`, reference rows in `tests/data/espenak_phases.txt`).
+
+```
+python -c "import json; from datetime import datetime, timezone; from aeonheliacal import lunar; \
+  print(json.dumps(lunar.chronology(None, datetime.now(timezone.utc), \
+  json.load(open('examples/sky_seal_1987_mexico_city.json'))), indent=1))"
 ```
 
 ## Personal readings (`profile.py`, `brief.py`, `checker.py`)

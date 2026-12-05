@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: Farinez
     given-names: Alberto
-version: 0.10.1
+version: 0.11.0
 doi: 10.5281/zenodo.24725999
 identifiers:
   - type: doi
@@ -14,7 +14,7 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.24726000
     description: "Version 0.9.1"
-date-released: 2026-12-03
+date-released: 2026-12-05
 license: MIT
 repository-code: "https://github.com/genezo13/aeonometry-engine"
 url: "https://aeonometry.com"
@@ -22,7 +22,8 @@ abstract: >-
   The engine behind aeonometry.com: naked-eye star visibility on the real sky,
   the Great Year Standard (Dawn by latitude and the March equinox's crossing of
   the IAU Pisces–Aquarius boundary in 2597.38), the Aeonic Lattice and the Sky
-  Seal across all 88 IAU constellations, with tests and reference results.
+  Seal, Zenith Cartography and Lunar Chronology (every new and full Moon of
+  a life on the 88 constellations), with tests and reference results.
   Code under the MIT licence; HYG star data under CC BY-SA 4.0.
 keywords:
   - astronomy

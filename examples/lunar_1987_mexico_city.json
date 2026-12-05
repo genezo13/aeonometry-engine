@@ -1,0 +1,603 @@
+{
+ "lunar_version": "0.1.0",
+ "birth": "1987-07-14T03:25Z",
+ "now": "2026-12-05T12:00Z",
+ "lived": {
+  "new": 487,
+  "full": 487,
+  "by_constellation": {
+   "new": {
+    "Vir": 59,
+    "Leo": 47,
+    "Sgr": 46,
+    "Tau": 46,
+    "Psc": 45,
+    "Aqr": 39,
+    "Gem": 34,
+    "Lib": 32,
+    "Ari": 30,
+    "Cnc": 29,
+    "Cap": 28,
+    "Oph": 22,
+    "Sco": 10,
+    "Cet": 10,
+    "Sex": 4,
+    "Ori": 4,
+    "Aur": 2
+   },
+   "full": {
+    "Vir": 58,
+    "Psc": 52,
+    "Tau": 48,
+    "Sgr": 45,
+    "Leo": 43,
+    "Aqr": 39,
+    "Cap": 33,
+    "Lib": 33,
+    "Ari": 29,
+    "Gem": 29,
+    "Cnc": 28,
+    "Oph": 22,
+    "Sco": 13,
+    "Cet": 5,
+    "Sex": 4,
+    "Ori": 4,
+    "Aur": 2
+   }
+  }
+ },
+ "birth_lunation": {
+  "phase": {
+   "phase": "waning gibbous",
+   "moon_minus_sun_deg": 222.381,
+   "illuminated": 0.869,
+   "days_since_new": 18.24,
+   "moon": "Aqr",
+   "sun": "Gem"
+  },
+  "before": {
+   "kind": "full",
+   "lunation": -155,
+   "tt": 2446987.6478916,
+   "time": "1987-07-11T03:32Z",
+   "moon": "Sgr",
+   "sun": "Gem",
+   "wanderer": false,
+   "moon_lat": -4.894
+  },
+  "hours_before": 71.9
+ },
+ "moon_returns": [
+  {
+   "return": 1,
+   "years": 19.0,
+   "time": "2006-07-14T05:37Z",
+   "tt": 2453930.7350236,
+   "moon": "Aqr",
+   "sun": "Gem",
+   "sun_shift_deg": 0.48,
+   "moon_shift_deg": 0.48,
+   "moon_lat_shift_deg": 0.63,
+   "lived": true
+  },
+  {
+   "return": 2,
+   "years": 38.0,
+   "time": "2025-07-14T07:47Z",
+   "tt": 2460870.8252115,
+   "moon": "Aqr",
+   "sun": "Gem",
+   "sun_shift_deg": 0.95,
+   "moon_shift_deg": 0.95,
+   "moon_lat_shift_deg": 1.31,
+   "lived": true
+  },
+  {
+   "return": 3,
+   "years": 57.0,
+   "time": "2044-07-14T02:08Z",
+   "tt": 2467810.5894686,
+   "moon": "Aqr",
+   "sun": "Gem",
+   "sun_shift_deg": 1.12,
+   "moon_shift_deg": 1.12,
+   "moon_lat_shift_deg": 2.0,
+   "lived": false
+  },
+  {
+   "return": 4,
+   "years": 76.0,
+   "time": "2063-07-14T10:22Z",
+   "tt": 2474749.9328516,
+   "moon": "Aqr",
+   "sun": "Gem",
+   "sun_shift_deg": 0.88,
+   "moon_shift_deg": 0.88,
+   "moon_lat_shift_deg": 2.64,
+   "lived": false
+  },
+  {
+   "return": 5,
+   "years": 95.0,
+   "time": "2082-07-13T15:48Z",
+   "tt": 2481689.1593813,
+   "moon": "Aqr",
+   "sun": "Gem",
+   "sun_shift_deg": 0.54,
+   "moon_shift_deg": 0.54,
+   "moon_lat_shift_deg": 3.27,
+   "lived": false
+  }
+ ],
+ "wanderer_moons": [
+  {
+   "kind": "full",
+   "lunation": -137,
+   "tt": 2447518.7286308,
+   "time": "1988-12-23T05:28Z",
+   "moon": "Aur",
+   "sun": "Sgr",
+   "wanderer": true,
+   "moon_lat": 4.592,
+   "seal": []
+  },
+  {
+   "kind": "full",
+   "lunation": -110,
+   "tt": 2448316.2673731,
+   "time": "1991-02-28T18:24Z",
+   "moon": "Sex",
+   "sun": "Aqr",
+   "wanderer": true,
+   "moon_lat": -3.472,
+   "seal": []
+  },
+  {
+   "kind": "new",
+   "lunation": -91,
+   "tt": 2448862.6133939,
+   "time": "1992-08-28T02:42Z",
+   "moon": "Sex",
+   "sun": "Leo",
+   "wanderer": true,
+   "moon_lat": -4.637,
+   "seal": []
+  },
+  {
+   "kind": "new",
+   "lunation": -81,
+   "tt": 2449158.5792949,
+   "time": "1993-06-20T01:53Z",
+   "moon": "Ori",
+   "sun": "Tau",
+   "wanderer": true,
+   "moon_lat": -1.503,
+   "seal": []
+  },
+  {
+   "kind": "full",
+   "lunation": -73,
+   "tt": 2449409.5524036,
+   "time": "1994-02-26T01:14Z",
+   "moon": "Sex",
+   "sun": "Aqr",
+   "wanderer": true,
+   "moon_lat": -4.941,
+   "seal": []
+  },
+  {
+   "kind": "new",
+   "lunation": -66,
+   "tt": 2449601.2738614,
+   "time": "1994-09-05T18:33Z",
+   "moon": "Sex",
+   "sun": "Leo",
+   "wanderer": true,
+   "moon_lat": -4.549,
+   "seal": []
+  },
+  {
+   "kind": "full",
+   "lunation": -38,
+   "tt": 2450442.3620145,
+   "time": "1996-12-24T20:40Z",
+   "moon": "Ori",
+   "sun": "Sgr",
+   "wanderer": true,
+   "moon_lat": -4.993,
+   "seal": []
+  },
+  {
+   "kind": "new",
+   "lunation": -22,
+   "tt": 2450900.6356815,
+   "time": "1998-03-28T03:14Z",
+   "moon": "Cet",
+   "sun": "Psc",
+   "wanderer": true,
+   "moon_lat": -2.371,
+   "seal": []
+  },
+  {
+   "kind": "new",
+   "lunation": -21,
+   "tt": 2450929.9881802,
+   "time": "1998-04-26T11:42Z",
+   "moon": "Cet",
+   "sun": "Ari",
+   "wanderer": true,
+   "moon_lat": -4.277,
+   "seal": []
+  },
+  {
+   "kind": "new",
+   "lunation": -19,
+   "tt": 2450988.6611039,
+   "time": "1998-06-24T03:51Z",
+   "moon": "Ori",
+   "sun": "Gem",
+   "wanderer": true,
+   "moon_lat": -4.426,
+   "seal": []
+  },
+  {
+   "kind": "full",
+   "lunation": -16,
+   "tt": 2451092.3420726,
+   "time": "1998-10-05T20:12Z",
+   "moon": "Cet",
+   "sun": "Vir",
+   "wanderer": true,
+   "moon_lat": -3.425,
+   "seal": []
+  },
+  {
+   "kind": "full",
+   "lunation": -1,
+   "tt": 2451535.2305997,
+   "time": "1999-12-22T17:31Z",
+   "moon": "Ori",
+   "sun": "Sgr",
+   "wanderer": true,
+   "moon_lat": -2.886,
+   "seal": []
+  },
+  {
+   "kind": "new",
+   "lunation": 3,
+   "tt": 2451639.2596427,
+   "time": "2000-04-04T18:13Z",
+   "moon": "Cet",
+   "sun": "Psc",
+   "wanderer": true,
+   "moon_lat": -4.844,
+   "seal": []
+  },
+  {
+   "kind": "new",
+   "lunation": 16,
+   "tt": 2452023.1440537,
+   "time": "2001-04-23T15:26Z",
+   "moon": "Cet",
+   "sun": "Ari",
+   "wanderer": true,
+   "moon_lat": -4.573,
+   "seal": []
+  },
+  {
+   "kind": "full",
+   "lunation": 21,
+   "tt": 2452185.0757515,
+   "time": "2001-10-02T13:48Z",
+   "moon": "Cet",
+   "sun": "Vir",
+   "wanderer": true,
+   "moon_lat": -4.94,
+   "seal": []
+  },
+  {
+   "kind": "new",
+   "lunation": 40,
+   "tt": 2452731.3056848,
+   "time": "2003-04-01T19:19Z",
+   "moon": "Cet",
+   "sun": "Psc",
+   "wanderer": true,
+   "moon_lat": -3.852,
+   "seal": []
+  },
+  {
+   "kind": "new",
+   "lunation": 80,
+   "tt": 2453912.171482,
+   "time": "2006-06-25T16:06Z",
+   "moon": "Aur",
+   "sun": "Gem",
+   "wanderer": true,
+   "moon_lat": 4.989,
+   "seal": []
+  },
+  {
+   "kind": "full",
+   "lunation": 125,
+   "tt": 2455256.1932063,
+   "time": "2010-02-28T16:37Z",
+   "moon": "Sex",
+   "sun": "Aqr",
+   "wanderer": true,
+   "moon_lat": -3.927,
+   "seal": []
+  },
+  {
+   "kind": "new",
+   "lunation": 144,
+   "tt": 2455802.6290572,
+   "time": "2011-08-29T03:05Z",
+   "moon": "Sex",
+   "sun": "Leo",
+   "wanderer": true,
+   "moon_lat": -4.852,
+   "seal": []
+  },
+  {
+   "kind": "new",
+   "lunation": 154,
+   "tt": 2456098.1278896,
+   "time": "2012-06-19T15:03Z",
+   "moon": "Ori",
+   "sun": "Tau",
+   "wanderer": true,
+   "moon_lat": -2.113,
+   "seal": []
+  },
+  {
+   "kind": "full",
+   "lunation": 162,
+   "tt": 2456349.3516994,
+   "time": "2013-02-25T20:25Z",
+   "moon": "Sex",
+   "sun": "Aqr",
+   "wanderer": true,
+   "moon_lat": -4.787,
+   "seal": []
+  },
+  {
+   "kind": "new",
+   "lunation": 169,
+   "tt": 2456540.9849109,
+   "time": "2013-09-05T11:37Z",
+   "moon": "Sex",
+   "sun": "Leo",
+   "wanderer": true,
+   "moon_lat": -4.22,
+   "seal": []
+  },
+  {
+   "kind": "full",
+   "lunation": 195,
+   "tt": 2457323.0040567,
+   "time": "2015-10-27T12:05Z",
+   "moon": "Cet",
+   "sun": "Vir",
+   "wanderer": true,
+   "moon_lat": -2.846,
+   "seal": []
+  },
+  {
+   "kind": "full",
+   "lunation": 197,
+   "tt": 2457381.9667963,
+   "time": "2015-12-25T11:11Z",
+   "moon": "Ori",
+   "sun": "Sgr",
+   "wanderer": true,
+   "moon_lat": -4.963,
+   "seal": []
+  },
+  {
+   "kind": "new",
+   "lunation": 213,
+   "tt": 2457840.624441,
+   "time": "2017-03-28T02:58Z",
+   "moon": "Cet",
+   "sun": "Psc",
+   "wanderer": true,
+   "moon_lat": -2.95,
+   "seal": []
+  },
+  {
+   "kind": "new",
+   "lunation": 214,
+   "tt": 2457870.012541,
+   "time": "2017-04-26T12:17Z",
+   "moon": "Cet",
+   "sun": "Ari",
+   "wanderer": true,
+   "moon_lat": -4.589,
+   "seal": []
+  },
+  {
+   "kind": "new",
+   "lunation": 216,
+   "tt": 2457928.6059683,
+   "time": "2017-06-24T02:31Z",
+   "moon": "Ori",
+   "sun": "Gem",
+   "wanderer": true,
+   "moon_lat": -4.061,
+   "seal": []
+  },
+  {
+   "kind": "full",
+   "lunation": 219,
+   "tt": 2458032.2781506,
+   "time": "2017-10-05T18:39Z",
+   "moon": "Cet",
+   "sun": "Vir",
+   "wanderer": true,
+   "moon_lat": -3.893,
+   "seal": []
+  },
+  {
+   "kind": "full",
+   "lunation": 234,
+   "tt": 2458475.2425517,
+   "time": "2018-12-22T17:48Z",
+   "moon": "Ori",
+   "sun": "Sgr",
+   "wanderer": true,
+   "moon_lat": -2.308,
+   "seal": []
+  },
+  {
+   "kind": "new",
+   "lunation": 238,
+   "tt": 2458578.8695025,
+   "time": "2019-04-05T08:51Z",
+   "moon": "Cet",
+   "sun": "Psc",
+   "wanderer": true,
+   "moon_lat": -4.957,
+   "seal": []
+  },
+  {
+   "kind": "new",
+   "lunation": 251,
+   "tt": 2458962.602306,
+   "time": "2020-04-23T02:26Z",
+   "moon": "Cet",
+   "sun": "Ari",
+   "wanderer": true,
+   "moon_lat": -4.264,
+   "seal": []
+  },
+  {
+   "kind": "full",
+   "lunation": 256,
+   "tt": 2459124.3788841,
+   "time": "2020-10-01T21:04Z",
+   "moon": "Cet",
+   "sun": "Vir",
+   "wanderer": true,
+   "moon_lat": -4.814,
+   "seal": []
+  },
+  {
+   "kind": "new",
+   "lunation": 275,
+   "tt": 2459670.7680996,
+   "time": "2022-04-01T06:25Z",
+   "moon": "Cet",
+   "sun": "Psc",
+   "wanderer": true,
+   "moon_lat": -3.424,
+   "seal": []
+  },
+  {
+   "kind": "full",
+   "lunation": 296,
+   "tt": 2460305.5233313,
+   "time": "2023-12-27T00:32Z",
+   "moon": "Aur",
+   "sun": "Sgr",
+   "wanderer": true,
+   "moon_lat": 4.794,
+   "seal": []
+  },
+  {
+   "kind": "new",
+   "lunation": 315,
+   "tt": 2460851.9398416,
+   "time": "2025-06-25T10:32Z",
+   "moon": "Aur",
+   "sun": "Gem",
+   "wanderer": true,
+   "moon_lat": 4.896,
+   "seal": []
+  }
+ ],
+ "upcoming": [
+  {
+   "kind": "new",
+   "lunation": 333,
+   "tt": 2461383.5372918,
+   "time": "2026-12-09T00:53Z",
+   "moon": "Oph",
+   "sun": "Oph",
+   "wanderer": false,
+   "moon_lat": -4.596,
+   "seal": []
+  },
+  {
+   "kind": "full",
+   "lunation": 333,
+   "tt": 2461398.5617475,
+   "time": "2026-12-24T01:28Z",
+   "moon": "Gem",
+   "sun": "Sgr",
+   "wanderer": false,
+   "moon_lat": 3.892,
+   "seal": [
+    "Sun"
+   ]
+  },
+  {
+   "kind": "new",
+   "lunation": 334,
+   "tt": 2461413.3514644,
+   "time": "2027-01-07T20:25Z",
+   "moon": "Sgr",
+   "sun": "Sgr",
+   "wanderer": false,
+   "moon_lat": -2.871,
+   "seal": []
+  },
+  {
+   "kind": "full",
+   "lunation": 334,
+   "tt": 2461428.0123602,
+   "time": "2027-01-22T12:17Z",
+   "moon": "Cnc",
+   "sun": "Cap",
+   "wanderer": false,
+   "moon_lat": 1.659,
+   "seal": []
+  },
+  {
+   "kind": "new",
+   "lunation": 335,
+   "tt": 2461443.1652415,
+   "time": "2027-02-06T15:57Z",
+   "moon": "Cap",
+   "sun": "Cap",
+   "wanderer": false,
+   "moon_lat": -0.268,
+   "seal": [
+    "Field"
+   ]
+  },
+  {
+   "kind": "full",
+   "lunation": 335,
+   "tt": 2461457.4750589,
+   "time": "2027-02-20T23:23Z",
+   "moon": "Leo",
+   "sun": "Aqr",
+   "wanderer": false,
+   "moon_lat": -1.06,
+   "seal": [
+    "Flame"
+   ]
+  }
+ ],
+ "seal_parts": {
+  "Crown": "Her",
+  "Root": "Eri",
+  "Field": "Cap",
+  "Flame": "Leo",
+  "Frequency": "Sco",
+  "Form": "Tau",
+  "Sun": "Gem",
+  "Moon": "Aqr"
+ }
+}

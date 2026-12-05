@@ -4,7 +4,7 @@
   "creators": [
     { "name": "Farinez, Alberto" }
   ],
-  "description": "<p>The engine behind <a href=\"https://aeonometry.com\">aeonometry.com</a>: naked-eye star visibility on the real sky, the Great Year Standard, the Aeonic Lattice, the Sky Seal and Zenith Cartography across all 88 IAU constellations, with the Aeonometry outlook skill, its tests and reference results.</p><p>The Great Year Standard defines Dawn as the first year no star of Pisces is visible on the March-equinox morning at a given latitude, and Arrival as the mean March equinox crossing the IAU Pisces–Aquarius boundary, computed as 2597.38.</p><p>Code under the MIT licence. Star data: HYG v4.1, CC BY-SA 4.0. Constellation boundaries: IAU.</p>",
+  "description": "<p>The engine behind <a href=\"https://aeonometry.com\">aeonometry.com</a>: naked-eye star visibility on the real sky, the Great Year Standard, the Aeonic Lattice, the Sky Seal, Zenith Cartography and Lunar Chronology (every new and full Moon of a life, named by the Moon's constellation) across all 88 IAU constellations, with the Aeonometry outlook skill, its tests and reference results.</p><p>The Great Year Standard defines Dawn as the first year no star of Pisces is visible on the March-equinox morning at a given latitude, and Arrival as the mean March equinox crossing the IAU Pisces–Aquarius boundary, computed as 2597.38.</p><p>Code under the MIT licence. Star data: HYG v4.1, CC BY-SA 4.0. Constellation boundaries: IAU.</p>",
   "license": "mit",
   "keywords": [
     "astronomy",
@@ -13,7 +13,8 @@
     "heliacal rising",
     "Great Year",
     "Age of Aquarius",
-    "sidereal astrology"
+    "sidereal astrology",
+    "lunar phases"
   ],
   "related_identifiers": [
     { "identifier": "https://aeonometry.com/methods", "relation": "isDocumentedBy", "resource_type": "publication-other" }

@@ -29,7 +29,7 @@ from .lattice import Birth, Sky, verify_seal
 from .orders import CONSTELLATIONS
 from .reading import moon_phase
 
-PICTURE_VERSION = "0.2.1"
+PICTURE_VERSION = "0.2.2"
 STAR_FILE = "stars_v6_hyg41.csv"
 W = H = 1200
 R = 430
@@ -384,7 +384,7 @@ def _draw(rec, live=False):
     x, y = _project(hs)
     mag, bv = np.array(cat.vmag), np.array(cat.bv)
     halo, core, spikes, labels, placed = [], [], [], [], []
-    for i in np.argsort(mag):
+    for i in np.argsort(mag, kind="stable"):
         f = below_dim(hs[i])
         col, m = _bv_rgb(bv[i]), mag[i]
         r = 0.85 * max(0.42, 3.5 * 10 ** (-0.135 * (m + 1.0)))

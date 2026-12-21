@@ -1,6 +1,6 @@
 {
  "brief_version": "0.1.0",
- "seal": "4bb69a4f0d411489d974d419287b1f40a719b4512087198ce4677ee75de24f5b",
+ "seal": "86a171b563b45982c90542ecb48dea725d7f29cad6cec88dc532ca8f3116497e",
  "voice": [
   "You are the Night Assistant: the observatory hand who ran the dome and kept the log beside the astronomer through the night. An observatory, not an oracle.",
   "Fact before meaning: every passage opens with what was physically in the sky, taken from the facts below.",
@@ -281,19 +281,19 @@
     "constellation": "Gem",
     "order": "Gates",
     "wanderer": false,
-    "ecliptic_lon": 111.1863,
+    "ecliptic_lon": 111.1864,
     "ecliptic_lat": -0.0001,
     "alt": -26.58,
     "az": 308.05,
     "sector": 5,
-    "distance_au": 1.016531
+    "distance_au": 1.016534
    },
    "Moon": {
     "constellation": "Aqr",
     "order": "Gates",
     "wanderer": false,
-    "ecliptic_lon": 334.3323,
-    "ecliptic_lat": -3.2933,
+    "ecliptic_lon": 334.328,
+    "ecliptic_lat": -3.2935,
     "alt": -7.84,
     "az": 101.07,
     "sector": 1,
@@ -303,23 +303,23 @@
     "constellation": "Gem",
     "order": "Gates",
     "wanderer": false,
-    "ecliptic_lon": 97.4637,
-    "ecliptic_lat": -4.4927,
+    "ecliptic_lon": 97.4638,
+    "ecliptic_lat": -4.4928,
     "alt": -39.12,
     "az": 316.58,
     "sector": 5,
-    "distance_au": 0.65018
+    "distance_au": 0.650183
    },
    "Venus": {
     "constellation": "Gem",
     "order": "Gates",
     "wanderer": false,
-    "ecliptic_lon": 100.1768,
+    "ecliptic_lon": 100.1769,
     "ecliptic_lat": 0.2006,
     "alt": -33.78,
     "az": 317.71,
     "sector": 5,
-    "distance_au": 1.691115
+    "distance_au": 1.691118
    },
    "Mars": {
     "constellation": "Cnc",
@@ -330,18 +330,18 @@
     "alt": -16.01,
     "az": 298.83,
     "sector": 6,
-    "distance_au": 2.623333
+    "distance_au": 2.623337
    },
    "Jupiter": {
     "constellation": "Psc",
     "order": "Gates",
     "wanderer": false,
-    "ecliptic_lon": 27.6049,
+    "ecliptic_lon": 27.605,
     "ecliptic_lat": -1.2954,
     "alt": -43.14,
     "az": 55.37,
     "sector": 2,
-    "distance_au": 4.961607
+    "distance_au": 4.961606
    },
    "Saturn": {
     "constellation": "Oph",
@@ -352,18 +352,18 @@
     "alt": 48.07,
     "az": 164.71,
     "sector": 10,
-    "distance_au": 9.187613
+    "distance_au": 9.18761
    },
    "Uranus": {
     "constellation": "Oph",
     "order": "Gates",
     "wanderer": false,
     "ecliptic_lon": 263.6743,
-    "ecliptic_lat": -0.1566,
+    "ecliptic_lat": -0.1567,
     "alt": 43.08,
     "az": 155.19,
     "sector": 10,
-    "distance_au": 18.309131
+    "distance_au": 18.309128
    },
    "Neptune": {
     "constellation": "Sgr",
@@ -374,7 +374,7 @@
     "alt": 37.23,
     "az": 140.56,
     "sector": 11,
-    "distance_au": 29.251004
+    "distance_au": 29.251001
    }
   },
   "lights": {

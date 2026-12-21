@@ -1,9 +1,9 @@
 {
  "angles_max_abs_diff_deg": {
-  "Field": 1.1368683772161603e-13,
-  "Frequency": 1.1368683772161603e-13,
-  "Flame": 1.1368683772161603e-13,
-  "Form": 1.1368683772161603e-13
+  "Field": 8.526512829121202e-14,
+  "Frequency": 5.684341886080802e-14,
+  "Flame": 8.526512829121202e-14,
+  "Form": 5.684341886080802e-14
  },
  "lst_j2000_h": 18.6971382,
  "moon_geocentric_j2000": {
@@ -40,7 +40,7 @@
   },
   {
    "lat": 0.0,
-   "area_above_deg2": 20623.7,
+   "area_above_deg2": 20624.2,
    "classes": {
     "Constant": 0,
     "Cyclic": 88,
@@ -50,7 +50,7 @@
   },
   {
    "lat": 19.4,
-   "area_above_deg2": 20617.3,
+   "area_above_deg2": 20617.5,
    "classes": {
     "Constant": 0,
     "Cyclic": 86,
@@ -172,7 +172,7 @@
   "births": 10,
   "deterministic": true,
   "words_min_max": [
-   1496,
+   1500,
    1578
   ],
   "banned_phrases_found": [],
@@ -336,5 +336,5 @@
   "tampered_errors_found": 8,
   "tampered_ok": false
  },
- "reference_seal": "13423e4c168614ddb76a5403da6d8502aeb525a166793950c3ae5b5762c92545"
+ "reference_seal": "0a6c21368df6f83a1e5a77bc1437fb25e1781f7480b5f6361fa9cbd6e55ab618"
 }

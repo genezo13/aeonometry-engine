@@ -1,4 +1,4 @@
-# Aeonometry engine (v0.11.0: heliacal engine 0.1.0, Aeonic Lattice 0.2.1, interpretation layer 0.2.1, personal readings 0.2.1, sky picture 0.2.1, Zenith Cartography 0.1.0, Lunar Chronology 0.1.0)
+# Aeonometry engine (v0.12.0: heliacal engine 0.1.0, Aeonic Lattice 0.3.0, interpretation layer 0.2.1, personal readings 0.2.1, sky picture 0.2.2, Zenith Cartography 0.2.0, Lunar Chronology 0.2.0, almanac 0.2.0)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24725999.svg)](https://doi.org/10.5281/zenodo.24725999)
 
@@ -7,7 +7,24 @@ Naked-eye heliacal visibility computed on the real sky, and the two events of th
 
 **Aeonometry** · [aeonometry.com](https://aeonometry.com/) · [Instagram](https://www.instagram.com/aeonometry) · [X](https://x.com/aeonometry) · [hello@aeonometry.com](mailto:hello@aeonometry.com)
 
-This is the engine behind [aeonometry.com](https://aeonometry.com/). The Sky Seal caster, Sky now and the Aeon Clock run this same package in the visitor's browser (Pyodide); the [methods page](https://aeonometry.com/methods) shows how to check a Seal against the Greenwich reference.
+This is the engine behind [aeonometry.com](https://aeonometry.com/). The Sky Seal caster, Sky now and the Aeon Clock run this package in the visitor's browser (Pyodide); the [methods page](https://aeonometry.com/methods) shows how to check a Seal against the Greenwich reference. The site runs [v0.11.0](https://github.com/genezo13/aeonometry-engine/releases/tag/v0.11.0) until its next release. Check a Seal against the version named in it.
+
+## What changed in 0.12.0
+
+Three corrections to positions, checked against JPL's DE421 ephemeris and the published IAU borders. Largest error, before and after:
+
+| Measure | 0.11.0 | 0.12.0 |
+|---|---|---|
+| Sun position, 1900–2049 | 7.7″ | under 0.05″ |
+| Moon position | 28.6″ | 8.3″ |
+| Equinox and solstice times, 2020–2035 | 3.3 min | 0.5 min |
+| Cepheus–Ursa Minor border, near the pole | 0.45° | within 10″ |
+
+- **Moon:** light time is applied together with annual aberration.
+- **Sun:** from 1900 to 2100 the Earth's orbit uses ERFA's epv00. The Great Year Standard and the Stellar Dial keep the long-range series.
+- **Border:** Cepheus meets Ursa Minor at exactly 88° north (B1875) from 23h to 8h.
+
+Seal codes change with the version. Seals cast earlier still verify. The Great Year results are the same, and their fingerprint is reissued.
 
 ## The two events
 
@@ -55,7 +72,7 @@ North of about 45° N, Pisces has not been visible on the equinox morning since 
 - Observer age: uniform, 20–50 years
 - Snellen ratio: lognormal, median 1, σ_ln 0.15
 
-The random seed is fixed. Every run writes `results/manifest.json` with all parameters and their SHA-256 hash. Manifest version 2 also hashes the data files, the engine modules the standard uses, the library versions and the Dawn table itself, so any change to inputs, code or output changes the hash (current: `77d74bff15e257b746744b6144cc3f9c3ca2c379993bd170fdb1f0250dac8f7d`).
+The random seed is fixed. Every run writes `results/manifest.json` with all parameters and their SHA-256 hash. Manifest version 2 also hashes the data files, the engine modules the standard uses, the library versions and the Dawn table itself, so any change to inputs, code or output changes the hash (current: `1366091afc835ac1ac2df777b237b95f3923db3f316dd3446eac9702c4696ca8`).
 
 ## Validation (`results/validation.json`)
 
@@ -74,7 +91,7 @@ The random seed is fixed. Every run writes `results/manifest.json` with all para
 
 | Part | Method |
 |---|---|
-| Ephemerides | ERFA (BSD). Earth: Simon et al. 1994 plus the Moon offset (eraMoon98). Precession and nutation: IAU 2006/2000A, or Vondrák, Capitaine & Wallace (2011) long-term precession |
+| Ephemerides | ERFA (BSD). Earth: eraEpv00 from 1900 to 2100 for Seals, the live sky and the almanac; Simon et al. 1994 plus the Moon offset (eraMoon98) for the Great Year Standard, the Stellar Dial and other dates. Precession and nutation: IAU 2006/2000A, or Vondrák, Capitaine & Wallace (2011) long-term precession |
 | Stars | HYG v4.1 (Hipparcos-based), rigorous space motion from J2000 (eraPmsafe), annual aberration |
 | Constellations | Exact Delporte boundaries in B1875.0, rebuilt from J2000 vertices by precessing back and snapping to Delporte's grid (worst snap 0.1 s of RA). Ray-casting membership as in Roman (1987) |
 | Visibility | Schaefer's model of extinction, twilight, daylight and night sky, and the visual threshold (Schaefer 1993, 2000), with Garstang (2000) pupil ageing |
@@ -177,7 +194,9 @@ python scripts/validate_lattice.py
 ```
 
 Reference seal: `examples/sky_seal_j2000_greenwich.json` (J2000.0, Greenwich,
-plus or minus 30 min), seal `13423e4c168614ddb76a5403da6d8502aeb525a166793950c3ae5b5762c92545` (seal format 2, with provenance).
+plus or minus 30 min), seal `0a6c21368df6f83a1e5a77bc1437fb25e1781f7480b5f6361fa9cbd6e55ab618` (seal format 2, with provenance).
+Lattice 0.3.0 corrected the Moon by up to 21 arcseconds, the Sun by up to 8 and one border near the pole, so a birth cast with 0.2.1 has a
+different code. Earlier records still verify.
 
 ### Lattice validation (`results/lattice_validation.json`)
 
@@ -198,7 +217,7 @@ plus or minus 30 min), seal `13423e4c168614ddb76a5403da6d8502aeb525a166793950c3a
 - Before 1960 the input time is UT and Delta T comes from the Morrison–Stephenson parabola (about 5 s off in 1950).
 - UT1 is taken as UTC (error under 0.9 s, about 0.004 deg on the angles).
 - The Moon's parallax uses a spherical Earth; refraction is not applied to body altitudes.
-- plan94 is accurate to arcseconds for 1000–3000 CE.
+- plan94 is accurate to arcseconds for 1000–3000 CE. From 1900 to 2100 the Earth uses epv00, and the Sun is within 0.1 arcseconds of JPL DE421.
 - At the geographic poles (|latitude| of 90°) the east point and the meridian are undefined, so the four angles there are a convention of the frame, not of the sky.
 - Stellar Dial dates are for the local morning to the day; they use the IAU 2006 precession model whatever model the seal uses.
 - Field and Flame above the polar circles follow the east/west horizon rule, not the classical rising-point convention.
@@ -411,7 +430,7 @@ are reproducible only on the same versions.
 
 ## Almanac and outlooks
 
-`aeonheliacal.almanac` computes dated events for any period, in UTC to the minute: equinoxes and solstices (`seasons`), the four principal lunar phases (`lunar_phases`), and the moments the Sun, Moon and planets cross IAU constellation boundaries (`ingresses`). 2026 checks: March equinox 20 March 14:46, June solstice 21 June 08:24, December solstice 21 December 20:51, full Moon 24 December 01:28 UTC.
+`aeonheliacal.almanac` computes dated events for any period, in UTC to the minute: equinoxes and solstices (`seasons`), the four principal lunar phases (`lunar_phases`), and the moments the Sun, Moon and planets cross IAU constellation boundaries (`ingresses`). 2026 checks: March equinox 20 March 14:46, June solstice 21 June 08:24, December solstice 21 December 20:50, full Moon 24 December 01:28 UTC.
 
 `aeonheliacal.outlook` holds editorial outlooks to the same boundary as readings: an evidence ledger, a copy tagged sentence by sentence with `[[sky]]`, `[[codex]]` and `[[reflection]]`, a check of that copy against the ledger, and a publication copy made from exactly the text that passed. See `outlooks/README.md`.
 

@@ -1,5 +1,5 @@
 {
- "lattice_version": "0.2.1",
+ "lattice_version": "0.3.0",
  "engine_version": "0.1.0",
  "precession": "iau2006",
  "birth": {
@@ -190,19 +190,19 @@
    "constellation": "Sgr",
    "order": "Gates",
    "wanderer": false,
-   "ecliptic_lon": 280.3691,
+   "ecliptic_lon": 280.3689,
    "ecliptic_lat": 0.0002,
    "alt": 15.49,
    "az": 179.22,
    "sector": 10,
-   "distance_au": 0.983323
+   "distance_au": 0.983328
   },
   "Moon": {
    "constellation": "Lib",
    "order": "Gates",
    "wanderer": false,
-   "ecliptic_lon": 223.0835,
-   "ecliptic_lat": 4.3063,
+   "ecliptic_lon": 223.0864,
+   "ecliptic_lat": 4.3066,
    "alt": 9.25,
    "az": 237.78,
    "sector": 7,
@@ -213,44 +213,44 @@
    "order": "Gates",
    "wanderer": false,
    "ecliptic_lon": 271.8894,
-   "ecliptic_lat": -0.9949,
+   "ecliptic_lat": -0.9948,
    "alt": 13.75,
    "az": 187.85,
    "sector": 9,
-   "distance_au": 1.415463
+   "distance_au": 1.415469
   },
   "Venus": {
    "constellation": "Lib",
    "order": "Gates",
    "wanderer": false,
-   "ecliptic_lon": 241.5658,
+   "ecliptic_lon": 241.5659,
    "ecliptic_lat": 2.0664,
    "alt": 11.61,
    "az": 219.03,
    "sector": 7,
-   "distance_au": 1.137575
+   "distance_au": 1.137581
   },
   "Mars": {
    "constellation": "Aqr",
    "order": "Gates",
    "wanderer": false,
-   "ecliptic_lon": 327.9644,
-   "ecliptic_lat": -1.0677,
+   "ecliptic_lon": 327.9642,
+   "ecliptic_lat": -1.0676,
    "alt": 12.17,
    "az": 130.21,
    "sector": 12,
-   "distance_au": 1.849655
+   "distance_au": 1.849656
   },
   "Jupiter": {
    "constellation": "Psc",
    "order": "Gates",
    "wanderer": false,
-   "ecliptic_lon": 25.2459,
+   "ecliptic_lon": 25.2458,
    "ecliptic_lat": -1.2606,
    "alt": -1.48,
    "az": 74.19,
    "sector": 1,
-   "distance_au": 4.621324
+   "distance_au": 4.62132
   },
   "Saturn": {
    "constellation": "Ari",
@@ -261,18 +261,18 @@
    "alt": -6.75,
    "az": 59.89,
    "sector": 1,
-   "distance_au": 8.651729
+   "distance_au": 8.651724
   },
   "Uranus": {
    "constellation": "Cap",
    "order": "Gates",
    "wanderer": false,
-   "ecliptic_lon": 314.8081,
+   "ecliptic_lon": 314.808,
    "ecliptic_lat": -0.6588,
    "alt": 14.27,
    "az": 143.56,
    "sector": 12,
-   "distance_au": 20.727877
+   "distance_au": 20.727879
   },
   "Neptune": {
    "constellation": "Cap",
@@ -283,7 +283,7 @@
    "alt": 16.0,
    "az": 155.49,
    "sector": 11,
-   "distance_au": 31.024413
+   "distance_au": 31.024416
   }
  },
  "great_year": {
@@ -644,8 +644,8 @@
    "name": "Cepheus",
    "order": "Myths",
    "above_horizon": 1.0,
-   "centroid_alt": 58.91,
-   "centroid_az": 29.01,
+   "centroid_alt": 58.89,
+   "centroid_az": 28.89,
    "sector": 10,
    "sectors": [
     9,
@@ -1852,8 +1852,8 @@
    "name": "Ursa Minor",
    "order": "Myths",
    "above_horizon": 1.0,
-   "centroid_alt": 57.5,
-   "centroid_az": 339.74,
+   "centroid_alt": 57.54,
+   "centroid_az": 339.54,
    "sector": 9,
    "sectors": [
     9,
@@ -2015,8 +2015,8 @@
   "seal_format": 2,
   "data_sha256": {
    "dial_stars_hyg41.csv": "04a66f16a776fc3cd2c8387406ed74fa2c6137dbdec02b58e0421d1c5ebcce87",
-   "iau_boundaries_b1875.json": "f82a7eb296b6d596a9b256c5fd8657cdc993f6968d1df3ddb7179572c4411137",
-   "sky_grid_b1875.npz": "0e1f3f2338bd9818a0d98bf56669f9eba1369c5a79aa891f74b0c9f706979ccc",
+   "iau_boundaries_b1875.json": "bad70f30eb8682702787386cfd841e86e14eb551d12da3d1a374bba9eb17e11d",
+   "sky_grid_b1875.npz": "1c9848bcc4024bfab49168515ba864f5d364d71b0d26ec5c9f7c5cd2c2104509",
    "zodiac_stars_hyg41.csv": "9789ab53ab2ff1cabbc8c973b3e58e9f72ae36b7e44e5ac19c1e1dbec6c04dba"
   },
   "libraries": {
@@ -2025,5 +2025,5 @@
    "numpy": "2.5.3"
   }
  },
- "seal": "13423e4c168614ddb76a5403da6d8502aeb525a166793950c3ae5b5762c92545"
+ "seal": "0a6c21368df6f83a1e5a77bc1437fb25e1781f7480b5f6361fa9cbd6e55ab618"
 }

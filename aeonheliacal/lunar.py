@@ -37,11 +37,11 @@ import numpy as np
 
 from . import codex
 from .boundaries import constellation_gcrs
-from .ephem import J2000, EpochState, sun_longitude
+from .ephem import EpochState, sun_longitude
 from .orders import CONSTELLATIONS, order_of
 from .timescales import deltat_seconds
 
-LUNAR_VERSION = "0.1.0"
+LUNAR_VERSION = "0.2.0"
 SYNODIC = 29.530588861                 # mean synodic month, days (Meeus)
 NEW_MOON_K0 = 2451550.09766            # mean new Moon of 6 Jan 2000, JDE (Meeus, Astronomical Algorithms ch. 49)
 METONIC = 235                          # lunations in 19 years
@@ -60,11 +60,10 @@ def as_utc(t: datetime) -> datetime:
 
 def apparent(body, tt):
     """Unit vector of the Sun or Moon, apparent, true equator and equinox of date (geocentric)."""
-    ep = EpochState(tt)
+    ep = EpochState(tt, earth="modern")
     if body == "Sun":
         return ep._apparent(-ep.earth_p / ep.sun_dist)[0], ep
-    p = erfa.moon98(J2000, tt - J2000)["p"]
-    return ep._apparent(p / np.linalg.norm(p))[0], ep
+    return ep._apparent(ep.moon()[0])[0], ep
 
 
 def ecliptic(body, tt):
@@ -84,7 +83,7 @@ def constellation(body, tt):
 
 
 def _elongation(tt):
-    return (ecliptic_longitude("Moon", tt) - sun_longitude(tt)) % TWO_PI
+    return (ecliptic_longitude("Moon", tt) - sun_longitude(tt, earth="modern")) % TWO_PI
 
 
 def _solve(f, t0, rate, tol=1e-7):
@@ -239,7 +238,7 @@ def moon_returns(t: datetime, until: datetime | None = None, count=5):
     records how far the Sun and Moon then stood from their birth longitudes."""
     tt0 = tt_from_civil(t)
     target = _elongation(tt0)
-    sun0 = np.degrees(sun_longitude(tt0))
+    sun0 = np.degrees(sun_longitude(tt0, earth="modern"))
     moon0 = np.degrees(ecliptic_longitude("Moon", tt0))
     lat0 = _moon_lat(tt0)
     tt_end = tt_from_civil(until) if until else np.inf
@@ -251,7 +250,7 @@ def moon_returns(t: datetime, until: datetime | None = None, count=5):
         tt = float(_solve(lambda x: _elongation(x) - target, guess, TWO_PI / SYNODIC))
         if tt > tt_end:
             break
-        dsun = (np.degrees(sun_longitude(tt)) - sun0 + 180) % 360 - 180
+        dsun = (np.degrees(sun_longitude(tt, earth="modern")) - sun0 + 180) % 360 - 180
         dmoon = (np.degrees(ecliptic_longitude("Moon", tt)) - moon0 + 180) % 360 - 180
         out.append({"return": n, "years": round((tt - tt0) / 365.25, 2), "time": civil_label(civil_from_tt(tt)),
                     "tt": round(tt, 7), "moon": constellation("Moon", tt), "sun": constellation("Sun", tt),

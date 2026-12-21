@@ -9,9 +9,10 @@
                                 boundary (geocentric, apparent, true equinox of date)
 
 Times are UTC (from 1960; UT1 taken as UTC, as in the rest of the engine),
-rounded to the minute. Positions use ERFA: epv00 for the Earth, moon98 for the
-Moon, plan94 for the planets, with aberration and IAU 2006/2000A precession-
-nutation. The Moon from moon98 is good to well under a minute of time for phases.
+rounded to the minute. Positions use ERFA: epv00 for the Earth (1900-2100),
+plan94 for the planets, moon98 for the Moon, with light time, aberration and
+IAU 2006/2000A precession-nutation. Against JPL DE421 the Sun is within 0.1
+arcseconds, the Moon 9, Jupiter and Saturn 90.
 Meteor showers, eclipses and observing conditions are not computed here.
 """
 from __future__ import annotations
@@ -24,6 +25,7 @@ import numpy as np
 from .boundaries import constellation_gcrs
 from .ephem import J2000, EpochState, sun_longitude
 
+ALMANAC_VERSION = "0.2.0"
 PLANET_N = {"Mercury": 1, "Venus": 2, "Mars": 4, "Jupiter": 5, "Saturn": 6, "Uranus": 7, "Neptune": 8}
 C_AU_PER_DAY = 173.1446326742403
 TWO_PI = 2 * np.pi
@@ -56,9 +58,7 @@ def _minute(t: datetime) -> str:
 
 # ------------------------------------------------------------------ positions
 def _moon_apparent(tt, ep):
-    p = erfa.moon98(J2000, tt - J2000)["p"]
-    u = p / np.linalg.norm(p)
-    return ep._apparent(u)[0]
+    return ep._apparent(ep.moon()[0])[0]
 
 
 def _planet_apparent(tt, ep, n):
@@ -71,7 +71,7 @@ def _planet_apparent(tt, ep, n):
 
 def apparent(body, tt, precession="iau2006"):
     """Unit vector of a body, apparent, true equator and equinox of date (geocentric)."""
-    ep = EpochState(tt, precession)
+    ep = EpochState(tt, precession, "modern")
     if body == "Sun":
         return ep._apparent(-ep.earth_p / ep.sun_dist)[0]
     if body == "Moon":
@@ -80,14 +80,14 @@ def apparent(body, tt, precession="iau2006"):
 
 
 def ecliptic_longitude(body, tt, precession="iau2006"):
-    ep = EpochState(tt, precession)
+    ep = EpochState(tt, precession, "modern")
     v = apparent(body, tt, precession)
     lam, _ = ep.ecliptic(np.arctan2(v[1], v[0]), np.arcsin(np.clip(v[2], -1, 1)))
     return float(np.asarray(lam).ravel()[0])
 
 
 def constellation(body, tt, precession="iau2006"):
-    ep = EpochState(tt, precession)
+    ep = EpochState(tt, precession, "modern")
     v = apparent(body, tt, precession)
     return constellation_gcrs(v @ ep.npb)              # date frame back to GCRS, as Sky.con_of_date
 
@@ -113,7 +113,7 @@ def seasons(year, precession="iau2006"):
     out = []
     for lon, mo, d, label in SEASONS:
         t0 = tt_from_utc(datetime(year, mo, d, 12))
-        tt = _solve(lambda t: sun_longitude(t, precession) - np.radians(lon), t0, TWO_PI / 365.2422)
+        tt = _solve(lambda t: sun_longitude(t, precession, "modern") - np.radians(lon), t0, TWO_PI / 365.2422)
         out.append({"event": label, "utc": _minute(utc_from_tt(tt)), "solar_longitude": lon})
     return out
 
@@ -122,7 +122,7 @@ PHASES = {0: "new Moon", 90: "first quarter", 180: "full Moon", 270: "last quart
 
 
 def _elongation(tt, precession="iau2006"):
-    return (ecliptic_longitude("Moon", tt, precession) - sun_longitude(tt, precession)) % TWO_PI
+    return (ecliptic_longitude("Moon", tt, precession) - sun_longitude(tt, precession, "modern")) % TWO_PI
 
 
 def lunar_phases(start: datetime, end: datetime, precession="iau2006"):

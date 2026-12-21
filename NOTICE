@@ -69,6 +69,10 @@ derived from third-party works and carry their own terms.
    first-level region code, latitude, longitude, time zone and population of every
    place with 15,000 or more people, sorted by population.
 
+8. JPL planetary ephemeris DE421 (NASA/JPL), read with Skyfield (MIT licence).
+   Derived files: tests/data/jpl_sun_de421.txt and tests/data/jpl_moon_de421.txt
+   (geocentric directions used as test references). The engine does not use DE421.
+
 The example profile "Lucía" in examples/ is fictional.
 
 7. Natural Earth 1:50m land, public domain (https://www.naturalearthdata.com),

@@ -104,10 +104,10 @@
     "provenance": {
       "manifest_version": 2,
       "data_sha256": {
-        "iau_boundaries_b1875.json": "f82a7eb296b6d596a9b256c5fd8657cdc993f6968d1df3ddb7179572c4411137",
+        "iau_boundaries_b1875.json": "bad70f30eb8682702787386cfd841e86e14eb551d12da3d1a374bba9eb17e11d",
         "zodiac_stars_hyg41.csv": "9789ab53ab2ff1cabbc8c973b3e58e9f72ae36b7e44e5ac19c1e1dbec6c04dba"
       },
-      "code_sha256": "532d046232f50fe05f50b23403202ad8244c823e54d8a2ba1ced5e34a663b73a",
+      "code_sha256": "f0cb62f691421332280cbdd4d082bfddf051781f008f051daed4414794e1c9fb",
       "libraries": {
         "python": "3.13.18",
         "pyerfa": "2.0.1.5",
@@ -118,6 +118,6 @@
       }
     }
   },
-  "sha256": "77d74bff15e257b746744b6144cc3f9c3ca2c379993bd170fdb1f0250dac8f7d",
-  "runtime_s": 32.5
+  "sha256": "1366091afc835ac1ac2df777b237b95f3923db3f316dd3446eac9702c4696ca8",
+  "runtime_s": 31.9
 }

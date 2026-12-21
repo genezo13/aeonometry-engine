@@ -40,7 +40,7 @@ from .orders import CONSTELLATIONS, order_of
 from .params import ENGINE_VERSION, RunConfig
 from .timescales import deltat_seconds
 
-LATTICE_VERSION = "0.2.1"
+LATTICE_VERSION = "0.3.0"
 ARRIVAL_YEAR = 2597.38            # Great Year Standard v0.1, both precession models
 AU_KM = 149597870.7
 R_EARTH_KM = 6378.137
@@ -93,7 +93,7 @@ class Sky:
     def __init__(self, b: Birth, offset_min=0.0, precession="iau2006"):
         self.b = b
         self.tt, self.ut1 = birth_times(b, offset_min)
-        self.ep = EpochState(self.tt, precession)
+        self.ep = EpochState(self.tt, precession, "modern")
         self.lst = float((erfa.gst06a(self.ut1, 0.0, self.tt, 0.0) + np.radians(b.lon)) % (2 * np.pi))
         sl, cl = np.sin(self.lst), np.cos(self.lst)
         p = np.radians(b.lat)
@@ -196,27 +196,17 @@ def stars_axis(sky: Sky, grid=None):
 # --------------------------------------------------------------------------
 # Horizon axis
 # --------------------------------------------------------------------------
-_LAM = np.arange(0.0, 360.0, 0.5)
-
-
 def _ecliptic_root(sky: Sky, f, keep):
-    """Ecliptic longitude (deg) where f(v_date) changes sign and keep(v_date)."""
-    vals = f(sky.ecliptic_date(_LAM))
-    for i in range(len(_LAM)):
-        j = (i + 1) % len(_LAM)
-        if np.sign(vals[i]) != np.sign(vals[j]):
-            lo, hi = _LAM[i], _LAM[i] + 0.5
-            flo = vals[i]
-            for _ in range(60):
-                mid = 0.5 * (lo + hi)
-                fm = f(sky.ecliptic_date(mid))[0]
-                if np.sign(fm) == np.sign(flo):
-                    lo, flo = mid, fm
-                else:
-                    hi = mid
-            x = 0.5 * (lo + hi)
-            if keep(sky.ecliptic_date(x)[0]):
-                return x % 360.0
+    """Ecliptic longitude (deg) where f(v_date) is zero and keep(v_date).
+
+    f is linear in the direction, so along the ecliptic it is a cos(lon) + b sin(lon),
+    with its two zeros half a circle apart.
+    """
+    a, b = f(sky.ecliptic_date([0.0, 90.0]))
+    first = float(np.degrees(np.arctan2(-a, b)) % 360.0)
+    for x in sorted((first, (first + 180.0) % 360.0)):
+        if keep(sky.ecliptic_date(x)[0]):
+            return x
     raise RuntimeError("angle not found")
 
 
@@ -255,7 +245,7 @@ def horizon_axis(sky: Sky, grid=None):
     ang = {}
     for k, lam in angles(sky).items():
         c = sky.con_of_date(sky.ecliptic_date(lam)[0])
-        ang[k] = {"ecliptic_lon": round(lam, 4), "constellation": c, "order": order_of(c)}
+        ang[k] = {"ecliptic_lon": round(lam, 4) % 360.0, "constellation": c, "order": order_of(c)}
     return {"Crown": {"constellation": crown, "order": order_of(crown)},
             "Root": {"constellation": root, "order": order_of(root)},
             "Heart": heart, "angles": ang}
@@ -267,10 +257,7 @@ def horizon_axis(sky: Sky, grid=None):
 def _moon_gcrs(sky: Sky):
     """Topocentric Moon direction (GCRS, before aberration) and distance (au).
     Observer offset uses a spherical Earth along the astronomical zenith."""
-    moon = erfa.moon98(J2000, sky.tt - J2000)["p"]
-    obs = sky.date_to_gcrs(sky.enz[2])[0] * R_EARTH_KM / AU_KM
-    m = moon - obs
-    return m / np.linalg.norm(m), float(np.linalg.norm(m))
+    return sky.ep.moon(sky.date_to_gcrs(sky.enz[2])[0] * R_EARTH_KM / AU_KM)
 
 
 def _body_vectors(sky: Sky):

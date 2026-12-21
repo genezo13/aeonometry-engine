@@ -1,5 +1,5 @@
 {
- "lattice_version": "0.2.1",
+ "lattice_version": "0.3.0",
  "engine_version": "0.1.0",
  "precession": "iau2006",
  "birth": {
@@ -225,19 +225,19 @@
    "constellation": "Gem",
    "order": "Gates",
    "wanderer": false,
-   "ecliptic_lon": 111.1863,
+   "ecliptic_lon": 111.1864,
    "ecliptic_lat": -0.0001,
    "alt": -26.58,
    "az": 308.05,
    "sector": 5,
-   "distance_au": 1.016531
+   "distance_au": 1.016534
   },
   "Moon": {
    "constellation": "Aqr",
    "order": "Gates",
    "wanderer": false,
-   "ecliptic_lon": 334.3323,
-   "ecliptic_lat": -3.2933,
+   "ecliptic_lon": 334.328,
+   "ecliptic_lat": -3.2935,
    "alt": -7.84,
    "az": 101.07,
    "sector": 1,
@@ -247,23 +247,23 @@
    "constellation": "Gem",
    "order": "Gates",
    "wanderer": false,
-   "ecliptic_lon": 97.4637,
-   "ecliptic_lat": -4.4927,
+   "ecliptic_lon": 97.4638,
+   "ecliptic_lat": -4.4928,
    "alt": -39.12,
    "az": 316.58,
    "sector": 5,
-   "distance_au": 0.65018
+   "distance_au": 0.650183
   },
   "Venus": {
    "constellation": "Gem",
    "order": "Gates",
    "wanderer": false,
-   "ecliptic_lon": 100.1768,
+   "ecliptic_lon": 100.1769,
    "ecliptic_lat": 0.2006,
    "alt": -33.78,
    "az": 317.71,
    "sector": 5,
-   "distance_au": 1.691115
+   "distance_au": 1.691118
   },
   "Mars": {
    "constellation": "Cnc",
@@ -274,18 +274,18 @@
    "alt": -16.01,
    "az": 298.83,
    "sector": 6,
-   "distance_au": 2.623333
+   "distance_au": 2.623337
   },
   "Jupiter": {
    "constellation": "Psc",
    "order": "Gates",
    "wanderer": false,
-   "ecliptic_lon": 27.6049,
+   "ecliptic_lon": 27.605,
    "ecliptic_lat": -1.2954,
    "alt": -43.14,
    "az": 55.37,
    "sector": 2,
-   "distance_au": 4.961607
+   "distance_au": 4.961606
   },
   "Saturn": {
    "constellation": "Oph",
@@ -296,18 +296,18 @@
    "alt": 48.07,
    "az": 164.71,
    "sector": 10,
-   "distance_au": 9.187613
+   "distance_au": 9.18761
   },
   "Uranus": {
    "constellation": "Oph",
    "order": "Gates",
    "wanderer": false,
    "ecliptic_lon": 263.6743,
-   "ecliptic_lat": -0.1566,
+   "ecliptic_lat": -0.1567,
    "alt": 43.08,
    "az": 155.19,
    "sector": 10,
-   "distance_au": 18.309131
+   "distance_au": 18.309128
   },
   "Neptune": {
    "constellation": "Sgr",
@@ -318,7 +318,7 @@
    "alt": 37.23,
    "az": 140.56,
    "sector": 11,
-   "distance_au": 29.251004
+   "distance_au": 29.251001
   }
  },
  "great_year": {
@@ -689,7 +689,7 @@
    "order": "Myths",
    "above_horizon": 1.0,
    "centroid_alt": 18.11,
-   "centroid_az": 19.0,
+   "centroid_az": 18.93,
    "sector": 11,
    "sectors": [
     9,
@@ -699,8 +699,8 @@
    ],
    "visibility": "Cyclic",
    "visibility_shares": {
-    "Constant": 0.484,
-    "Cyclic": 0.516,
+    "Constant": 0.486,
+    "Cyclic": 0.514,
     "Hidden": 0.0
    }
   },
@@ -1885,8 +1885,8 @@
    "name": "Ursa Minor",
    "order": "Myths",
    "above_horizon": 1.0,
-   "centroid_alt": 31.84,
-   "centroid_az": 355.29,
+   "centroid_alt": 31.95,
+   "centroid_az": 355.25,
    "sector": 9,
    "sectors": [
     9,
@@ -1894,8 +1894,8 @@
    ],
    "visibility": "Cyclic",
    "visibility_shares": {
-    "Constant": 0.783,
-    "Cyclic": 0.217,
+    "Constant": 0.781,
+    "Cyclic": 0.219,
     "Hidden": 0.0
    }
   },
@@ -2049,8 +2049,8 @@
   "seal_format": 2,
   "data_sha256": {
    "dial_stars_hyg41.csv": "04a66f16a776fc3cd2c8387406ed74fa2c6137dbdec02b58e0421d1c5ebcce87",
-   "iau_boundaries_b1875.json": "f82a7eb296b6d596a9b256c5fd8657cdc993f6968d1df3ddb7179572c4411137",
-   "sky_grid_b1875.npz": "0e1f3f2338bd9818a0d98bf56669f9eba1369c5a79aa891f74b0c9f706979ccc",
+   "iau_boundaries_b1875.json": "bad70f30eb8682702787386cfd841e86e14eb551d12da3d1a374bba9eb17e11d",
+   "sky_grid_b1875.npz": "1c9848bcc4024bfab49168515ba864f5d364d71b0d26ec5c9f7c5cd2c2104509",
    "zodiac_stars_hyg41.csv": "9789ab53ab2ff1cabbc8c973b3e58e9f72ae36b7e44e5ac19c1e1dbec6c04dba"
   },
   "libraries": {
@@ -2059,5 +2059,5 @@
    "numpy": "2.5.3"
   }
  },
- "seal": "4bb69a4f0d411489d974d419287b1f40a719b4512087198ce4677ee75de24f5b"
+ "seal": "86a171b563b45982c90542ecb48dea725d7f29cad6cec88dc532ca8f3116497e"
 }

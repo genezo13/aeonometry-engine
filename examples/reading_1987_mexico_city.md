@@ -1,8 +1,8 @@
 # Night Assistant's log
 
-Sky Seal `4bb69a4f0d411489` · reading 0.2.1 · Codex 0.2.1
+Sky Seal `86a171b563b45982` · reading 0.2.1 · Codex 0.2.1
 
-![The sky at your birth, above and below the horizon](sky_picture_1987_mexico_city.svg)
+![Sky Seal: the whole sky at your birth, above and below the horizon](sky_picture_1987_mexico_city.svg)
 
 ## The log
 

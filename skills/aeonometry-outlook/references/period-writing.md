@@ -61,8 +61,8 @@ From the Serpent-Bearer to the Archer
 The engine's almanac for `[2026-12-01, 2027-01-01)` gives these (UTC):
 
 - The Sun is in Ophiuchus at the start and crosses into Sagittarius on 18 December at 13:04.
-- Lunar phases: last quarter 1 December 06:09; new Moon 9 December 00:53; first quarter 17 December 05:43; full Moon 24 December 01:28; last quarter 30 December 19:00.
-- December solstice: 21 December 20:51.
+- Lunar phases: last quarter 1 December 06:09; new Moon 9 December 00:52; first quarter 17 December 05:43; full Moon 24 December 01:28; last quarter 30 December 19:00.
+- December solstice: 21 December 20:50.
 
 The Serpent-Bearer and the Archer meanings support a thread from careful handling toward deliberate direction; hence the subtitle. Northern winter is not a global experience: the same solstice is midsummer in the south. Research the Geminids' 2026 maximum and the Moon's interference with it before including them, and record them as published facts.
 

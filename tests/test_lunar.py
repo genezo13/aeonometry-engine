@@ -23,17 +23,35 @@ def _espenak():
     return rows
 
 
-def test_lunations_agree_with_espenak_to_two_minutes():
+def test_lunations_agree_with_espenak():
     """1901, 1925 and 1955 (UT, Delta T) and 2025 (UTC) against NASA's catalogue."""
     rows = [r for r in _espenak() if r[0] >= lunar.FIRST_YEAR]
     assert len(rows) == 99
+    exact = 0
     for year in sorted({r[0] for r in rows}):
         mine = {(x["kind"], x["time"][:10]): x for x in
                 lunar.lunations(datetime(year, 1, 1, tzinfo=UTC), datetime(year + 1, 1, 1, tzinfo=UTC))}
         for y, day, minutes, kind in (r for r in rows if r[0] == year):
             x = mine[(kind, day)]
-            assert abs(int(x["time"][11:13]) * 60 + int(x["time"][14:16]) - minutes) <= 2, (x, day, kind)
+            off = int(x["time"][11:13]) * 60 + int(x["time"][14:16]) - minutes
+            exact += off == 0
+            assert abs(off) <= 1, (x, day, kind)
             assert x["time"].endswith(" UT") == (year < 1960)
+    assert exact >= 85, exact          # 90; without light time the Moon gave 26
+
+
+def test_moon_agrees_with_jpl():
+    """Apparent place against JPL DE421, 1901 to 2049. Aberration without light time errs by up to 28 arcseconds."""
+    rows = np.loadtxt(ROOT / "tests" / "data" / "jpl_moon_de421.txt")
+    sep = [np.degrees(np.linalg.norm(lunar.apparent("Moon", tt)[0] - v)) * 3600 for tt, *v in rows]
+    assert len(sep) == 60 and max(sep) < 10 and np.median(sep) < 4
+
+
+def test_sun_agrees_with_jpl():
+    """Apparent place against JPL DE421, 1901 to 2049. The long-range Earth series errs by up to 8 arcseconds."""
+    rows = np.loadtxt(ROOT / "tests" / "data" / "jpl_sun_de421.txt")
+    sep = [np.degrees(np.linalg.norm(lunar.apparent("Sun", tt)[0] - v)) * 3600 for tt, *v in rows]
+    assert len(sep) == 60 and max(sep) < 0.2
 
 
 def test_lunations_match_the_almanac():
@@ -95,7 +113,7 @@ def test_chronology_of_the_reference_seal():
     assert lv["new"] == sum(lv["by_constellation"]["new"].values()) == 487
     assert ch["seal_parts"]["Crown"] == "Her" and ch["seal_parts"]["Sun"] == "Gem"
     assert [r["lived"] for r in ch["moon_returns"]][:3] == [True, True, False]
-    assert ch["upcoming"][0]["time"] == "2026-12-09T00:53Z" and ch["upcoming"][0]["moon"] == "Oph"
+    assert ch["upcoming"][0]["time"] == "2026-12-09T00:52Z" and ch["upcoming"][0]["moon"] == "Oph"
     for x in ch["upcoming"]:
         assert x["seal"] == lunar.seal_links(rec, x["moon"])
     json.dumps(ch)                                            # plain types only

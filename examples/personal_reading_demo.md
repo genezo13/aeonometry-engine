@@ -1,6 +1,6 @@
 # A reading for Lucía
 
-Sky Seal `4bb69a4f0d411489` · profile: at a crossroads · wants direction · work and calling, love and partnership
+Sky Seal `86a171b563b45982` · profile: at a crossroads · wants direction · work and calling, love and partnership
 
 ## The log
 

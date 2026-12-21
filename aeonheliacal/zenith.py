@@ -23,15 +23,14 @@ import json
 import math
 from functools import lru_cache
 
-import erfa
 import numpy as np
 
 from .boundaries import R_GCRS_TO_B1875, constellation_gcrs
 from .catalog import DATA_DIR
-from .lattice import J2000, Birth, Sky, _body_vectors, verify_seal
+from .lattice import Birth, Sky, _body_vectors, verify_seal
 from .orders import CONSTELLATIONS
 
-ZENITH_VERSION = "0.1.0"
+ZENITH_VERSION = "0.2.0"
 BODIES = ("Sun", "Moon", "Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune")
 
 
@@ -74,8 +73,7 @@ def overhead(rec, lat, lon, sky: Sky | None = None):
 def body_points(sky: Sky):
     """Zenith points of the Sun, Moon (geocentric) and planets, apparent."""
     vec = _body_vectors(sky)
-    moon = erfa.moon98(J2000, sky.tt - J2000)["p"]
-    vec["Moon"] = (moon / np.linalg.norm(moon), float(np.linalg.norm(moon)))
+    vec["Moon"] = sky.ep.moon()
     out = {}
     for name in BODIES:
         app = sky.ep._apparent(vec[name][0])[0]

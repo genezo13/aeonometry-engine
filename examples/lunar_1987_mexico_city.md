@@ -2,7 +2,7 @@
 
 [sky] Since your birth you have lived 487 new Moons and 487 full Moons.
 
-[sky] You were born under a waning gibbous Moon in Aquarius, 87 percent lit. The full Moon before your birth stood in Sagittarius, 11 July 1987, 03:32 UTC.
+[sky] You were born under a waning gibbous Moon in Aquarius, 87 percent lit. The full Moon before your birth stood in Sagittarius, 11 July 1987, 03:33 UTC.
 
 [codex] The Moon carries feeling, memory, the rhythm that changes and returns. At your birth it wore the Water-Bearer: The coming age: knowledge poured out for all; the shared.
 
@@ -22,7 +22,7 @@
 
 [codex] A Wanderer Moon leaves the Gates for the Charioteer. Skill and guidance; holding many reins with care.
 
-[sky] Next new Moon: 9 December 2026, 00:53 UTC, in Ophiuchus.
+[sky] Next new Moon: 9 December 2026, 00:52 UTC, in Ophiuchus.
 
 [sky] Next full Moon: 24 December 2026, 01:28 UTC, in Gemini.
 
@@ -30,17 +30,17 @@
 
 [reflection] When the full Moon returns to Gemini, what in you answers it?
 
-[sky] Next new Moon: 7 January 2027, 20:25 UTC, in Sagittarius.
+[sky] Next new Moon: 7 January 2027, 20:24 UTC, in Sagittarius.
 
 [sky] Next full Moon: 22 January 2027, 12:17 UTC, in Cancer.
 
-[sky] Next new Moon: 6 February 2027, 15:57 UTC, in Capricornus.
+[sky] Next new Moon: 6 February 2027, 15:56 UTC, in Capricornus.
 
 [codex] Capricornus holds your Field. It wears the Sea-Goat: Ambition that climbs from the depths; patience with a tail in the sea.
 
 [reflection] When the new Moon returns to Capricornus, what in you answers it?
 
-[sky] Next full Moon: 20 February 2027, 23:23 UTC, in Leo.
+[sky] Next full Moon: 20 February 2027, 23:24 UTC, in Leo.
 
 [codex] Leo holds your Flame. It wears the Lion: Presence and heart; courage that stands on the path itself.
 

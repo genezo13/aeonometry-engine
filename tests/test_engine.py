@@ -21,7 +21,7 @@ from aeonheliacal.boundaries import boundary_crossing  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 EX = ROOT / "examples"
-REF_SEAL = "13423e4c168614ddb76a5403da6d8502aeb525a166793950c3ae5b5762c92545"
+REF_SEAL = "0a6c21368df6f83a1e5a77bc1437fb25e1781f7480b5f6361fa9cbd6e55ab618"
 
 
 def test_reference_seal_reproduces():
@@ -58,6 +58,16 @@ def test_gys_manifest_covers_outputs():
     assert prov["outputs_sha256"]["dawn_by_latitude.csv"] == sha256_file(ROOT / "results" / "dawn_by_latitude.csv")
 
 
+def test_gys_manifest_is_current():
+    """The published fingerprint belongs to this code and data, and the README quotes it."""
+    from aeonheliacal.provenance import GYS_CODE, GYS_DATA, code_hash, data_hashes
+    man = json.load(open(ROOT / "results" / "manifest.json"))
+    prov = man["run"]["provenance"]
+    assert prov["code_sha256"] == code_hash(GYS_CODE), "rerun scripts/run_standard.py"
+    assert prov["data_sha256"] == data_hashes(GYS_DATA)
+    assert man["sha256"] in (ROOT / "README.md").read_text()
+
+
 def test_stored_examples_verify():
     for f in EX.glob("sky_seal_*.json"):
         assert verify_seal(json.load(open(f))), f.name
@@ -76,6 +86,16 @@ def test_angles_match_closed_form():
 def test_arrival_boundary_at_2026():
     tt = float(sum(erfa.epj2jd(2026.0)))
     assert abs((360 - boundary_crossing(tt)) - 7.99) < 0.01
+
+
+def test_borders_are_delportes():
+    """Every edge keeps RA or Dec constant in B1875, and Cepheus meets Ursa Minor at +88 from 23h to 8h."""
+    from aeonheliacal.boundaries import _segments, constellation_b1875
+    _, ra1, ra2, de1, de2, names = _segments()
+    assert len(names) == 88
+    assert not ((ra1 != ra2) & (de1 != de2)).any()
+    for ra in (23.25, 0.5, 2.8, 5.9, 7.75):
+        assert constellation_b1875(ra, 87.99) == "Cep" and constellation_b1875(ra, 88.01) == "UMi"
 
 
 def test_dawn_standard_values():
@@ -145,7 +165,7 @@ def test_sky_picture():
     a, b = sky_picture(rec), sky_picture(rec)
     assert a == b and a.startswith("<svg") and a.rstrip().endswith("</svg>")
     assert "Night at birth" in a and "Crown · Hercules" in a and "Root · Eridanus" in a
-    assert "SKY SEAL · 4bb69a4f 0d411489" in a and all(n in a for n in ("Field", "Frequency", "Flame", "Form"))
+    assert "SKY SEAL · 86a171b5 63b45982" in a and all(n in a for n in ("Field", "Frequency", "Flame", "Form"))
     bits = bin(int(rec["seal"], 16))[2:].zfill(256)
     seal_path = a.split('stroke-linecap="round"/>')[0].rsplit('<path d="', 1)[1]
     assert seal_path.count("M") == bits.count("1")
@@ -167,8 +187,8 @@ def test_almanac_matches_published_times():
     from datetime import datetime
     from aeonheliacal import almanac as A
     s = {e["event"]: e["utc"] for e in A.seasons(2026)}
-    assert s["March equinox"] == "2026-03-20T14:46Z" and s["June solstice"] == "2026-06-21T08:24Z"
-    assert s["December solstice"][:15] == "2026-12-21T20:5"
+    assert s["March equinox"] == "2026-03-20T14:46Z" and s["June solstice"] in ("2026-06-21T08:24Z", "2026-06-21T08:25Z")   # 08:24:30
+    assert s["December solstice"] == "2026-12-21T20:50Z"
     ph = A.lunar_phases(datetime(2026, 12, 1), datetime(2027, 1, 1))
     assert ("full Moon", "2026-12-24T01:28Z") in [(p["event"], p["utc"]) for p in ph]
     sun = A.ingresses("Sun", datetime(2026, 12, 1), datetime(2027, 1, 1))

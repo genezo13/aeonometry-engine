@@ -1,7 +1,7 @@
 {
  "reading_version": "0.2.1",
  "codex_version": "0.2.1",
- "seal": "4bb69a4f0d411489d974d419287b1f40a719b4512087198ce4677ee75de24f5b",
+ "seal": "86a171b563b45982c90542ecb48dea725d7f29cad6cec88dc532ca8f3116497e",
  "layers": {
   "sky": "Canonical Retrieval",
   "codex": "Codex Interpretation",

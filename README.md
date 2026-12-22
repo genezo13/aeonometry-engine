@@ -9,6 +9,8 @@ Naked-eye heliacal visibility computed on the real sky, and the two events of th
 
 This is the engine behind [aeonometry.com](https://aeonometry.com/). The Sky Seal caster, Sky now and the Aeon Clock run this package in the visitor's browser (Pyodide); the [methods page](https://aeonometry.com/methods) shows how to check a Seal against the Greenwich reference. The site runs [v0.11.0](https://github.com/genezo13/aeonometry-engine/releases/tag/v0.11.0) until its next release. Check a Seal against the version named in it.
 
+**White paper:** [Aeonometry: Measuring the Whole Sky](paper/aeonometry-measuring-the-whole-sky.pdf) (PDF, version 1.0, December 2026). What is measured, how it is checked, and what it does not claim. [Timestamp and rights](paper/README.md).
+
 ## What changed in 0.12.0
 
 Three corrections to positions, checked against JPL's DE421 ephemeris and the published IAU borders. Largest error, before and after:

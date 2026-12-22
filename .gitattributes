@@ -1,0 +1,2 @@
+# The white paper has its own Zenodo record; keep the PDF out of release archives
+paper/*.pdf export-ignore

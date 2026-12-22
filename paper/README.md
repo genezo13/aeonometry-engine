@@ -2,7 +2,7 @@
 
 *All 88 constellations, the Great Year and the sky you were born under*
 
-**[Read the white paper (PDF)](aeonometry-measuring-the-whole-sky.pdf)**
+**[Read the white paper on Zenodo](https://doi.org/10.5281/zenodo.25513590)** · [PDF](aeonometry-measuring-the-whole-sky.pdf)
 
 Alberto Farinez · Version 1.0 · 21 December 2026 · 21 pages
 
@@ -20,6 +20,10 @@ Aeonometry measures the sky and then reflects on it, keeping the two visibly apa
 8. Cast yours
 
 Positions and dates in the paper come from engine 0.12.0.
+
+## Cite
+
+Farinez, A. (2026). *Aeonometry: Measuring the Whole Sky* (version 1.0). Zenodo. https://doi.org/10.5281/zenodo.25513590
 
 ## Rights
 

@@ -11,7 +11,7 @@ This is the engine behind [aeonometry.com](https://aeonometry.com/). The Sky Sea
 
 ## White paper
 
-**[Aeonometry: Measuring the Whole Sky](paper/aeonometry-measuring-the-whole-sky.pdf)** (PDF, 21 pages, version 1.0, December 2026)
+**[Aeonometry: Measuring the Whole Sky](https://doi.org/10.5281/zenodo.25513590)** (Zenodo, 21 pages, version 1.0, December 2026)
 
 How the slow turn of the Earth's axis moves the March equinox through the constellations, why this system places its arrival in Aquarius in 2597, and how a Sky Seal records all 88 constellations at a birth. It shows how the figures are checked and what they do not claim. No astronomy is assumed. [Full description, contents and rights](paper/README.md).
 

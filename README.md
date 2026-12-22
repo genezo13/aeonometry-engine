@@ -9,7 +9,11 @@ Naked-eye heliacal visibility computed on the real sky, and the two events of th
 
 This is the engine behind [aeonometry.com](https://aeonometry.com/). The Sky Seal caster, Sky now and the Aeon Clock run this package in the visitor's browser (Pyodide); the [methods page](https://aeonometry.com/methods) shows how to check a Seal against the Greenwich reference. The site runs [v0.11.0](https://github.com/genezo13/aeonometry-engine/releases/tag/v0.11.0) until its next release. Check a Seal against the version named in it.
 
-**White paper:** [Aeonometry: Measuring the Whole Sky](paper/aeonometry-measuring-the-whole-sky.pdf) (PDF, version 1.0, December 2026). What is measured, how it is checked, and what it does not claim. [Version and rights](paper/README.md).
+## White paper
+
+**[Aeonometry: Measuring the Whole Sky](paper/aeonometry-measuring-the-whole-sky.pdf)** (PDF, 21 pages, version 1.0, December 2026)
+
+How the slow turn of the Earth's axis moves the March equinox through the constellations, why this system places its arrival in Aquarius in 2597, and how a Sky Seal records all 88 constellations at a birth. It shows how the figures are checked and what they do not claim. No astronomy is assumed. [Full description, contents and rights](paper/README.md).
 
 ## What changed in 0.12.0
 

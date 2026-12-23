@@ -448,4 +448,4 @@ are reproducible only on the same versions.
 
 ## Cite
 
-Farinez, A. *Aeonometry engine*. Zenodo. https://doi.org/10.5281/zenodo.24725999 (all versions; this DOI always resolves to the latest). Version 0.12.0: https://doi.org/10.5281/zenodo.25508442. GitHub's "Cite this repository" button gives the same in APA and BibTeX.
+Farinez, A. *Aeonometry engine*. Zenodo. https://doi.org/10.5281/zenodo.24725999 (all versions; this DOI always resolves to the latest). Version 0.13.0: https://doi.org/10.5281/zenodo.25562850. GitHub's "Cite this repository" button gives the same in APA and BibTeX.

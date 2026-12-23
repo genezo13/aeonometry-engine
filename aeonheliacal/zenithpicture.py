@@ -145,7 +145,7 @@ def zenith_picture(rec, share=False):
          f'aria-label="Zenith Cartography: the sky of the Sky Seal laid on the Earth">',
          '<defs>'
          f'<clipPath id="zc-globe"><path d="{outline}"/></clipPath>'
-         f'<radialGradient id="zc-sea" cx="50%" cy="46%" r="68%"><stop offset="0" stop-color="#11285e"/>'
+         f'<radialGradient id="zc-sea" cx="50%" cy="46%" r="68%"><stop offset="0" stop-color="{INK["sea"]}"/>'
          f'<stop offset="1" stop-color="{INK["ground"]}"/></radialGradient>'
          f'<radialGradient id="zc-day"><stop offset="0" stop-color="{INK["gold"]}" stop-opacity=".22"/>'
          f'<stop offset="1" stop-color="{INK["gold"]}" stop-opacity="0"/></radialGradient>'
@@ -158,12 +158,12 @@ def zenith_picture(rec, share=False):
     # graticule
     for la in (-60, -30, 0, 30, 60):
         lon = np.linspace(-180, 180, 181)
-        s.append(f'<path d="{m.copies(np.full_like(lon, la), lon)}" fill="none" stroke="{INK["line"]}" stroke-width=".6" opacity=".4"/>')
+        s.append(f'<path d="{m.copies(np.full_like(lon, la), lon)}" fill="none" stroke="{INK["rule"]}" stroke-width=".6" opacity=".6"/>')
     for lo in range(-180, 180, 30):
         lat = np.linspace(-89.9, 89.9, 91)
-        s.append(f'<path d="{m.copies(lat, np.full_like(lat, lo))}" fill="none" stroke="{INK["line"]}" stroke-width=".6" opacity=".4"/>')
+        s.append(f'<path d="{m.copies(lat, np.full_like(lat, lo))}" fill="none" stroke="{INK["rule"]}" stroke-width=".6" opacity=".6"/>')
     # land
-    s.append(f'<path d="{_land_paths(m)}" fill="#2a4685" fill-opacity=".5" fill-rule="nonzero"/>')
+    s.append(f'<path d="{_land_paths(m)}" fill="{INK["land"]}" fill-opacity=".62" fill-rule="nonzero"/>')
     # day and night
     bp = body_points(sky)
     sl, so = bp["Sun"]["lat"], bp["Sun"]["lon"]
@@ -181,7 +181,7 @@ def zenith_picture(rec, share=False):
     for poly in _edges():
         la, lo = zenith_point(b1875_to_date(poly, sky), sky)
         bd.append(m.copies(la, lo))
-    s.append(f'<path d="{"".join(bd)}" fill="none" stroke="{INK["aqua"]}" stroke-width=".8" opacity=".36"/>')
+    s.append(f'<path d="{"".join(bd)}" fill="none" stroke="{INK["line"]}" stroke-width=".8" opacity=".5"/>')
     # ecliptic overhead
     la, lo = zenith_point(sky.ecliptic_date(np.arange(0, 361, 1.0)), sky)
     s.append(f'<path d="{m.copies(la, lo)}" fill="none" stroke="{INK["gold"]}" stroke-width="1.4" '
@@ -189,7 +189,7 @@ def zenith_picture(rec, share=False):
     # Sirius Zenith (Stellar Dial)
     sz = rec["stellar_dial"]["sirius_zenith"]["latitude"]
     lon = np.linspace(-180, 180, 181)
-    s.append(f'<path d="{m.copies(np.full_like(lon, sz), lon)}" fill="none" stroke="{INK["aqua"]}" '
+    s.append(f'<path d="{m.copies(np.full_like(lon, sz), lon)}" fill="none" stroke="{INK["root"]}" '
              f'stroke-width="1.3" stroke-dasharray="1 4" opacity=".85"/>')
     # stars overhead
     v, mag = _bright_stars()
@@ -199,8 +199,8 @@ def zenith_picture(rec, share=False):
         x, y = m.point(a, o)
         r = max(.6, 2.6 - .42 * mg)
         if mg < 1.6:
-            stars.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r * 3:.1f}" fill="#dfe6ff" opacity=".22"/>')
-        stars.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.2f}" fill="#f4f6ff" opacity="{min(1, .45 + .55 * (5 - mg) / 4):.2f}"/>')
+            stars.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r * 3:.1f}" fill="{INK["star"]}" opacity=".22"/>')
+        stars.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.2f}" fill="{INK["star"]}" opacity="{min(1, .45 + .55 * (5 - mg) / 4):.2f}"/>')
     s.append("".join(stars))
     s.append("</g>")
     s.append(f'<path d="{outline}" fill="none" stroke="{INK["line"]}" stroke-width="1.2" opacity=".85"/>')
@@ -241,7 +241,7 @@ def zenith_picture(rec, share=False):
         col = PLANET.get(name, INK["text"]) if name != "Moon" else INK["text"]
         lab.place(x, y, r, [(name.upper(), 12.5, col, MONO, 500, 1.4, 1)], steps=(0, 12, 26, 44), leader=col)
     zx, zy = m.point(sz, b["lon"] + 120)
-    lab.place(zx, zy, 0, [(f"SIRIUS ZENITH {abs(sz):.1f}°{'S' if sz < 0 else 'N'}", 11.5, INK["aqua"], MONO, 500, 1.5, 1)],
+    lab.place(zx, zy, 0, [(f"SIRIUS ZENITH {abs(sz):.1f}°{'S' if sz < 0 else 'N'}", 11.5, INK["root"], MONO, 500, 1.5, 1)],
               prefer=(0, -1), steps=(4, 16), drop=True)
     # constellation names at the zenith point of each region's centre: the Gates first, then by size
     cen = region_centres()

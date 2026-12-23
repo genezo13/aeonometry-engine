@@ -12,7 +12,8 @@ Times are UTC (from 1960; UT1 taken as UTC, as in the rest of the engine),
 rounded to the minute. Positions use ERFA: epv00 for the Earth (1900-2100),
 plan94 for the planets, moon98 for the Moon, with light time, aberration and
 IAU 2006/2000A precession-nutation. Against JPL DE421 the Sun is within 0.1
-arcseconds, the Moon 9, Jupiter and Saturn 90.
+arcseconds and Jupiter and Saturn within 90. The Moon differs by at most 11.7
+arcseconds on 1,000 dates spaced evenly from 1900 to 2050 (a sampled maximum).
 Meteor showers, eclipses and observing conditions are not computed here.
 """
 from __future__ import annotations

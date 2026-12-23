@@ -434,6 +434,9 @@ GUIDE = {
 }
 
 
+VERSE_ABOUT = "The sky you have just read, told in the Codex's images."
+
+
 def rows(section):
     """Group a section's blocks into rows of sky facts and the Codex text that follows them."""
     out, questions, cur = [], [], None
@@ -458,7 +461,8 @@ def rows(section):
 def for_reader(r):
     """The reading arranged for display: sections of rows, the verse and the closing line."""
     return {"seal": r["seal"], "reading_version": r["reading_version"], "codex_version": r["codex_version"],
-            "sections": [rows(s) for s in r["sections"]], "verse": r["verse"], "closing": r["closing"]["text"]}
+            "sections": [rows(s) for s in r["sections"]], "verse": r["verse"], "verse_about": VERSE_ABOUT,
+            "closing": r["closing"]["text"]}
 
 
 def to_reader_markdown(r):
@@ -475,6 +479,7 @@ def to_reader_markdown(r):
             L += [f"> {' '.join(row['codex'])}", ""] if row["codex"] else []
         for q in s["questions"]:
             L += [f"**Question.** {q}", ""]
-    L += ["## Log verse", ""] + [line + "  " if i < len(v["verse"]) - 1 else line for i, line in enumerate(v["verse"])] + [""]
-    L += [v["closing"], ""]
+    L += ["## Log verse", "", f"About this section: {v['verse_about']}", ""]
+    L += ["> " + line + ("  " if i < len(v["verse"]) - 1 else "") for i, line in enumerate(v["verse"])]
+    L += [">", f"> {v['closing']}", ""]
     return "\n".join(L)

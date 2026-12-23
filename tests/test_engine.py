@@ -15,7 +15,7 @@ from aeonheliacal.lattice import Birth, Sky, angles, angles_closed_form, sky_sea
 from aeonheliacal.orders import CONSTELLATIONS  # noqa: E402
 from aeonheliacal.params import RunConfig  # noqa: E402
 from aeonheliacal.profile import Profile  # noqa: E402
-from aeonheliacal.reading import BANNED, reading, to_markdown  # noqa: E402
+from aeonheliacal.reading import BANNED, for_reader, reading, to_markdown, to_reader_markdown  # noqa: E402
 from aeonheliacal.standard import dawn_year, pisces_cache  # noqa: E402
 from aeonheliacal.boundaries import boundary_crossing  # noqa: E402
 
@@ -124,6 +124,15 @@ def test_reading_deterministic_and_clean():
     a, b = to_markdown(reading(rec)), to_markdown(reading(rec))
     assert a == b
     assert not [w for w in BANNED if w in a.lower()]
+
+
+def test_readers_see_the_layer_of_every_line():
+    """Codex text, the verse and the closing line are quoted in the download; plain text is sky or a section note."""
+    r = reading(json.load(open(EX / "sky_seal_1987_mexico_city.json")))
+    lines = to_reader_markdown(r).splitlines()
+    assert "> " + r["closing"]["text"] in lines and r["closing"]["text"] not in lines
+    assert all(any(x.rstrip() == "> " + v for x in lines) for v in r["verse"])
+    assert for_reader(r)["verse_about"]
 
 
 def test_checker_passes_demo_and_catches_tampering():

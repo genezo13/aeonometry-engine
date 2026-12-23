@@ -1,4 +1,4 @@
-# Aeonometry engine (v0.12.0: heliacal engine 0.1.0, Aeonic Lattice 0.3.0, interpretation layer 0.2.1, personal readings 0.2.1, sky picture 0.2.2, Zenith Cartography 0.2.0, Lunar Chronology 0.2.0, almanac 0.2.0)
+# Aeonometry engine (v0.13.0: heliacal engine 0.1.0, Aeonic Lattice 0.3.0, interpretation layer 0.2.1, personal readings 0.2.1, sky picture 0.3.0, Zenith Cartography 0.2.1, Lunar Chronology 0.2.0, almanac 0.2.0)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24725999.svg)](https://doi.org/10.5281/zenodo.24725999)
 
@@ -7,13 +7,19 @@ Naked-eye heliacal visibility computed on the real sky, and the two events of th
 
 **Aeonometry** · [aeonometry.com](https://aeonometry.com/) · [Instagram](https://www.instagram.com/aeonometry) · [X](https://x.com/aeonometry) · [hello@aeonometry.com](mailto:hello@aeonometry.com)
 
-This is the engine behind [aeonometry.com](https://aeonometry.com/). The Sky Seal caster, Sky now and the Aeon Clock run this package in the visitor's browser (Pyodide); the [methods page](https://aeonometry.com/methods) shows how to check a Seal against the Greenwich reference. The site runs [v0.11.0](https://github.com/genezo13/aeonometry-engine/releases/tag/v0.11.0) until its next release. Check a Seal against the version named in it.
+This is the engine behind [aeonometry.com](https://aeonometry.com/). The Sky Seal caster, Sky now and the Aeon Clock run this package in the visitor's browser (Pyodide); the [methods page](https://aeonometry.com/methods) shows how to check a Seal against the Greenwich reference. The site has run version 0.13.0 since 22 December 2026. Check a Seal against the version named in it.
 
 ## White paper
 
 **[Aeonometry: Measuring the Whole Sky](https://doi.org/10.5281/zenodo.25513590)** (Zenodo, 21 pages, version 1.0, December 2026)
 
 How the slow turn of the Earth's axis moves the March equinox through the constellations, why this system places its arrival in Aquarius in 2597, and how a Sky Seal records all 88 constellations at a birth. It shows how the figures are checked and what they do not claim. No astronomy is assumed. [Full description, contents and rights](paper/README.md).
+
+## What changed in 0.13.0
+
+The sky picture and the zenith map use the release colours, and the live sky has a compact drawing for phones with fewer, larger labels. The reader's version of a reading marks its verse and closing line as Codex. Positions, Seal codes and the Great Year are unchanged from 0.12.0.
+
+One addition, Live 0.3.0: `live.through` lists every constellation the Sun and Moon stand in between two times, for a birth date without a time.
 
 ## What changed in 0.12.0
 
@@ -22,7 +28,7 @@ Three corrections to positions, checked against JPL's DE421 ephemeris and the pu
 | Measure | 0.11.0 | 0.12.0 |
 |---|---|---|
 | Sun position, 1900–2049 | 7.7″ | under 0.05″ |
-| Moon position | 28.6″ | 8.3″ |
+| Moon position | 28.6″ | 8.3″ (11.7″ across a denser set of 1,000 dates) |
 | Equinox and solstice times, 2020–2035 | 3.3 min | 0.5 min |
 | Cepheus–Ursa Minor border, near the pole | 0.45° | within 10″ |
 
@@ -36,7 +42,7 @@ Seal codes change with the version. Seals cast earlier still verify. The Great Y
 
 **Arrival.** The mean equinox of date crosses the IAU boundary between Pisces and Aquarius on the mean ecliptic. Computed result: **2597.38**, the same with IAU 2006 and with Vondrák (2011) long-term precession.
 
-**Dawn(latitude).** The first year in which no star of Pisces (IAU membership, V ≤ 6.0) can be seen by the standard observer on the morning of the March equinox at that latitude. After that year, the last zodiacal stars visible before sunrise on that morning belong to Aquarius. Precession carries every Pisces star west of the Sun steadily toward it. The visibility of Pisces on that morning therefore only declines, and each latitude has exactly one transition (confirmed by a full 25-year scan at every latitude).
+**Dawn(latitude).** The first year in which no star of Pisces (IAU membership, V ≤ 6.0) can be seen by the standard observer on the morning of the March equinox at that latitude. After that year, the last zodiacal stars to rise visibly before the Sun on that morning usually belong to Aquarius, but not everywhere: in 2027 they belong to Capricornus at 20°, 25° and 35° N. Dawn marks the loss of Pisces only. Precession carries every Pisces star west of the Sun steadily toward it. The visibility of Pisces on that morning therefore only declines, and each latitude has exactly one transition (confirmed by a full 25-year scan at every latitude).
 
 The equinox morning uses the Sun and stars at their apparent places for the instant of the March equinox, while the Earth turns through twilight. Longitude never enters, so the result depends on latitude alone and on no clock or Delta T.
 
@@ -221,7 +227,7 @@ different code. Earlier records still verify.
 ### Lattice limits
 
 - Before 1960 the input time is UT and Delta T comes from the Morrison–Stephenson parabola (about 5 s off in 1950).
-- UT1 is taken as UTC (error under 0.9 s, about 0.004 deg on the angles).
+- UT1 is taken as UTC. Up to 20 May 2027 the difference is under 0.9 s. From that date UTC has no more leap seconds and |UT1-UTC| may grow, up to a limit of 3600 s (28th CGPM, 2026, Resolution 5); no jump is planned for that date. Each second of difference is 0.00418 deg of Earth rotation, a minute 0.25 deg. How far the four angles, Crown and Root move for it depends on place and time: for the Greenwich reference, one minute moves Field by 0.55 deg and Crown by 0.16 deg. Until UT1 is applied, seals for births after that date carry this error. TT is unaffected.
 - The Moon's parallax uses a spherical Earth; refraction is not applied to body altitudes.
 - plan94 is accurate to arcseconds for 1000–3000 CE. From 1900 to 2100 the Earth uses epv00, and the Sun is within 0.1 arcseconds of JPL DE421.
 - At the geographic poles (|latitude| of 90°) the east point and the meridian are undefined, so the four angles there are a convention of the frame, not of the sky.
@@ -442,4 +448,4 @@ are reproducible only on the same versions.
 
 ## Cite
 
-Farinez, A. *Aeonometry engine*. Zenodo. https://doi.org/10.5281/zenodo.24725999 (all versions; this DOI always resolves to the latest). Version 0.9.1: https://doi.org/10.5281/zenodo.24726000. GitHub's "Cite this repository" button gives the same in APA and BibTeX.
+Farinez, A. *Aeonometry engine*. Zenodo. https://doi.org/10.5281/zenodo.24725999 (all versions; this DOI always resolves to the latest). Version 0.12.0: https://doi.org/10.5281/zenodo.25508442. GitHub's "Cite this repository" button gives the same in APA and BibTeX.

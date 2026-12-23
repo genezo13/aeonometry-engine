@@ -30,7 +30,7 @@ from .catalog import DATA_DIR
 from .lattice import Birth, Sky, _body_vectors, verify_seal
 from .orders import CONSTELLATIONS
 
-ZENITH_VERSION = "0.2.0"
+ZENITH_VERSION = "0.2.1"
 BODIES = ("Sun", "Moon", "Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune")
 
 

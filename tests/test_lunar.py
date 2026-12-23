@@ -37,7 +37,7 @@ def test_lunations_agree_with_espenak():
             exact += off == 0
             assert abs(off) <= 1, (x, day, kind)
             assert x["time"].endswith(" UT") == (year < 1960)
-    assert exact >= 85, exact          # 90; without light time the Moon gave 26
+    assert exact >= 85, exact          # 92; without light time the Moon gave 26
 
 
 def test_moon_agrees_with_jpl():
@@ -120,3 +120,9 @@ def test_chronology_of_the_reference_seal():
     bl = lunar.blocks(ch)
     assert {b["layer"] for b in bl} == {"sky", "codex", "reflection"}
     assert bl[0]["layer"] == "sky"
+
+
+def test_a_whole_day_lists_every_constellation():
+    """On 2 January 2027 the Moon left Virgo early in the day: a birth date without a time must show both."""
+    from aeonheliacal import live
+    assert live.through(0, 0, "2027-01-02T00:00:00", "2027-01-03T00:00:00") == {"Sun": ["Sgr"], "Moon": ["Vir", "Lib"]}

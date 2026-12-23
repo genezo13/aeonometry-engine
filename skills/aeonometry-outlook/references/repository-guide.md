@@ -1,6 +1,6 @@
 # Repository guide
 
-Repository: `genezo13/aeonometry-engine`. Reviewed on 21 December 2026. Engine 0.12.0, Lattice 0.3.0, interpretation layer 0.2.1, sky picture 0.2.2, almanac 0.2.0, live 0.1.0, outlook 0.1.0, writer brief 0.1.0. These versions identify the baseline, not requirements. Read the current source for every new edition, and record its revision in the ledger.
+Repository: `genezo13/aeonometry-engine`. Reviewed on 23 December 2026. Engine 0.13.0, Lattice 0.3.0, interpretation layer 0.2.1, sky picture 0.3.0, almanac 0.2.0, live 0.3.0, outlook 0.1.0, writer brief 0.1.0. These versions identify the baseline, not requirements. Read the current source for every new edition, and record its revision in the ledger.
 
 ## Sources
 

@@ -5,19 +5,22 @@ type: software
 authors:
   - family-names: Farinez
     given-names: Alberto
-version: 0.12.0
+version: 0.13.0
 doi: 10.5281/zenodo.24725999
 identifiers:
   - type: doi
     value: 10.5281/zenodo.24725999
     description: "All versions (resolves to the latest)"
   - type: doi
+    value: 10.5281/zenodo.25508442
+    description: "Version 0.12.0"
+  - type: doi
     value: 10.5281/zenodo.24862565
     description: "Version 0.11.0"
   - type: doi
     value: 10.5281/zenodo.24726000
     description: "Version 0.9.1"
-date-released: 2026-12-21
+date-released: 2026-12-23
 license: MIT
 repository-code: "https://github.com/genezo13/aeonometry-engine"
 url: "https://aeonometry.com"

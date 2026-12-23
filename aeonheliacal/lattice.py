@@ -71,7 +71,9 @@ class Birth:
 # --------------------------------------------------------------------------
 def birth_times(b: Birth, offset_min=0.0):
     """(tt, ut1) Julian Dates. From 1960 the input is UTC (leap seconds
-    applied, UT1 taken as UTC, |UT1-UTC| < 0.9 s). Before 1960 the input is
+    applied, UT1 taken as UTC: |UT1-UTC| < 0.9 s up to 20 May 2027; from then
+    UTC has no leap seconds and the difference may grow, 0.004 deg of rotation
+    per second; CGPM 2026, Resolution 5). Before 1960 the input is
     taken as UT and TT = UT + Delta T (Morrison & Stephenson parabola)."""
     sec = b.second + offset_min * 60.0
     d1, d2 = erfa.cal2jd(b.year, b.month, b.day)

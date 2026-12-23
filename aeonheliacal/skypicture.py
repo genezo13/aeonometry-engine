@@ -29,16 +29,18 @@ from .lattice import Birth, Sky, verify_seal
 from .orders import CONSTELLATIONS
 from .reading import moon_phase
 
-PICTURE_VERSION = "0.2.2"
+PICTURE_VERSION = "0.3.0"
 STAR_FILE = "stars_v6_hyg41.csv"
 W = H = 1200
 R = 430
 CX, CY = 600, 600
 
-INK = {"ground": "#070f27", "sky0": "#0b1a40", "sky1": "#142a5c", "heart_glow": "#22507a", "sky2": "#10204a",
-       "sky3": "#08122e", "veil": "#0a1638", "line": "#43599c", "label": "#8f9fd0", "text": "#eef1fb",
-       "quiet": "#9aa8d1", "gold": "#ecd29a", "gold2": "#b8975a", "aqua": "#86e3d8", "root": "#b9caff",
-       "horizon": "#e6fbfb", "mw": "#cfd8ff"}
+# One palette for every drawing: the release colours of the brand book, night theme. scripts/build_site.py uses it too.
+INK = {"ground": "#08090b", "sky0": "#101115", "sky1": "#17181d", "heart_glow": "#2b261c", "sky2": "#111216",
+       "sky3": "#0a0b0e", "centre": "#0d0e11", "veil": "#0a0b0e", "surface": "#15171c", "dust": "#050506", "moon_dark": "#2a2b30",
+       "line": "#a59479", "rule": "#414248", "label": "#b4b5ba", "text": "#f7f3e9", "quiet": "#b4b5ba", "faint": "#989a9d",
+       "gold": "#e4bd7e", "gold2": "#c79a55", "great_year": "#eed19e", "root": "#cbd6ff", "horizon": "#fffef8", "mw": "#ccc2ab",
+       "sea": "#191b20", "land": "#4a4436", "star": "#ecf0ff"}
 SANS = "Geist, 'Helvetica Neue', Arial, sans-serif"
 MONO = "'Geist Mono', ui-monospace, monospace"
 PLANET = {"Sun": "#ffd88a", "Mercury": "#c7cede", "Venus": "#fff1c8", "Mars": "#ff8f6a", "Jupiter": "#f6dcae",
@@ -268,7 +270,7 @@ def _moon(x, y, r, k, sx, sy):
     d = f"M0,{-r:.2f} A{r:.2f},{r:.2f} 0 0 1 0,{r:.2f} A{e:.2f},{r:.2f} 0 0 {sweep} 0,{-r:.2f}Z"
     return (f'<g transform="translate({x:.1f},{y:.1f}) rotate({ang:.1f})">'
             f'<circle r="{r * 2.4:.1f}" fill="#f4f1e6" opacity=".10" filter="url(#soft)"/>'
-            f'<circle r="{r:.2f}" fill="#1b2236"/><path d="{d}" fill="#f4f1e6"/></g>')
+            f'<circle r="{r:.2f}" fill="{INK["moon_dark"]}"/><path d="{d}" fill="#f4f1e6"/></g>')
 
 
 DEFS = """<defs>
@@ -282,7 +284,7 @@ DEFS = """<defs>
 </filter>
 <radialGradient id="sky" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="{sky0}"/><stop offset=".46" stop-color="{sky1}"/>
 <stop offset=".5" stop-color="{heart_glow}"/><stop offset=".54" stop-color="{sky2}"/><stop offset="1" stop-color="{sky3}"/></radialGradient>
-<radialGradient id="bg" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#12204a"/><stop offset="1" stop-color="{ground}"/></radialGradient>
+<radialGradient id="bg" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="{centre}"/><stop offset="1" stop-color="{ground}"/></radialGradient>
 <clipPath id="disc"><circle cx="{cx}" cy="{cy}" r="{r}"/></clipPath>
 </defs>"""
 
@@ -297,12 +299,16 @@ def sky_picture(rec):
     return _draw(rec, live=False)
 
 
-def live_picture(rec):
-    """SVG of the sky at one moment (a record from live.moment): the disc alone, no seal ring."""
-    return _draw(rec, live=True)
+def live_picture(rec, compact=False):
+    """SVG of the sky at one moment (a record from live.moment): the disc alone, no seal ring.
+
+    compact=True is for phone-width display: the same sky with only the main labels, set large enough to read."""
+    return _draw(rec, live=True, compact=compact)
 
 
-def _draw(rec, live=False):
+def _draw(rec, live=False, compact=False):
+    z = 2.3 if compact else 1.0                                  # label size
+    bold = 1.85 if compact else 1.0                              # line weight
     b = rec["birth"]
     t = b["utc"]
     sky = Sky(Birth(int(t[:4]), int(t[5:7]), int(t[8:10]), int(t[11:13]), int(t[14:16]), float(t[17:]),
@@ -331,7 +337,7 @@ def _draw(rec, live=False):
         if np.hypot(np.diff(x), np.diff(y)).max() > 120:
             continue
         d = "M" + "L".join(f"{xx:.1f},{yy:.1f}" for xx, yy in zip(x, y)) + "Z"
-        mw.append(f'<path d="{d}" fill="{INK["mw"] if kind == "mw" else "#05070f"}" '
+        mw.append(f'<path d="{d}" fill="{INK["mw"] if kind == "mw" else INK["dust"]}" '
                   f'fill-opacity="{a * (0.16 if kind == "mw" else 0.55):.3f}"/>')
     s.append('<g clip-path="url(#disc)"><g filter="url(#mwf)">' + "".join(mw) + "</g>")
 
@@ -355,7 +361,7 @@ def _draw(rec, live=False):
         d = _path(x, y)
         if d:
             ds.append(d)
-    s.append(f'<path d="{" ".join(ds)}" fill="none" stroke="{INK["line"]}" stroke-width=".5" opacity=".42" '
+    s.append(f'<path d="{" ".join(ds)}" fill="none" stroke="{INK["line"]}" stroke-width=".6" opacity=".47" '
              f'stroke-linejoin="round"/>')
 
     # constellation names: placed with the other labels, last
@@ -375,7 +381,7 @@ def _draw(rec, live=False):
     x, y = _project(ecl)
     d = _path(x, y)
     s.append(f'<path d="{d}" fill="none" stroke="{INK["gold"]}" stroke-width="5.2" opacity=".18" filter="url(#glow)"/>'
-             f'<path d="{d}" fill="none" stroke="{INK["gold"]}" stroke-width="1.3" opacity=".9"/>')
+             f'<path d="{d}" fill="none" stroke="{INK["gold"]}" stroke-width="{1.3 * bold:.2g}" opacity=".9"/>')
 
     # stars
     cat, proper = _catalog()
@@ -396,7 +402,7 @@ def _draw(rec, live=False):
             L = r * 9
             spikes.append(f'<path d="M{x[i] - L:.1f},{y[i]:.1f}H{x[i] + L:.1f}M{x[i]:.1f},{y[i] - L:.1f}V{y[i] + L:.1f}" '
                           f'stroke="{col}" stroke-width=".7" opacity="{0.55 * f:.2f}"/>')
-        if m < 1.35 and proper[i]:
+        if m < 1.35 and proper[i] and not compact:
             labels.append((float(x[i]), float(y[i]), r, proper[i], .9 * f))
     s += ['<g filter="url(#glow)">' + "".join(halo) + "</g>"] + spikes + core
 
@@ -410,8 +416,8 @@ def _draw(rec, live=False):
         bx, by = (float(c[0]) for c in _project(h))
         f = below_dim(h)
         if n == "Moon":
-            s.append(f'<g opacity="{f:.2f}">' + _moon(bx, by, 8.5, lit, float(sx[0]), float(sy[0])) + "</g>")
-            body_labels.append((bx, by, 10.0, "Moon", "#f4f1e6", f))
+            s.append(f'<g opacity="{f:.2f}">' + _moon(bx, by, 17 if compact else 8.5, lit, float(sx[0]), float(sy[0])) + "</g>")
+            body_labels.append((bx, by, 18.5 if compact else 10.0, "Moon", "#f4f1e6", f))
             continue
         c, r = PLANET[n], (6.6 if n == "Sun" else 3.0)
         s.append(f'<circle cx="{bx:.1f}" cy="{by:.1f}" r="{r * 3:.1f}" fill="{c}" opacity="{.35 * f:.2f}" filter="url(#soft)"/>'
@@ -421,11 +427,11 @@ def _draw(rec, live=False):
     s.append("</g>")
 
     # the Heart: the horizon ring
-    s.append(f'<circle cx="{CX}" cy="{CY}" r="{R / 2}" fill="none" stroke="#c9f4f4" stroke-width="7" opacity=".28" filter="url(#glow)"/>'
-             f'<circle cx="{CX}" cy="{CY}" r="{R / 2}" fill="none" stroke="{INK["horizon"]}" stroke-width="1.3" opacity=".95"/>')
+    s.append(f'<circle cx="{CX}" cy="{CY}" r="{R / 2}" fill="none" stroke="{INK["horizon"]}" stroke-width="7" opacity=".28" filter="url(#glow)"/>'
+             f'<circle cx="{CX}" cy="{CY}" r="{R / 2}" fill="none" stroke="{INK["horizon"]}" stroke-width="{1.3 * bold:.2g}" opacity=".95"/>')
 
     # sector numerals on the prime vertical
-    for k in range(1, 13):
+    for k in () if compact else range(1, 13):
         psi = np.radians((k - 1) * 30 + 15)
         x, y = _project(np.array([np.cos(psi), 0, -np.sin(psi)]))
         lab.fixed(float(x[0]), float(y[0]) + 5, [(ROMAN[k], 13.5, INK["gold"], SANS, 400, 1, .8 if k >= 7 else .55)])
@@ -439,7 +445,7 @@ def _draw(rec, live=False):
         ax, ay = (float(c[0]) for c in _project(h))
         f = 1.0 if h[2] >= -1e-6 or nme in ("Field", "Flame") else 0.8
         s.append(f'<circle cx="{ax:.1f}" cy="{ay:.1f}" r="14.4" fill="{INK["gold"]}" opacity="{.25 * f:.2f}" filter="url(#soft)"/>'
-                 + _sparkle(ax, ay, 8.1, INK["gold"]))
+                 + _sparkle(ax, ay, 15 if compact else 8.1, INK["gold"]))
         angle_marks.append((ax, ay, nme, CONSTELLATIONS[a["constellation"]][0].upper(), f))
 
     # Crown and Root
@@ -447,7 +453,8 @@ def _draw(rec, live=False):
     s.append(f'<circle cx="{CX}" cy="{CY}" r="{R}" fill="none" stroke="{INK["root"]}" stroke-width="1.2" opacity=".7"/>')
     root_text = (f"Below your feet · {CONSTELLATIONS[root][0]}" if live else
                  f"Root · {CONSTELLATIONS[root][0]} — the nadir is the whole rim")
-    lab.fixed(CX, CY + R - 14, [(root_text, 11, INK["root"], SANS, 500, .6, .85)])
+    low = compact and any(m[2] == "Form" and m[1] > CY + .7 * R for m in angle_marks)     # Form holds the foot of the disc
+    lab.fixed(CX, CY - R + 40 if low else CY + R - (30 if compact else 14), [(root_text, 11 * z, INK["root"], SANS, 500, .6, .85)])
 
     # every label, by priority: no overlaps, no mark covered
     lab.block(CX, CY, 9)
@@ -457,12 +464,23 @@ def _draw(rec, live=False):
         lab.block(bx, by, r - 1)
     out = lambda x, y: ((x - CX) / (math.hypot(x - CX, y - CY) or 1), (y - CY) / (math.hypot(x - CX, y - CY) or 1))
     for ax, ay, nme, cname, f in angle_marks:
-        lab.place(ax, ay, 10, [(nme, 15.2, INK["gold"], SANS, 500, .2, f), (cname, 9.5, INK["gold2"], MONO, 500, 1.2, f)],
-                  prefer=out(ax, ay), leader=INK["gold"])
-    lab.place(CX, CY, 9, [(("Overhead · " if live else "Crown · ") + CONSTELLATIONS[crown][0], 14, INK["gold"], SANS, 500, 0, 1.0)],
-              prefer=(0, 1), leader=INK["gold"])
+        if compact:
+            lines = [(nme, 31, INK["gold"], SANS, 500, .2, f), (cname.title(), 25, INK["gold2"], SANS, 400, 0, f)]
+            side = (0, 1) if ay < CY - .7 * R else (0, -1) if ay > CY + .7 * R else out(ax, ay)      # keep the name inside the picture
+        else:
+            lines = [(nme, 15.2, INK["gold"], SANS, 500, .2, f), (cname, 9.5, INK["gold2"], MONO, 500, 1.2, f)]
+            side = out(ax, ay)
+        lab.place(ax, ay, 10, lines, prefer=side, leader=INK["gold"])
+    if compact:
+        lab.place(CX, CY, 9, [("Overhead", 25, INK["gold2"], SANS, 400, 0, 1.0), (CONSTELLATIONS[crown][0], 31, INK["gold"], SANS, 500, 0, 1.0)],
+                  prefer=(1, -1), leader=INK["gold"])
+        body_labels = [b for b in body_labels if b[3] not in ("Mercury", "Uranus", "Neptune")]
+        con_names = []
+    else:
+        lab.place(CX, CY, 9, [(("Overhead · " if live else "Crown · ") + CONSTELLATIONS[crown][0], 14, INK["gold"], SANS, 500, 0, 1.0)],
+                  prefer=(0, 1), leader=INK["gold"])
     for bx, by, r, n, c, f in sorted(body_labels, key=lambda b: ["Sun", "Moon"].index(b[3]) if b[3] in ("Sun", "Moon") else 2):
-        lab.place(bx, by, r, [(n, 11.6, c, SANS, 500, .5, f)], prefer=(0, -1), leader=c)
+        lab.place(bx, by, r, [(n, 11.6 * z, c, SANS, 500, .5, f)], prefer=(0, -1), leader=c)
     for x, y, r, name, op in labels:
         lab.place(x, y, r, [(name, 10.5, INK["quiet"], SANS, 400, .3, op)], prefer=(1, 0), steps=(0, 8), drop=True)
     disc = (CX, CY, R - 4)
@@ -511,7 +529,7 @@ def _draw(rec, live=False):
     gy = rec["great_year"]
     s.append(_text(CX, 40, "AEONOMETRY", 12, INK["gold"], weight=500, ls=6))
     s.append(_text(CX, H - 40, f"Aeon Degree {gy['aeon_degree']:.2f} · the inner disc is the sky above, "
-                               f"the outer ring the sky below", 12, INK["aqua"], weight=400, ls=.4))
+                               f"the outer ring the sky below", 12, INK["great_year"], weight=400, ls=.4))
     s.append(_text(CX, H - 20, note + " Milky Way: galactic plane, illustrative brightness.", 10.5, INK["quiet"],
                    weight=300, ls=.3))
     s.append("</svg>")
